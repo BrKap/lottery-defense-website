@@ -43,17 +43,18 @@ export default function AboutPage() {
     <article className="about-page">
       <header>
         <h1>About the calculator</h1>
-        <p>Compare your army’s estimated DPS with the damage needed to clear a wave in Lottery Defense. Try different units, jewels, and SP upgrades to see how they change your build.</p>
+        <p>Compare your army’s estimated DPS with the damage needed to clear a wave in Lottery Defense. Try different units, jewels, and SP upgrades to see how they change your build. The calculator automatically allocates SP and refines your upgrades in the background. Slower devices may take longer to find a better allocation.</p>
       </header>
       <div className="about-columns">
         <div className="about-copy">
           <section>
             <h2>Reading the results</h2>
-            <p>At 100% coverage, your estimated DPS matches the wave’s requirement. A clear still depends on how often your units can attack, how enemies group up, and when abilities fire.</p>
+            <p>At 100% coverage, your estimated DPS matches the wave’s requirement. The calculator assumes 85% uptime for primary attacks by default to provide a conservative estimate.</p>
+            <p>The goal is to underestimate your damage rather than overestimate it. Builds above 100% coverage are expected to clear, while builds below 100% may still succeed. Actual results depend on unit placement, enemy grouping, and ability timing.</p>
           </section>
           <section>
             <h2>AI assistance</h2>
-            <p>AI tools helped research game mechanics, work through damage calculations, and design the website layout. Some assumptions may be wrong, especially after a map update.</p>
+            <p>AI tools assisted with researching game mechanics, developing damage calculations, and designing the website. In-game simulations were used to improve accuracy. Some assumptions may still be incorrect, particularly after map updates.</p>
           </section>
           <Credits />
         </div>

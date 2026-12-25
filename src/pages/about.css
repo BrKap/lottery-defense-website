@@ -19,6 +19,7 @@
   margin-top: 8px;
   color: var(--muted-text);
   line-height: 1.65;
+  text-wrap: pretty;
   max-width: 65ch;
 }
 .about-page > header p {
@@ -52,8 +53,8 @@
 .about-contact dl > div + div { border-top: 1px solid var(--border-color); }
 .about-contact dd { min-height: 1.5em; margin: 4px 0 10px; }
 .about-contact dl > div:last-child dd { margin-bottom: 0; }
-.about-page a { color: var(--accent-color); text-decoration: underline; text-underline-offset: .2em; }
-.about-page a:hover { color: var(--text-color); }
+.app-shell .about-page a { color: var(--accent-color); text-decoration: underline; text-underline-offset: .2em; }
+.app-shell .about-page a:hover { color: var(--text-color); }
 .about-credits { padding: 6px 0 0 1.2em; line-height: 1.8; }
 .about-credits li::marker { color: var(--accent-color); }
 
