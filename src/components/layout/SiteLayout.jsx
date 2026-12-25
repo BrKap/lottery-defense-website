@@ -17,6 +17,7 @@ export default function SiteLayout({ children }) {
         <nav aria-label="Site" className="top-nav">
           <Link to={'/'+region+'/calculator'} aria-current={pathname.includes('/calculator')?'page':undefined}>Calculator</Link>
           <Link to={'/'+region+'/guides'} aria-current={pathname.endsWith('/guides')?'page':undefined}>Guides</Link>
+          <Link to="/about" aria-current={pathname === '/about' ? 'page' : undefined}>About</Link>
           <Link to="/" aria-label="Choose version">{region.toUpperCase()} ▾</Link>
         </nav>
       </header>
