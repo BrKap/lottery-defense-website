@@ -1,0 +1,27 @@
+[
+  {
+    "id": "anteplott:UnknownEffect52",
+    "unitId": "anteplott",
+    "name": "Shockwave",
+    "baseDamage": 1,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "pulses": 1,
+    "weaponProcChance": "0.1",
+    "groundTargetLockSeconds": "1.5",
+    "baseEnergyRegen": 0,
+    "energyCost": 0,
+    "minimumLocalInterval": 0,
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "extendByUnitRadius": true,
+    "splashRings": [
+      {
+        "radius": 8,
+        "fraction": "1"
+      }
+    ],
+    "assumption": "Passive weapon proc. Roughly 10% of normal weapon hits trigger one Spell hit per eligible nearby ground enemy, centered on the impact target. Uses skill damage and final damage with no separate race research. The master ability switch affects casts; this weapon effect remains active. Procs across all Teistlelope entries share a target limit while each enemy has a Shockwave controller. The ceiling uses average ground target availability and the target clock. Exact proc overlap and target reuse remain approximate."
+  }
+]

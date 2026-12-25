@@ -1,0 +1,37 @@
+[
+  {
+    "id": "colossus-purifier:ThermalLancesFireBeam",
+    "unitId": "colossus-purifier",
+    "name": "Lingering fire",
+    "baseDamage": 7.199951171875,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "upgradeTrack": "UnknownUpgrade3",
+    "upgradeStat": "raceUpgradePMech",
+    "upgradeFactor": "1.1",
+    "pulses": 10,
+    "weaponProcChance": "1",
+    "weaponTargetPulsePeriod": "0.5",
+    "baseEnergyRegen": 0,
+    "energyCost": 0,
+    "minimumLocalInterval": 0,
+    "areaShape": "sweep",
+    "areaGeometry": {
+      "kind": "collinear-disks",
+      "centers": [
+        -1.5,
+        -0.5,
+        0.5,
+        1.5
+      ],
+      "radius": 0.5
+    },
+    "splashRings": [
+      {
+        "fraction": "1",
+        "radius": 0.5
+      }
+    ],
+    "assumption": "Passive weapon fire uses Protoss Mech research and Spell modifiers, with no armor subtraction or physical criticals. A surviving stationary target can take ten ticks from an isolated launch. All Colossi share a limit of two fire ticks per second per ground target. The estimate uses the average number of live ground targets and shares available ticks in proportion to their requested pulse rates. Each tick uses the damage of its caster. The fire footprint uses average enemy spread. Exact ownership, movement and startup remain approximate."
+  }
+]

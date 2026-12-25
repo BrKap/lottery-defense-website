@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sarah-kerrigan:PsionicLift",
+    "unitId": "sarah-kerrigan",
+    "name": "Psionic Lift",
+    "baseDamage": 50,
+    "pulses": 3,
+    "armorReduction": "0",
+    "baseEnergyRegen": 3,
+    "energyCost": 150,
+    "minimumLocalInterval": 0,
+    "areaShape": "radial",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "singleTargetSalvo": true,
+    "targetRefreshPeriodSeconds": "0.99",
+    "extendByUnitRadius": true,
+    "splashRings": [
+      {
+        "radius": 1.75,
+        "fraction": "1"
+      }
+    ],
+    "assumption": "Up to three Spell pulses per surviving ground or airborne target. Repeated applications share a target pulse limit across all Sarah Kerrigans, based on average eligible targets. Ground pulses use the game clock and airborne pulses use the target clock. Graviton Prison amplifies damage on its affected targets. Average extra targets use the measured radius plus enemy body size. The lift keeps ground enemies eligible for ground attacks. Exact refresh timing and target assignments remain approximate.",
+    "ordinaryHitBenchmarks": [
+      {
+        "regen": 3,
+        "disabled": 268,
+        "enabled": 268
+      },
+      {
+        "regen": 60,
+        "disabled": 55,
+        "enabled": 53
+      }
+    ]
+  }
+]

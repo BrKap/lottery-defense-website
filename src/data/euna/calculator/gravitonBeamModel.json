@@ -1,0 +1,7 @@
+{
+  "id": "hybrid-nemesis:GravitonBeamVoidCampaign",
+  "unitId": "hybrid-nemesis",
+  "localCooldownSeconds": 10,
+  "minimumLifeFraction": 0.75,
+  "targetDurationSeconds": 10
+}

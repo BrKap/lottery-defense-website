@@ -1,0 +1,33 @@
+[
+  {
+    "id": "talandar:FenixWhirlwind",
+    "unitId": "talandar",
+    "catalogId": "FenixChampion",
+    "name": "Whirlwind",
+    "baseDamage": 110,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0,
+    "durationLocal": "3",
+    "pulsePeriodLocal": "0.5",
+    "pulses": 6,
+    "channelBudget": "whirlwind",
+    "minimumGroundTargets": 2,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-only",
+    "splashRings": [
+      {
+        "radius": 2,
+        "fraction": "1",
+        "maxExtraTargets": 4
+      }
+    ]
+  }
+]

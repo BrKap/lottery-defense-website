@@ -1,0 +1,19 @@
+{
+  "duration": "18",
+  "maxStacks": 40,
+  "providers": {
+    "devourer": {
+      "stacksPerVolley": 1,
+      "spread": {
+        "radius": 1.5,
+        "maxExtraTargets": 4
+      }
+    },
+    "guardian": {
+      "stacksPerVolley": 5
+    },
+    "alexander": {
+      "stacksPerVolley": 40
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "overmind:VoidSentryCombatChronoAura2": {
+    "catalogAbilityId": "VoidSentryCombatChronoAura2",
+    "energyCost": "0",
+    "localCooldown": "30",
+    "excludedRecipientIds": [
+      "artifact"
+    ]
+  },
+  "tyrannozor:WildMutationKR": {
+    "catalogAbilityId": "WildMutationKR",
+    "baseEnergyRegen": "10",
+    "energyCost": "250",
+    "localCooldown": "0",
+    "excludedRecipientIds": [
+      "artifact",
+      "auto-turret"
+    ],
+    "excludedAnchorIds": [
+      "artifact",
+      "auto-turret",
+      "drone"
+    ]
+  },
+  "viper:BlindingCloud": {
+    "catalogAbilityId": "BlindingCloud",
+    "baseEnergyRegen": "10",
+    "energyCost": "150",
+    "localCooldown": "0"
+  },
+  "flower-power": {
+    "catalogAbilityId": "OracleRevelation",
+    "baseEnergyRegen": "10",
+    "energyCost": "300",
+    "localCooldown": "15"
+  },
+  "flower-wind": {
+    "catalogAbilityId": "OracleRevelation2",
+    "baseEnergyRegen": "10",
+    "energyCost": "300",
+    "localCooldown": "15"
+  },
+  "stetmann:GuardianShield": {
+    "catalogAbilityId": "GuardianShield",
+    "baseEnergyRegen": "10",
+    "energyCost": "300",
+    "localCooldown": "0",
+    "maxRecipients": 8,
+    "excludedRecipientIds": [
+      "artifact",
+      "auto-turret"
+    ]
+  }
+}

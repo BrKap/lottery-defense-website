@@ -1,0 +1,13 @@
+{
+  "id": "pride-of-augustgrad:MengskBCYamato",
+  "unitId": "pride-of-augustgrad",
+  "name": "Yamato Cannon",
+  "damageKind": "Spell",
+  "baseDamage": 240,
+  "armorReduction": "0",
+  "baseEnergyRegen": 10,
+  "energyCost": 50,
+  "minimumLocalInterval": "0.8332",
+  "directTargetPlane": "ground-and-air",
+  "assumption": "Native ground and air casts use Spell modifiers and bypass armor. Paired base-regeneration samples had equal ordinary weapon counts. Average sustained energy use excludes opening bursts."
+}

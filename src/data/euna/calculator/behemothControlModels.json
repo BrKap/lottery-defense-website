@@ -1,0 +1,6 @@
+{
+  "hybrid-behemoth:HybridFAoEStun": {
+    "classification": "control-only",
+    "reason": "Default-on autocast applies a five-second movement slow. Its inherited periodic Melee leaf is overridden to zero damage by this map; ten native events resolve to zero. No armor reduction or incoming damage amplification. Enemy movement control is outside the average DPS scope."
+  }
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "broodlord:CorruptionBomb",
+    "unitId": "broodlord",
+    "name": "Corruption Bomb",
+    "baseDamage": 200,
+    "pulses": 1,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0.300048828125,
+    "upgradeTrack": "UnknownUpgrade34",
+    "upgradeStat": "raceUpgradeZerg",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "splashRings": [
+      {
+        "radius": 2.2,
+        "fraction": "1"
+      }
+    ]
+  }
+]

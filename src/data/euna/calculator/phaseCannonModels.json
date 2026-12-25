@@ -1,0 +1,134 @@
+[
+  {
+    "id": "karax-champion:PhaseCannon",
+    "unitId": "karax-champion",
+    "name": "Phase Cannon",
+    "childOnly": true,
+    "baseDamage": 0,
+    "pulses": 0,
+    "damageKind": "Ranged",
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 0,
+    "minimumLocalInterval": 30,
+    "child": {
+      "catalogId": "PhotonCannon",
+      "name": "Photon Cannon",
+      "baseDamage": 90,
+      "targetPlane": "ground-air",
+      "damageKind": "Ranged",
+      "armorReduction": "1",
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "upgradeFactor": "1.1",
+      "childrenPerCast": 1,
+      "basePeriodTicks": 32,
+      "lifetime": "60",
+      "usesEntryRank": true,
+      "uptimeField": "cannonAttackUptimePercent",
+      "childBehaviors": [
+        "OracleRevelation",
+        "OracleRevelation2",
+        "UnknownBehavior10",
+        "UnknownBehavior104",
+        "UnknownBehavior1042",
+        "UnknownBehavior10422",
+        "UnknownBehavior104222"
+      ],
+      "snapshotBehaviors": [
+        "DamageDouble222223",
+        "DamageDouble2222232",
+        "DamageDouble22223223222332"
+      ],
+      "difficultyPeriod": "5",
+      "periodicProfile": {
+        "spUpgrades": [
+          "DamageDouble2222462",
+          "DamageDouble222242224",
+          "DamageDouble2222443",
+          "DamageDouble22224432"
+        ],
+        "buffs": [
+          "DamageDouble2222443",
+          "DamageDouble22224432"
+        ],
+        "runes": [
+          "DamageDouble2425",
+          "UnknownBehavior16222222223232",
+          "UnknownBehavior16222222223242",
+          "UnknownBehavior103"
+        ],
+        "additionalRune": [
+          "DamageDouble2427",
+          "DamageDouble24233",
+          "DamageDouble24223",
+          "UnknownBehavior162222222232323",
+          "UnknownBehavior1622222222324222"
+        ]
+      },
+      "baseRune": {
+        "period": "22.5",
+        "behaviors": [
+          "DamageDouble242",
+          "DamageDouble2423",
+          "DamageDouble2422",
+          "UnknownBehavior162222222232322",
+          "UnknownBehavior162222222232423",
+          "DamageDouble222225"
+        ]
+      },
+      "friendlyBuffIds": [
+        "flower-power",
+        "flower-wind"
+      ],
+      "startupBless": {
+        "eligibleTicks": 23,
+        "period": "18.4",
+        "behaviors": [
+          "DamageDouble2424",
+          "DamageDouble24243",
+          "DamageDouble24242"
+        ]
+      },
+      "periodicSp": {
+        "period": "18.4",
+        "setup": "1.5",
+        "behaviors": [
+          "DamageDouble22224",
+          "DamageDouble222242",
+          "DamageDouble2222422",
+          "DamageDouble22224222",
+          "DamageDouble222242222",
+          "DamageDouble2222422222",
+          "DamageDouble22224222222",
+          "DamageDouble222242223",
+          "DamageDouble2222422232",
+          "DamageDouble22224223",
+          "DamageDouble222242232",
+          "DamageDouble22224224",
+          "DamageDouble2222423",
+          "DamageDouble22224232",
+          "DamageDouble2222424",
+          "DamageDouble22224242",
+          "DamageDouble2222425",
+          "DamageDouble222244",
+          "DamageDouble2222442",
+          "DamageDouble22224422",
+          "DamageDouble222244222",
+          "DamageDouble2222444",
+          "DamageDouble22224442",
+          "DamageDouble222245",
+          "DamageDouble2222452",
+          "DamageDouble222246",
+          "UnknownBehavior16222222223",
+          "UnknownBehavior162222222232",
+          "UnknownBehavior1622222222323",
+          "UnknownBehavior162222222233",
+          "UnknownBehavior18",
+          "UnknownBehavior182"
+        ]
+      }
+    },
+    "assumption": "Each summoned cannon attacks for up to 60 seconds after its 1.5-second startup. A sustained average uses its own Protoss Mech weapon, independent entry ranks based on GP and current Professional Basic Rank purchases, and Ranged criticals. Karax’s clock sets summon frequency. The cannon uses its own clock and receives assigned Flower pollen using the average buff uptime. The cannon receives difficulty, SP, team, Torment and rune effects after their respective first refreshes. This assumes a cannon in the player’s lane. It keeps Bless if a refresh catches its short invulnerable startup. Fury shrines and counter gems refresh every half second, including during setup. God of Time selects existing cannons once. Karax’s equipped stats apply to Karax. Paired SC2 windows showed no consistent Servitor attack loss. Other child-specific profile buffs and exact access to targets remain approximate."
+  }
+]

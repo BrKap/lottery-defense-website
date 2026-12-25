@@ -1,0 +1,62 @@
+[
+  {
+    "id": "queen-classic:SlivanPuke",
+    "unitId": "queen-classic",
+    "catalogId": "QueenClassic",
+    "name": "Slivan Puke",
+    "baseDamage": 1,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 0,
+    "minimumLocalInterval": 10,
+    "channelPeriods": 24,
+    "channelPeriod": "0.125",
+    "damageSource": "initial-child-periodic-context",
+    "areaShape": "staged-pulses",
+    "directTargetPlane": "ground-impact",
+    "areaTargetPlane": "Ground",
+    "pulses": 20,
+    "mainTargetPulseTicks": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      49,
+      57,
+      65,
+      73,
+      81,
+      90,
+      98,
+      106,
+      114,
+      122,
+      130,
+      138,
+      146,
+      154,
+      162
+    ],
+    "extendByUnitRadius": true,
+    "searchOriginRadius": 0.5,
+    "splashRings": [
+      {
+        "radius": 1,
+        "fraction": 1,
+        "pulses": 20
+      },
+      {
+        "radius": 2,
+        "fraction": 1,
+        "pulses": 15
+      },
+      {
+        "radius": 3,
+        "fraction": 1,
+        "pulses": 10
+      }
+    ]
+  }
+]

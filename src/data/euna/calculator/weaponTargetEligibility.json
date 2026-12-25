@@ -1,0 +1,590 @@
+{
+  "90mmCannons": {
+    "ground": true,
+    "air": true
+  },
+  "90mmCannonsFake": {
+    "ground": true,
+    "air": false
+  },
+  "AcidSaliva": {
+    "ground": true,
+    "air": true
+  },
+  "AcidSpew": {
+    "ground": true,
+    "air": true
+  },
+  "AcidSpines": {
+    "ground": true,
+    "air": true
+  },
+  "AcidSpores": {
+    "ground": true,
+    "air": true
+  },
+  "AcidSporesAir": {
+    "ground": true,
+    "air": true
+  },
+  "Adept": {
+    "ground": true,
+    "air": true
+  },
+  "AnnihilatorParticleDisruptors": {
+    "ground": true,
+    "air": false
+  },
+  "ArbiterMPWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "ArtanisMeleeVoidUlnar": {
+    "ground": true,
+    "air": false
+  },
+  "AscendantWeapon": {
+    "ground": true,
+    "air": false
+  },
+  "AutoTurret": {
+    "ground": true,
+    "air": true
+  },
+  "BrakkAir": {
+    "ground": true,
+    "air": true
+  },
+  "C10CanisterRifle": {
+    "ground": true,
+    "air": true
+  },
+  "CelestialBeamWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "ColossusPurifierThermalLances": {
+    "ground": true,
+    "air": false
+  },
+  "ColossusTaldarimChargedBeam": {
+    "ground": true,
+    "air": true
+  },
+  "CommandoRifle": {
+    "ground": true,
+    "air": true
+  },
+  "DRBattlecruiserG": {
+    "ground": true,
+    "air": false
+  },
+  "DarkArchonChampionWeapon": {
+    "ground": true,
+    "air": false
+  },
+  "DarkArchonWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "DarkTemplarChampionWeapon": {
+    "ground": true,
+    "air": false
+  },
+  "DarkTemplarTaldarim": {
+    "ground": true,
+    "air": false
+  },
+  "Diamondback": {
+    "ground": true,
+    "air": true
+  },
+  "DominionKillTeam": {
+    "ground": true,
+    "air": true
+  },
+  "DutchConcussiveGrenade": {
+    "ground": true,
+    "air": true
+  },
+  "EnergizerWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "FenixChampionWhirlwind": {
+    "ground": true,
+    "air": false
+  },
+  "FenixWeapon": {
+    "ground": true,
+    "air": false
+  },
+  "FerociousSpew": {
+    "ground": true,
+    "air": true
+  },
+  "GoliathG": {
+    "ground": true,
+    "air": true
+  },
+  "GoliathGUpgraded": {
+    "ground": true,
+    "air": true
+  },
+  "GorgonCruiserGround1": {
+    "ground": true,
+    "air": true
+  },
+  "GuardianMPWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "GuassRifle": {
+    "ground": true,
+    "air": true
+  },
+  "HammerSecurity": {
+    "ground": true,
+    "air": true
+  },
+  "HighTemplarWeapon": {
+    "ground": true,
+    "air": false
+  },
+  "HybridAntiAirAttack": {
+    "ground": true,
+    "air": true
+  },
+  "HybridD": {
+    "ground": true,
+    "air": true
+  },
+  "HybridDominatorVoid": {
+    "ground": true,
+    "air": true
+  },
+  "HyperionKorhalGround": {
+    "ground": true,
+    "air": true
+  },
+  "Impaler": {
+    "ground": true,
+    "air": true
+  },
+  "InfernalFlameThrower": {
+    "ground": true,
+    "air": true
+  },
+  "InfestedStukov": {
+    "ground": true,
+    "air": true
+  },
+  "InfestedTerranCampaign": {
+    "ground": true,
+    "air": true
+  },
+  "InterceptorAiurBeam": {
+    "ground": true,
+    "air": true
+  },
+  "IonCannons": {
+    "ground": true,
+    "air": true
+  },
+  "K5Ranged": {
+    "ground": true,
+    "air": true
+  },
+  "KaiserBlades": {
+    "ground": true,
+    "air": true
+  },
+  "KelmorianMinerGaussRifle": {
+    "ground": true,
+    "air": true
+  },
+  "KerriganEpilogue03": {
+    "ground": true,
+    "air": true
+  },
+  "LaserDrillTripodLaserBeam": {
+    "ground": true,
+    "air": true
+  },
+  "Lurker": {
+    "ground": true,
+    "air": true
+  },
+  "MarineWarfield": {
+    "ground": true,
+    "air": true
+  },
+  "MengskBCGDummy2": {
+    "ground": true,
+    "air": true
+  },
+  "MengskBCGDummy22": {
+    "ground": true,
+    "air": false
+  },
+  "MengskBCGDummy23": {
+    "ground": true,
+    "air": true
+  },
+  "MengskMarauder": {
+    "ground": true,
+    "air": true
+  },
+  "MengskReaperD8Charge": {
+    "ground": true,
+    "air": true
+  },
+  "MengskThorsHammer": {
+    "ground": true,
+    "air": true
+  },
+  "MengskVikingFighter": {
+    "ground": true,
+    "air": true
+  },
+  "MercReaperP38ScytheGuassPistol": {
+    "ground": true,
+    "air": true
+  },
+  "MohandarPrismaticBeam": {
+    "ground": true,
+    "air": true
+  },
+  "NeedleSpines": {
+    "ground": true,
+    "air": true
+  },
+  "NeutronFlare": {
+    "ground": true,
+    "air": true
+  },
+  "Nova": {
+    "ground": true,
+    "air": true
+  },
+  "NovaHero": {
+    "ground": null,
+    "air": null
+  },
+  "NydusBeastFireBreath2": {
+    "ground": true,
+    "air": true
+  },
+  "NydusCanalAttackerWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "Odin": {
+    "ground": true,
+    "air": true
+  },
+  "OmegaliskHeadAttack": {
+    "ground": true,
+    "air": true
+  },
+  "Oracle": {
+    "ground": true,
+    "air": true
+  },
+  "P38ScytheGuassPistol": {
+    "ground": true,
+    "air": true
+  },
+  "ParasiteSpore": {
+    "ground": true,
+    "air": true
+  },
+  "ParticleBeam": {
+    "ground": true,
+    "air": false
+  },
+  "ParticleBeam2": {
+    "ground": true,
+    "air": false
+  },
+  "ParticleDisruptors": {
+    "ground": true,
+    "air": true
+  },
+  "ParticleDisruptors2": {
+    "ground": true,
+    "air": true
+  },
+  "ParticleDisruptors22": {
+    "ground": true,
+    "air": true
+  },
+  "PhaseDisruptors": {
+    "ground": true,
+    "air": true
+  },
+  "PrimalHydraliskMelee": {
+    "ground": true,
+    "air": false
+  },
+  "PrimalNeedleSpines": {
+    "ground": true,
+    "air": true
+  },
+  "PrimalRoach": {
+    "ground": true,
+    "air": true
+  },
+  "PrimalRoachMelee": {
+    "ground": true,
+    "air": false
+  },
+  "PrimalViperAir": {
+    "ground": true,
+    "air": true
+  },
+  "PsiBlades": {
+    "ground": true,
+    "air": false
+  },
+  "PsiBlades2": {
+    "ground": true,
+    "air": false
+  },
+  "PsiDischarge": {
+    "ground": true,
+    "air": true
+  },
+  "PsionicShockwave": {
+    "ground": true,
+    "air": true
+  },
+  "PsionicShockwave2": {
+    "ground": true,
+    "air": true
+  },
+  "PunisherGrenades": {
+    "ground": true,
+    "air": true
+  },
+  "PurifierWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "Ravasaur": {
+    "ground": true,
+    "air": true
+  },
+  "RaynorWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "RepulsorCannon": {
+    "ground": true,
+    "air": false
+  },
+  "RoachMelee": {
+    "ground": true,
+    "air": false
+  },
+  "RoachVileAcidSaliva": {
+    "ground": true,
+    "air": true
+  },
+  "RoguePurifierAirWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "SJSpaceStationMercenary": {
+    "ground": true,
+    "air": true
+  },
+  "SOAMothershipv4Weapon": {
+    "ground": true,
+    "air": true
+  },
+  "ScantipedeParasiticSmall": {
+    "ground": true,
+    "air": true
+  },
+  "ScourgeSwarm": {
+    "ground": true,
+    "air": true
+  },
+  "ScoutAir": {
+    "ground": true,
+    "air": true
+  },
+  "SelendisVoidPsiBlades": {
+    "ground": true,
+    "air": false
+  },
+  "ServitorStrike": {
+    "ground": true,
+    "air": true
+  },
+  "SiegeBreaker": {
+    "ground": true,
+    "air": false
+  },
+  "SpartanCompanyG": {
+    "ground": true,
+    "air": true
+  },
+  "SpartanCompanyGUpgraded": {
+    "ground": true,
+    "air": true
+  },
+  "Specter": {
+    "ground": true,
+    "air": true
+  },
+  "Spines": {
+    "ground": true,
+    "air": true
+  },
+  "Spines2": {
+    "ground": true,
+    "air": true
+  },
+  "StoneZealot": {
+    "ground": true,
+    "air": true
+  },
+  "SwannMelee": {
+    "ground": true,
+    "air": false
+  },
+  "SwarmQueenAcidSpines": {
+    "ground": true,
+    "air": true
+  },
+  "Talis": {
+    "ground": true,
+    "air": false
+  },
+  "TaurenSpaceMarineGaussRifle": {
+    "ground": true,
+    "air": true
+  },
+  "Tempest": {
+    "ground": true,
+    "air": true
+  },
+  "TempestGround": {
+    "ground": true,
+    "air": true
+  },
+  "TempestGround2": {
+    "ground": true,
+    "air": true
+  },
+  "ThermalLances": {
+    "ground": true,
+    "air": true
+  },
+  "Tosh": {
+    "ground": true,
+    "air": true
+  },
+  "TwinGatlingCannon": {
+    "ground": true,
+    "air": true
+  },
+  "TychusCommandoChaingun": {
+    "ground": true,
+    "air": true
+  },
+  "TyphoonMissilePod": {
+    "ground": true,
+    "air": true
+  },
+  "UrunEnergyBeam": {
+    "ground": true,
+    "air": true
+  },
+  "Val03QueenOfBladesPsiBlast": {
+    "ground": true,
+    "air": true
+  },
+  "ViperAir": {
+    "ground": true,
+    "air": true
+  },
+  "VoidRayChargeBeamBase": {
+    "ground": true,
+    "air": true
+  },
+  "VoidRayChargeBeamBounce": {
+    "ground": true,
+    "air": true
+  },
+  "VoidRaySwarmDummy2": {
+    "ground": true,
+    "air": true
+  },
+  "VoidRaySwarmDummy3": {
+    "ground": true,
+    "air": true
+  },
+  "VoidSeeker": {
+    "ground": true,
+    "air": true
+  },
+  "VoidThrasherFakeWeapon": {
+    "ground": true,
+    "air": true
+  },
+  "Vulture": {
+    "ground": true,
+    "air": true
+  },
+  "WarHound": {
+    "ground": true,
+    "air": true
+  },
+  "WarbotC": {
+    "ground": true,
+    "air": true
+  },
+  "WarpBlades": {
+    "ground": true,
+    "air": false
+  },
+  "WraithG": {
+    "ground": true,
+    "air": true
+  },
+  "WraithG2": {
+    "ground": true,
+    "air": true
+  },
+  "WreckingCrewAssault": {
+    "ground": true,
+    "air": true
+  },
+  "YetiClaws": {
+    "ground": true,
+    "air": true
+  },
+  "YetiMommaClaws": {
+    "ground": true,
+    "air": true
+  },
+  "ZHybrid": {
+    "ground": true,
+    "air": true
+  },
+  "ZaGaraAcidSpines": {
+    "ground": true,
+    "air": true
+  },
+  "ZaGaraAcidSpines2": {
+    "ground": true,
+    "air": true
+  },
+  "Zeratul": {
+    "ground": true,
+    "air": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "primary": {
+    "colossus": {
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "areaProcTargetPlane": "Ground"
+    },
+    "lurkermp": {
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "areaProcTargetPlane": "Ground"
+    },
+    "colossus-purifier": {
+      "targetEligibility": {
+        "ground": true,
+        "air": false
+      },
+      "areaTargetPlane": "Ground"
+    },
+    "lurker": {
+      "areaTargetPlane": "Both"
+    },
+    "warbot": {
+      "areaTargetPlane": "Both"
+    },
+    "redstone-lava-critter-injured": {
+      "areaTargetPlane": "Both"
+    }
+  },
+  "secondary": {
+    "colossus-purifier:ThermalLancesFireBeam": {
+      "areaTargetPlane": "Ground",
+      "directTargetPlane": "ground-only"
+    }
+  }
+}

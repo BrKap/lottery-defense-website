@@ -1,0 +1,29 @@
+[
+  {
+    "id": "xelnaga-kerrigan:KerriganEpilogue03QuantumRay",
+    "unitId": "xelnaga-kerrigan",
+    "catalogId": "KerriganEpilogue03",
+    "name": "Quantum Ray",
+    "baseDamage": 10000,
+    "damageKind": "NoProc",
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 70,
+    "minimumLocalInterval": 2,
+    "channelPhases": [
+      {
+        "periods": 1,
+        "period": "0.3"
+      },
+      {
+        "periods": 2,
+        "period": "0.0625"
+      }
+    ],
+    "pulses": 2,
+    "channelBudget": "quantum-ray",
+    "defaultCastFloorSeconds": 0.4375,
+    "directTargetPlane": "ground-and-air",
+    "singleTargetSalvo": true
+  }
+]

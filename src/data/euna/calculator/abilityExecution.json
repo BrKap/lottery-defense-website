@@ -1,0 +1,947 @@
+{
+  "alarak-champion:AlarakDeadlyCharge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "alarak-champion:AlarakKnockback": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "alarak-champion:DestructionWaveNoOffset": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "alarak-champion:PitAlarakBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "infested-stukov:DevastatingShot": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "infested-stukov:StukovBossBlast": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "infested-stukov:StukovCrystalChannel": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "infested-stukov:StukovInfestedTerrans": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "amon:HybridConsumeZerg": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "amon:ArtanisStasisField": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "titan-mech-fighter:TitanMechBombardment": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "titan-mech-assault:TitanMechGunShot": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "titan-mech-assault:TitanMechGunShotCharge": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "titan-mech-assault:TitanMechMissileShot": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "artanis:ArtanisAstralWind": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "artanis:ArtanisChannel": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "artanis:ArtanisLightningDash": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "artanis:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "artifact:EnergyNova": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "artifact:XelNagaHealingShrine": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "artosilope:MothershipCoreEnergize": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "high-templar-taldarim:VoidHighTemplarPsiOrb": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "liberator:LiberatorAGTarget": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "liberator:LiberatorMorphtoAG": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "dark-templar-taldarim:StunningBlast": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "broodlord:CorruptionBomb": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "zealot-shakuras:ShadowCharge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "zealot-shakuras:ShadowChargeStun": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "commando-raynor:RaynorC4": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "commando-raynor:Stimpack": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "corsairmp:CorsairMPDisruptionWeb": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "redstone-lava-critter-injured:RedstoneLavaCritterInjuredBurrow": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "karass:KarassPlasmaSurge": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "karass:KarassPsiStorm": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "dark-templar:DarkTemplarBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "merc-reaper:D8Charge": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "dominion-kill-team:StimpackMarauder": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "drone:BurrowDroneDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "drone:DroneCarcassHarvest": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "flower:OracleRevelation22": {
+    "supportsAutocast": true,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "flower:OracleRevelation": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "flower:OracleRevelation2": {
+    "supportsAutocast": true,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost:EMP": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost:TacNukeStrike": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost:GhostCloak": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost-alternate:EMP": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost-alternate:MorphToGhostNova": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost-alternate:TacNukeStrike": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "ghost-alternate:GhostCloak": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "gorgon-cruiser:SJPirateYamato": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "gorgon-cruiser:SJPirateLightningStorm": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hammer-security:StimpackMarauder": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hercules:TitanMechRepel": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid-behemoth:HybridFAoEStun": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid-behemoth:ZHybridPsionicShockwave": {
+    "supportsAutocast": true,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hybrid-dominator:ZHybridPlasmaBlast": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid-nemesis:GravitonBeamVoidCampaign": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid-nemesis:NovaGadgetPulseGrenades": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid:ConsumeDNA": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hybrid:HybridChannelStart": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hybridlope:BurrowPrimalUltraliskDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hybridlope:Corruption": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hydralisk:BurrowHydraliskDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hydralisk:HydraliskFrenzy": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hydralisk:MorphToLurker": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hyperion:HyperionKorhalRegen": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "hyperion:HyperionKorhalYamato": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "hyperion:SJPirateLightningStorm": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "immortal:ImmortalBarrierBase": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": false
+  },
+  "raynor-commando:RaynorSnipe": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:Apocalypse": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:K5KerriganBurrow": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:K5DropPods": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:K5Leviathan": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:K5KerriganPsiStrikeMorph": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:MindBolt": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "k5-kerrigan:PrimalHeal": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:PrimalSlash": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:PsiStrikeWalk": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:SpawnBanelings": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "k5-kerrigan:WildMutation": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "karax-champion:PhaseCannon": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "kerrigan-char:OmegaStorm": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "leviathan:BioPlasmidDischarge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "leviathan:BioStasis": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "leviathan:LeviathanSpawnMutalisk": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "leviathan:LeviathanSpawnBroodLord": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "lurkermp:BurrowLurkerMPDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "marauder:StimpackMarauder": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "marine:Stimpack": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "purifier:PurifierPlanetCracker": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "purifier:PurifierTogglePower": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "mothership-core:TemporalField": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "fusion-reactor:OdinNuclearStrike": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "odin:OdinBarrage": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "omegalisk:BurrowOmegaliskDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "omegalisk:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "omegalisk:DehakaLeap": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "overmind:VoidSentryCombatChronoAura": {
+    "supportsAutocast": true,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "overmind:VoidSentryCombatChronoAura2": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "pirate-capital-ship:SJPirateYamato": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "pirate-capital-ship:SJPirateLightningStorm": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "primal-hydralisk:BurrowPrimalHydraliskDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "lurker:BurrowLurkerDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "primal-roach:BurrowPrimalRoachDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "adept:AdeptPhaseShift": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "queen-classic:QueenClassicParasite": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "queen-classic:SlivanPuke": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "queen-classic:SpawnBroodlings": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "ravasaur:BurrowRavasaurDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "raven:BuildAutoTurret": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "raven:RavenScramblerMissile": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "raven:RavenShredderMissile": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "roach:BurrowRoachDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "roach:MorphToRavager": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "sarah-kerrigan:K5Leviathan": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "sarah-kerrigan:PsionicLift": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "science-vessel:NanoRepair": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": false
+  },
+  "science-vessel:VoidScienceVesselNanoRepair": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": false
+  },
+  "science-vessel:Irradiate": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "selendis:PhoenixDoubleGravitonBeam": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "selendis:TemporalField": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "zealot-purifier:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "siege-breaker:SiegeBreakerSiege": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "siege-tank:SiegeMode": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spear-of-adun:SOAPurifierBeam": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "spec-ops-nova:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "spec-ops-nova:NovaArmorBlinkSuitBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spec-ops-nova:NovaGadgetFlashBangGrenades": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "spec-ops-nova:NovaWeaponCanisterRifleSnipe": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spec-ops-nova:NovaPsiStrike": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "spectre:RogueGhostCloak": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spectre:Obliterate": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spectre:SpectreNuke": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "spectre:UltrasonicPulse": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "stetmann:GuardianShield": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "super-space-starship:SuperStimpackNova": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "swann:DutchPlaceTurret": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "swarm-hostmp:MorphToSwarmHostBurrowedMP": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "swarm-hostmp:SpawnLocustsTargeted": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tal-mothership:FlagshipTimeBomb": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tal-mothership:SOAMothershipBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "tal-mothership:SOAMothershipLineAttack": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tempest-purifier:LightningBomb": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "talandar:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "talandar:DarkTemplarChampionBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "talandar:ThunderousCharge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "talandar:FenixWhirlwind": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tassadar:Feedback": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "tassadar:PsiStorm": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "mengsk-marauder:StimpackMarauder": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "anteplott:GhostCloak": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "terra-tron:AmonTentacleA": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "terra-tron:VoidSentryBlackHole": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "the-last-dominator:HybridDominatorVoidGravitonPrison": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "the-last-dominator:ScannerSweep": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "torrasque:BurrowTorrasqueDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "torrasque:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "torrasque:DehakaLeap": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "torrasque:NoxiousCreepStukov": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "torrasque:PoisonNova": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "torrasque:UltraliskBurrowCharge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tychus:TheMorosDevice": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "tychus:BonesTossGrenade": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "roach-vile:HotSBurrowVileDown": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "viper:BlindingCloud": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "void-ray:VoidRaySwarmDamageBoost": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "void-seeker:VoidSeekerPhaseMineBlast": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "void-thrasher:KaiserWormScourgeMissile": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "void-thrasher:VoidThrasherLightningAoE": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "vorazun-champion:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "vorazun-champion:DarkTemplarChampionDeepShadows": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "vorazun-champion:VorazunShadowFury": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "vorazun-champion:VorazunShadowDash": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "vulture:VultureSpiderMines": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "marine-warfield:EMP": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "war-pig:Stimpack": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "warp-prism:PhasingMode": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "widow-mine:WidowMineAttack": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "widow-mine:WidowMineBurrow": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "xelnaga-kerrigan:KerriganEpilogue03Extinction": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "xelnaga-kerrigan:KerriganEpilogue03QuantumRay": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "xelnaga-kerrigan:SOAMothershipGravitonPulse": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "yeti:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "yeti:ZeratulBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "yeti-momma:Charge": {
+    "supportsAutocast": true,
+    "defaultOn": true,
+    "enabled": true
+  },
+  "yeti-momma:DehakaLeap": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "yeti-momma:ZeratulBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  },
+  "zeratul:ZeratulBlink": {
+    "supportsAutocast": false,
+    "defaultOn": false,
+    "enabled": true
+  }
+}

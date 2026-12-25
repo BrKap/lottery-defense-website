@@ -1,0 +1,46 @@
+{
+  "artanis:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "zealot-shakuras:ShadowCharge": {
+    "classification": "source-control-only",
+    "reason": "Movement, cloak and collision suppression; these do not add a damage estimate to the stationary average."
+  },
+  "zealot-shakuras:ShadowChargeStun": {
+    "classification": "source-control-only",
+    "reason": "Enemy stun/slow effects are outside average DPS scope; the reviewed source chain adds no damage or amplification estimate."
+  },
+  "omegalisk:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "zealot-purifier:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "spec-ops-nova:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "talandar:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "torrasque:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "vorazun-champion:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "yeti:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  },
+  "yeti-momma:Charge": {
+    "classification": "source-control-only",
+    "reason": "Movement only; repositioning is outside the stationary average DPS model. The ordinary attack remains in primary DPS."
+  }
+}

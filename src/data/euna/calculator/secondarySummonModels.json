@@ -1,0 +1,44 @@
+[
+  {
+    "id": "queen-classic:SpawnBroodlings",
+    "unitId": "queen-classic",
+    "catalogId": "QueenClassic",
+    "name": "Spawn Broodlings",
+    "baseDamage": 40,
+    "damageKind": "Melee",
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 80,
+    "minimumLocalInterval": 0,
+    "child": {
+      "catalogId": "Broodling",
+      "targetPlane": "ground-only",
+      "baseDamage": 5,
+      "damageKind": "Melee",
+      "armorReduction": "1",
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeFactor": "1.1",
+      "childrenPerCast": 1,
+      "basePeriodTicks": 12.80078125,
+      "randomDelayMin": "-0.0625",
+      "randomDelayMax": "0.125",
+      "lifetime": "8",
+      "lifetimeRandomMax": "0.3",
+      "friendlyBuffIds": [
+        "stetmann:GuardianShield"
+      ],
+      "childBehaviors": [
+        "GuardianShield",
+        "DamageDouble222223",
+        "DamageDouble2222232",
+        "DamageDouble22223223222332",
+        "UnknownBehavior10",
+        "UnknownBehavior104",
+        "UnknownBehavior1042",
+        "UnknownBehavior10422",
+        "UnknownBehavior104222"
+      ]
+    }
+  }
+]

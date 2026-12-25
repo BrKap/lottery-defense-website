@@ -1,0 +1,23 @@
+[
+  {
+    "id": "tempest-purifier:LightningBomb",
+    "unitId": "tempest-purifier",
+    "catalogId": "TempestPurifier",
+    "name": "Lightning Bomb",
+    "baseDamage": 6.875,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "pulses": 20,
+    "baseEnergyRegen": 10,
+    "energyCost": 130,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade3",
+    "upgradeStat": "raceUpgradePMech",
+    "upgradeFactor": "1.1",
+    "supportCastBudget": "talTempest",
+    "directTargetPlane": "ground-and-air",
+    "singleTargetSalvo": true,
+    "guaranteedDebuff": "primary",
+    "assumption": "Single-target Spell ticks use Protoss Mech research, with Lightning Bomb\u2019s own damage amplification applied once. The cast and main-target lifetime averages are shared with the support estimate. Fresh-target availability and ordinary attack loss remain approximate."
+  }
+]

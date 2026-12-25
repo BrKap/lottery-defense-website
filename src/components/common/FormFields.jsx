@@ -1,11 +1,11 @@
 import React from 'react';
-import { toNumber } from '../../pages/LotteryDefense/EUNA/utils/calculatorHelpers';
+import { toNumber } from '../../core/calculator/calculatorHelpers';
 
-export function InputField({ label, value, onChange, options }) {
+export function InputField({ label, value, onChange, options, disabled = false }) {
   return (
     <label className="stacked-field">
       <span>{label}</span>
-      <select value={value} onChange={(event) => onChange(event.target.value)}>
+      <select disabled={disabled} value={value} onChange={(event) => onChange(event.target.value)}>
         {options.map((option) => (
           <option key={option} value={option}>
             {option}
@@ -31,12 +31,13 @@ export function NumberField({ label, value, onChange, min, max }) {
   );
 }
 
-export function CheckboxField({ label, checked, onChange }) {
+export function CheckboxField({ label, checked, onChange, disabled = false }) {
   return (
     <label className="stacked-checkbox-field">
       <span>{label}</span>
       <input
         type="checkbox"
+        disabled={disabled}
         checked={checked}
         onChange={(event) => onChange(event.target.checked)}
       />

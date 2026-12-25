@@ -1,0 +1,79 @@
+[
+  {
+    "id": "spec-ops-nova:NovaPsiStrike",
+    "unitId": "spec-ops-nova",
+    "name": "Nova Weapon Psi Blade",
+    "baseDamage": 30000,
+    "damageKind": "NoProc",
+    "areaDamageKind": "NoProc",
+    "pulses": 1,
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 80,
+    "minimumLocalInterval": 0,
+    "areaShape": "radial",
+    "extendByUnitRadius": true,
+    "directTargetPlane": "ground-impact",
+    "areaTargetPlane": "Ground",
+    "stationarySearch": {
+      "acquisitionRange": 3,
+      "casterRadius": 0.375,
+      "hitRateBenchmarks": [
+        {
+          "regen": 10,
+          "normalRate": 0.125,
+          "halfClockLocalRate": 0.125
+        },
+        {
+          "regen": 80,
+          "normalRate": 1.0,
+          "halfClockLocalRate": 1.0
+        },
+        {
+          "regen": 100,
+          "normalRate": 1.0,
+          "halfClockLocalRate": 1.263157894736842
+        },
+        {
+          "regen": 120,
+          "normalRate": 0.6666666666666666,
+          "halfClockLocalRate": 1.0526315789473684
+        },
+        {
+          "regen": 140,
+          "normalRate": 0.5,
+          "halfClockLocalRate": 0.5714285714285714
+        },
+        {
+          "regen": 160,
+          "normalRate": 0,
+          "halfClockLocalRate": 0
+        },
+        {
+          "regen": 1000,
+          "normalRate": 0,
+          "halfClockLocalRate": 0
+        }
+      ]
+    },
+    "splashRings": [
+      {
+        "radius": 1,
+        "fraction": "1"
+      }
+    ],
+    "ordinaryHitBenchmarks": [
+      {
+        "regen": 10,
+        "disabled": 370,
+        "enabled": 366
+      },
+      {
+        "regen": 80,
+        "disabled": 94,
+        "enabled": 88
+      }
+    ],
+    "assumption": "One armor-free NoProc hit per ground enemy reached in the stationary search. Airborne targets can trigger a cast and spend energy. Only ground enemies take damage. The main-target mean assumes a uniform acquired-target distance across the nominal range plus body sizes. High-regeneration rates interpolate repeated-hit controls on persistent targets at normal and half clocks. Travel, new targets entering the search and time spent without an eligible enemy are excluded. Ordinary DPS separately accounts for measured attack losses."
+  }
+]

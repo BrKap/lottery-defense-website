@@ -1,0 +1,6 @@
+{
+  "talandar:ThunderousCharge": {
+    "classification": "control-only",
+    "reason": "Movement and two-second stun only. The resolved charge behavior chain adds no damage or damage amplification; the ordinary two-hit weapon remains in primary DPS. Repositioning and crowd control are outside the stationary average."
+  }
+}

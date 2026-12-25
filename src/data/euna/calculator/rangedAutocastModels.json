@@ -1,0 +1,57 @@
+[
+  {
+    "id": "commando-raynor:RaynorC4",
+    "unitId": "commando-raynor",
+    "catalogId": "Raynor",
+    "name": "C4 Charge",
+    "directTargetPlane": "ground-and-air",
+    "baseDamage": 190,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "pulses": 1,
+    "armorReduction": "1.5",
+    "baseEnergyRegen": 10,
+    "energyCost": 200,
+    "minimumLocalInterval": 0,
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "extendByUnitRadius": true,
+    "searchOriginRadius": 0,
+    "splashRings": [
+      {
+        "radius": 2.5,
+        "fraction": "1",
+        "maxExtraTargets": 4
+      }
+    ],
+    "upgradeTrack": "UnknownUpgrade33",
+    "upgradeStat": "raceUpgradeTBio",
+    "upgradeFactor": "1.1"
+  },
+  {
+    "id": "tychus:BonesTossGrenade",
+    "unitId": "tychus",
+    "catalogId": "TychusCommando",
+    "name": "Toss Grenade",
+    "directTargetPlane": "ground-impact",
+    "baseDamage": 175,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "pulses": 1,
+    "armorReduction": "1.5",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0,
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "extendByUnitRadius": true,
+    "searchOriginRadius": 0,
+    "splashRings": [
+      {
+        "radius": 2,
+        "fraction": "1",
+        "maxExtraTargets": 3
+      }
+    ]
+  }
+]

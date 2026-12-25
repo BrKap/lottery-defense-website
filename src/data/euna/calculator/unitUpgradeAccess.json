@@ -1,0 +1,1229 @@
+{
+  "metadata": {
+    "mapVersion": "23.4",
+    "counts": {
+      "level": 45,
+      "armor": 47,
+      "lb": 43
+    }
+  },
+  "units": {
+    "adept": {
+      "catalogId": "Adept",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "alarak-champion": {
+      "catalogId": "AlarakChampion",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "anteplott": {
+      "catalogId": "Anteplott",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "archon": {
+      "catalogId": "Archon",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "archon2": {
+      "catalogId": "Archon2",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "artanis": {
+      "catalogId": "ArtanisVoid",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "artifact": {
+      "catalogId": "Artifact",
+      "level": true,
+      "armor": true,
+      "lb": false,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "artosilope": {
+      "catalogId": "Artosilope",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "auto-turret": {
+      "catalogId": "AutoTurret",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "broodlord": {
+      "catalogId": "BroodLord",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "brutalisk": {
+      "catalogId": "Brutalisk",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "spear-of-adun": {
+      "catalogId": "CarrierAiur",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "colossus": {
+      "catalogId": "Colossus",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "colossus-purifier": {
+      "catalogId": "ColossusPurifier",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "colossus-taldarim": {
+      "catalogId": "ColossusTaldarim",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "corsairmp": {
+      "catalogId": "CorsairMP",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "dark-archon": {
+      "catalogId": "DarkArchon",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "dark-templar": {
+      "catalogId": "DarkTemplar",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "dark-templar-taldarim": {
+      "catalogId": "DarkTemplarTaldarim",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "diamondback": {
+      "catalogId": "Diamondback",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "dog": {
+      "catalogId": "Dog",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "dominion-kill-team": {
+      "catalogId": "DominionKillTeam",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "laser-drill": {
+      "catalogId": "DrakkenLaserDrill",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "drone": {
+      "catalogId": "Drone",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "talandar": {
+      "catalogId": "FenixChampion",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "fusion-reactor": {
+      "catalogId": "FusionReactor",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "gorgon-cruiser": {
+      "catalogId": "GehennaCruiser",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "ghost": {
+      "catalogId": "Ghost",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "ghost-alternate": {
+      "catalogId": "GhostAlternate",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "ghost-laser-lines": {
+      "catalogId": "GhostLaserLines",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "ghost-nova": {
+      "catalogId": "GhostNova",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "goliath": {
+      "catalogId": "Goliath",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "hammer-security": {
+      "catalogId": "HammerSecurity",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "hercules": {
+      "catalogId": "Hercules",
+      "level": true,
+      "armor": true,
+      "lb": false,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "high-templar": {
+      "catalogId": "HighTemplar",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "high-templar-taldarim": {
+      "catalogId": "HighTemplarTaldarim",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "torrasque": {
+      "catalogId": "HotSTorrasque",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "hybrid": {
+      "catalogId": "Hybrid",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "hybrid-behemoth": {
+      "catalogId": "HybridBehemoth",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "hybrid-dominator": {
+      "catalogId": "HybridDominator",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "the-last-dominator": {
+      "catalogId": "HybridDominatorVoid",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "hybrid-nemesis": {
+      "catalogId": "HybridNemesis",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "hydralisk": {
+      "catalogId": "Hydralisk",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "hyperion": {
+      "catalogId": "HyperionKorhal",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "immortal": {
+      "catalogId": "Immortal",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "immortal2": {
+      "catalogId": "Immortal2",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "immortal-shakuras": {
+      "catalogId": "ImmortalShakuras",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "infested-stukov": {
+      "catalogId": "InfestedStukov",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "k5-kerrigan": {
+      "catalogId": "K5Kerrigan",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "karak-female": {
+      "catalogId": "KarakFemale",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "karak-male": {
+      "catalogId": "KarakMale",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "karass": {
+      "catalogId": "Karass",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "karax-champion": {
+      "catalogId": "KaraxChampion",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "kerrigan-char": {
+      "catalogId": "KerriganChar",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "xelnaga-kerrigan": {
+      "catalogId": "KerriganEpilogue03",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "sarah-kerrigan": {
+      "catalogId": "KerriganGhostLab",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "kraith": {
+      "catalogId": "Kraith",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "laserra": {
+      "catalogId": "Lasarra",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "leviathan": {
+      "catalogId": "Leviathan",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "liberator": {
+      "catalogId": "Liberator",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "terra-tron": {
+      "catalogId": "Loki",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "lurker": {
+      "catalogId": "Lurker",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "lurkermp": {
+      "catalogId": "LurkerMP",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "lyote": {
+      "catalogId": "Lyote",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "marauder": {
+      "catalogId": "Marauder",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "marine": {
+      "catalogId": "Marine",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "marine-warfield": {
+      "catalogId": "MarineWarfield",
+      "level": false,
+      "armor": true,
+      "lb": false,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "mengsk-diamondback": {
+      "catalogId": "MengskDiamondback",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "mengsk-marauder": {
+      "catalogId": "MengskMarauder",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "mengsk-thor": {
+      "catalogId": "MengskThor",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "merc-reaper": {
+      "catalogId": "MercReaper",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "mohandar": {
+      "catalogId": "Mohandar",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "monitor": {
+      "catalogId": "Monitor",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "mothership-core": {
+      "catalogId": "MothershipCore",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "murloc-marine": {
+      "catalogId": "MurlocMarine",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "nova": {
+      "catalogId": "Nova",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "spec-ops-nova": {
+      "catalogId": "NovaHero",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "nydus": {
+      "catalogId": "NydusCanalAttacker",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "odin": {
+      "catalogId": "Odin",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "omegalisk": {
+      "catalogId": "Omegalisk",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "overmind": {
+      "catalogId": "Overmind",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "primal-hydralisk": {
+      "catalogId": "PrimalHydralisk",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "primal-roach": {
+      "catalogId": "PrimalRoach",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "primal-sunken-colony": {
+      "catalogId": "PrimalSunkenColony",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "hybridlope": {
+      "catalogId": "PrimalUltralisk",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "purifier": {
+      "catalogId": "Purifier",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "queen-classic": {
+      "catalogId": "QueenClassic",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "ravasaur": {
+      "catalogId": "Ravasaur",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "raven": {
+      "catalogId": "Raven",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "commando-raynor": {
+      "catalogId": "Raynor",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "raynor-commando": {
+      "catalogId": "RaynorCommando",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "redstone-lava-critter-injured": {
+      "catalogId": "RedstoneLavaCritterInjured",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "roach": {
+      "catalogId": "Roach",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "roach-vile": {
+      "catalogId": "RoachVile",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "pirate-capital-ship": {
+      "catalogId": "SJPirateCapitalShip",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "tal-mothership": {
+      "catalogId": "SOAMothershipv4",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "scantipede": {
+      "catalogId": "Scantipede",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "science-vessel": {
+      "catalogId": "ScienceVessel",
+      "level": false,
+      "armor": true,
+      "lb": false,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "super-space-starship": {
+      "catalogId": "Scout",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "selendis": {
+      "catalogId": "Selendis",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "sentry": {
+      "catalogId": "Sentry",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "sentry2": {
+      "catalogId": "Sentry2",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "sentry-purifier": {
+      "catalogId": "SentryPurifier",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "siege-breaker": {
+      "catalogId": "SiegeBreaker",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "siege-tank": {
+      "catalogId": "SiegeTank",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "spartan-company": {
+      "catalogId": "SpartanCompany",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "spectre": {
+      "catalogId": "Spectre",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "spore-cannon": {
+      "catalogId": "SporeCannon",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "stalker": {
+      "catalogId": "Stalker",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "stalker2": {
+      "catalogId": "Stalker2",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "stalker-purifier": {
+      "catalogId": "StalkerPurifier",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "stetmann": {
+      "catalogId": "Stetmann",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "stone-zealot": {
+      "catalogId": "StoneZealot",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "swann": {
+      "catalogId": "Swann",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "swarm-hostmp": {
+      "catalogId": "SwarmHostMP",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "amon": {
+      "catalogId": "Talis",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "tassadar": {
+      "catalogId": "Tassadar",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "tauren-space-marine": {
+      "catalogId": "TaurenSpaceMarine",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "tempest": {
+      "catalogId": "Tempest",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "tempest-purifier": {
+      "catalogId": "TempestPurifier",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "titan-mech-assault": {
+      "catalogId": "TitanMechAssault",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "titan-mech-fighter": {
+      "catalogId": "TitanMechFighter",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "tosh": {
+      "catalogId": "Tosh",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "tychus": {
+      "catalogId": "TychusCommando",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "ursadak-female": {
+      "catalogId": "UrsadakFemale",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "ursadak-male-exotic": {
+      "catalogId": "UrsadakMaleExotic",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "viper": {
+      "catalogId": "Viper",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "void-ray": {
+      "catalogId": "VoidRay",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "destroyer": {
+      "catalogId": "VoidRayTaldarim",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "void-seeker": {
+      "catalogId": "VoidSeeker",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "void-thrasher": {
+      "catalogId": "VoidThrasherWalker",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "vorazun-champion": {
+      "catalogId": "VorazunChampion",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "vulture": {
+      "catalogId": "Vulture",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "war-hound": {
+      "catalogId": "WarHound",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "war-pig": {
+      "catalogId": "WarPig",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "warbot": {
+      "catalogId": "Warbot",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "warp-prism": {
+      "catalogId": "WarpPrism",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "widow-mine": {
+      "catalogId": "WidowMine",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "yeti": {
+      "catalogId": "Yeti",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "yeti-momma": {
+      "catalogId": "YetiMomma",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "zealot": {
+      "catalogId": "Zealot",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "zealot2": {
+      "catalogId": "Zealot2",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "zealot-purifier": {
+      "catalogId": "ZealotPurifier",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "zealot-shakuras": {
+      "catalogId": "ZealotShakuras",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "zeratul": {
+      "catalogId": "Zeratul",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    },
+    "flower": {
+      "catalogId": "ZerusAlienTreeWalker",
+      "level": true,
+      "armor": true,
+      "lb": true,
+      "enhancementAbilities": [
+        "UnknownAbil333222223",
+        "UnknownAbil3332222232",
+        "UnknownAbil33322222322"
+      ]
+    },
+    "helper-roachling": {
+      "catalogId": "Roachling",
+      "level": false,
+      "armor": false,
+      "lb": false,
+      "enhancementAbilities": []
+    }
+  }
+}

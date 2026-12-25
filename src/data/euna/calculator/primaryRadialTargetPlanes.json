@@ -1,0 +1,26 @@
+{
+  "archon": {
+    "areaTargetPlane": "Both"
+  },
+  "archon2": {
+    "areaTargetPlane": "Both"
+  },
+  "dark-archon": {
+    "areaTargetPlane": "Both"
+  },
+  "destroyer": {
+    "areaTargetPlane": "Both"
+  },
+  "ravasaur": {
+    "areaTargetPlane": "Both"
+  },
+  "titan-mech-fighter": {
+    "areaTargetPlane": "Both"
+  },
+  "ursadak-female": {
+    "areaTargetPlane": "Both"
+  },
+  "xelnaga-kerrigan": {
+    "areaTargetPlane": "Both"
+  }
+}

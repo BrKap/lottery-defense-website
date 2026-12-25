@@ -1,0 +1,6 @@
+{
+  "terra-tron:VoidSentryBlackHole": {
+    "classification": "source-control-only",
+    "reason": "Enemy pull, stun and collision/height control only. The reviewed map/dependency chain contains no damage or damage amplification. Repositioning is outside the average DPS model."
+  }
+}

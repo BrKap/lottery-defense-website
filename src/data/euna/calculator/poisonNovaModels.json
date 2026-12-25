@@ -1,0 +1,29 @@
+[
+  {
+    "extendByUnitRadius": true,
+    "searchOriginRadius": 0.4375,
+    "id": "torrasque:PoisonNova",
+    "unitId": "torrasque",
+    "name": "Poison Nova",
+    "baseDamage": 280,
+    "pulses": 1,
+    "armorReduction": "0.75",
+    "baseEnergyRegen": 10,
+    "energyCost": 120,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade34",
+    "upgradeStat": "raceUpgradeZerg",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "directTargetPlane": "ground-only",
+    "areaTargetPlane": "Both",
+    "splashRings": [
+      {
+        "radius": 3,
+        "fraction": "1",
+        "maxExtraTargets": 5
+      }
+    ],
+    "assumption": "One eligible ground enemy anchors each autocast. Nearby ground and airborne enemies share the remaining five contacts. Prison amplification applies to its share of those extra contacts."
+  }
+]

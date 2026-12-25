@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hyperion:HyperionKorhalYamato",
+    "unitId": "hyperion",
+    "name": "Hyperion Yamato",
+    "baseDamage": 150.0,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 100.0,
+    "minimumLocalInterval": 1.0,
+    "directTargetPlane": "ground-only",
+    "assumption": "Ground targets only. Enemy lifts can lower the share of successful casts."
+  },
+  {
+    "id": "gorgon-cruiser:SJPirateYamato",
+    "unitId": "gorgon-cruiser",
+    "name": "Gorgon Yamato",
+    "baseDamage": 3000.0,
+    "armorReduction": "0.9",
+    "baseEnergyRegen": 10,
+    "energyCost": 100.0,
+    "minimumLocalInterval": 1.0,
+    "directTargetPlane": "ground-and-air",
+    "assumption": "Targets ground and air. Graviton Prison increases Yamato damage during its estimated target coverage."
+  },
+  {
+    "id": "pirate-capital-ship:SJPirateYamato",
+    "unitId": "pirate-capital-ship",
+    "name": "Pirate Yamato",
+    "baseDamage": 3000.0,
+    "armorReduction": "0.9",
+    "baseEnergyRegen": 10,
+    "energyCost": 100.0,
+    "minimumLocalInterval": 1.0,
+    "directTargetPlane": "ground-and-air",
+    "assumption": "Targets ground and air. Graviton Prison increases Yamato damage during its estimated target coverage."
+  }
+]

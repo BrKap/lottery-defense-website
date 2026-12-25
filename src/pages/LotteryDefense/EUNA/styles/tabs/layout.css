@@ -1,0 +1,182 @@
+.calculator-page {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.calculator-page > * {
+  min-width: 0;
+}
+
+.unit-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.calculator-hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.hero-summary-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+.breadcrumb-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.calculator-tabs {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.calculator-main-layout {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr) 280px;
+  gap: 1rem;
+  align-items: start;
+}
+
+.calculator-center-column,
+.calculator-sidebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.section-heading-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.section-heading-row.compact-gap {
+  margin-bottom: 0.75rem;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.overview-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.mock-config-list,
+.tag-list,
+.upgrade-pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.mock-config-list span {
+  padding: 0.45rem 0.65rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color-soft);
+}
+
+.placeholder-config-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.preset-layout-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.upgrade-groups-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.notes-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (max-width: 1200px) {
+  .calculator-main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .control-grid,
+  .overview-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .calculator-hero,
+  .unit-builder-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .control-grid,
+  .overview-stats-grid,
+  .preset-layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 0.25rem;
+  }
+}
+
+/* Keep wide controls inside their own scrolling regions. */
+.calculator-main-layout > *, .calculator-center-column, .calculator-sidebar,
+.sp-upgrade-content, .config-card, .stacked-field, .rune-editor-grid > * { min-width: 0; }
+.calculator-tabs > button { flex-shrink: 0; }
+.preset-layout-grid input, .preset-layout-grid select { max-width: 100%; }
+.config-card { overflow-wrap: anywhere; }
+
+.unit-ability-groups { display: grid; gap: .75rem; margin-top: 1rem; }
+.unit-ability-group { border: 1px solid #52647c; border-radius: .6rem; background: #202e43; color: #f1f5fb; }
+.unit-ability-group > summary { padding: .85rem 1rem; cursor: pointer; font-weight: 650; }
+.unit-ability-group > summary span { margin-left: .75rem; color: #bfcee3; font-weight: 400; font-size: .85rem; }
+.unit-ability-group > .ability-grid { padding: 0 .85rem .85rem; }
+.unit-ability-group .ability-card { background: #293b54; color: #f1f5fb; border-color: #586f8c; }
+.unit-ability-group .ability-card small { color: #c6d5e8; }
+.unit-ability-group .ability-card label { color: #f5f8ff; }
+
+.unit-ability-group .ability-card > label { display: flex; align-items: center; gap: .5rem; font-weight: 600; }
+.unit-ability-group .ability-card > small { display: block; margin: .35rem 0 .6rem; }
+
+.ability-categories { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.ability-categories button { flex: 1 1 9rem; padding: .65rem .9rem; border: 1px solid #718caa; border-radius: .5rem; background: #23374e; color: #eaf3ff; cursor: pointer; font: inherit; }
+.ability-categories button[aria-pressed="true"] { background: #d4eaff; color: #102d46; border-color: #a7d4ff; font-weight: 650; }
+.ability-categories button:hover { border-color: #c2e3ff; }
+.ability-categories button:focus-visible { outline: 3px solid #85d2ff; outline-offset: 3px; }

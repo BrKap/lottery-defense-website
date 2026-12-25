@@ -1,0 +1,49 @@
+[
+  {
+    "id": "artifact:EnergyNova",
+    "unitId": "artifact",
+    "name": "Energy Nova",
+    "baseDamage": 100,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "armorReduction": "1",
+    "pulses": 5,
+    "energyCost": 90,
+    "baseEnergyRegen": 10,
+    "minimumLocalInterval": "5",
+    "areaShape": "radial",
+    "initialAreaHit": {
+      "baseDamage": 200,
+      "damageKind": "Splash",
+      "armorReduction": "1",
+      "targetPlane": "ground-and-air"
+    },
+    "splashRings": [
+      {
+        "radius": 25,
+        "fraction": "1"
+      },
+      {
+        "radius": 30,
+        "fraction": "1",
+        "pulses": 0
+      }
+    ],
+    "artifactResearch": {
+      "raceStats": [
+        "raceUpgradePMech",
+        "raceUpgradePBio",
+        "raceUpgradeTMech",
+        "raceUpgradeTBio",
+        "raceUpgradeZerg",
+        "raceUpgradeNeutral"
+      ],
+      "raceDamagePerLevel": "0.5",
+      "skillDamagePerLevel": 10,
+      "skillLevelCap": 100
+    },
+    "assumption": "One initial Splash hit within 30 units and five periodic Splash hits within 25. Each hit uses its own damage and armor calculation. Both parts hit ground or airborne enemies and receive Graviton Prison amplification when applicable. Periodic damage also gains race research and one base damage per ten skill-damage points from runes and SP. Cast rate assumes an eligible enemy stays within autocast range. The initial and periodic target counts are editable in Build Units."
+  }
+]

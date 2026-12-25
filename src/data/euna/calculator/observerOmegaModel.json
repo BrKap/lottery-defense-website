@@ -1,0 +1,13 @@
+{
+  "id": "rogue-purifier:RoguePurifierShieldDroneHangar",
+  "unitId": "rogue-purifier",
+  "magazineId": "RoguePurifierShieldDroneHangar",
+  "droneId": "RoguePurifierSupportDroneB",
+  "catalogAbilityId": "CorruptionKR",
+  "sharedBehaviorId": "Corruption",
+  "dronesPerUnit": 2,
+  "baseEnergyRegen": 5,
+  "energyCost": 40,
+  "localCooldown": "0.25",
+  "acquireRadius": 8
+}

@@ -1,0 +1,26 @@
+{
+  "id": "rogue-purifier:RoguePurifierAssaultDroneHangar",
+  "unitId": "rogue-purifier",
+  "name": "Observer Alpha",
+  "catalogId": "RoguePurifierSupportDroneA",
+  "weapon": "RoguePurifierSupportDroneAWeapon",
+  "effect": "RoguePurifierSupportDroneADamage",
+  "damageKind": "Ranged",
+  "armorReduction": "1",
+  "attacks": 2,
+  "baseDamage": 125,
+  "basePeriodTicks": 80,
+  "baseInterval": 5,
+  "defensePen": 0,
+  "upgradeTrack": "UnknownUpgrade3",
+  "upgradeStat": "raceUpgradePMech",
+  "upgradeFactor": "1.1",
+  "targetEligibility": {
+    "ground": true,
+    "air": true
+  },
+  "magazine": {
+    "childCount": 2
+  },
+  "assumption": "Assumes both automatically deployed drones stay active with continuous target access. Each uses its own entry-rank average and shared profile stats, including the Ranged critical average. Parent-only upgrades do not transfer. Live stationary controls verified two drones and a 5-local-second weapon period. The NA tooltip says 4 seconds. Startup and recall downtime remain approximate."
+}

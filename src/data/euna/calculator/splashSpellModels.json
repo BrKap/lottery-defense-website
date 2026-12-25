@@ -1,0 +1,26 @@
+[
+  {
+    "id": "void-seeker:VoidSeekerPhaseMineBlast",
+    "unitId": "void-seeker",
+    "name": "Phase Mine Blast",
+    "baseDamage": 27,
+    "pulses": 5,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 1.5,
+    "upgradeTrack": "UnknownUpgrade3",
+    "upgradeStat": "raceUpgradePMech",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "splashRings": [
+      {
+        "radius": 1,
+        "fraction": "1",
+        "maxExtraTargets": 2
+      }
+    ],
+    "directTargetPlane": "ground-only",
+    "areaTargetPlane": "Ground"
+  }
+]

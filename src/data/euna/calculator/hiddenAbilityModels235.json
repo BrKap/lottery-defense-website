@@ -1,0 +1,80 @@
+{
+  "selfBuffs": [
+    {
+      "unitId": "prometheus-company",
+      "unitName": "Prometheus Company",
+      "command": "StimpackMarauderKR",
+      "name": "Stimpack",
+      "attackSpeedMultiplier": "1.5",
+      "duration": 20,
+      "energyCost": 0,
+      "baseEnergyRegen": 0,
+      "cooldown": 30,
+      "description": "While attacking, autocasts a 1.5× attack-speed multiplier for 20 local seconds on a 30-second local cooldown. This sustained estimate uses the inherited Stimpack effect."
+    },
+    {
+      "unitId": "miles-blaze-lewis",
+      "unitName": "Miles “Blaze” Lewis",
+      "command": "StimpackMarauderKR",
+      "name": "Stimpack",
+      "attackSpeedMultiplier": "1.5",
+      "duration": 20,
+      "energyCost": 0,
+      "baseEnergyRegen": 0,
+      "cooldown": 30,
+      "description": "While attacking, autocasts a 1.5× attack-speed multiplier for 20 local seconds on a 30-second local cooldown. This sustained estimate uses the inherited Stimpack effect."
+    },
+    {
+      "unitId": "sky-fury",
+      "unitName": "Sky Fury",
+      "command": "MedivacSpeedBoost",
+      "name": "Speed Boost",
+      "attackSpeedMultiplier": "1.25",
+      "duration": 8,
+      "energyCost": 250,
+      "baseEnergyRegen": 10,
+      "cooldown": 0,
+      "description": "Costs 250 energy and grants a 1.25× attack-speed multiplier for eight local seconds. The estimate uses sustained regeneration and assumes regular access to enemies."
+    }
+  ],
+  "additional": [
+    {
+      "unitId": "xelnaga-construct",
+      "unitName": "Xel'Naga Construct",
+      "command": "XelNagaConstructSmash",
+      "name": "Smash",
+      "status": "control",
+      "defaultOn": true,
+      "description": "Native casts deal no damage. The NA map removes the damage step and uses a 0.02-local-second attack suppression."
+    },
+    {
+      "unitId": "amon-xelnaga-construct",
+      "unitName": "Amon's Xel'Naga Construct",
+      "command": "XelNagaConstructSmash",
+      "name": "Smash",
+      "status": "control",
+      "defaultOn": true,
+      "description": "Native casts deal no damage. The NA map removes the damage step and uses a 0.02-local-second attack suppression."
+    },
+    {
+      "unitId": "zeus-bomber", "unitName": "Zeus Bomber", "command": "SJPirateLightningStormKR", "name": "Lightning Storm",
+      "status": "control", "defaultOn": true,
+      "description": "Verified default-on ground stun. Live casts spent energy and dealt zero damage. Stationary paired tests found the same Repel and ordinary attack counts with Storm on or off."
+    },
+    {
+      "unitId": "miles-blaze-lewis", "unitName": "Miles “Blaze” Lewis", "command": "UltrasonicPulse", "name": "Oil Spill",
+      "status": "control", "defaultOn": true,
+      "description": "Applies a slow and prevents cloaking. No direct damage or armor change was found in its source path."
+    },
+    {
+      "unitId": "apocalisk", "unitName": "Apocalisk", "command": "Charge", "name": "Charge",
+      "status": "control", "defaultOn": true,
+      "description": "Closes the distance to the target. The attached Charge is a movement augment."
+    },
+    {
+      "unitId": "narud", "unitName": "Narud", "command": "LightofAiur", "name": "Light of Aiur",
+      "status": "control", "defaultOn": true,
+      "description": "Detection and reveal. No sustained direct DPS is assigned to vision."
+    }
+  ]
+}

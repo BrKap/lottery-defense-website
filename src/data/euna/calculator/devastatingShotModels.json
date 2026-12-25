@@ -1,0 +1,20 @@
+[
+  {
+    "id": "infested-stukov:DevastatingShot",
+    "unitId": "infested-stukov",
+    "catalogId": "InfestedStukov",
+    "name": "Devastating Shot",
+    "baseDamage": 41,
+    "damageKind": "Spell",
+    "armorReduction": "1",
+    "pulses": 1,
+    "baseEnergyRegen": 10,
+    "energyCost": 125,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade33",
+    "upgradeStat": "raceUpgradeTBio",
+    "upgradeFactor": "1.1",
+    "supportCastBudget": "stukov",
+    "assumption": "One single-target Spell hit with full armor subtraction. Uses Terran Bio research. The five-second damage amplification starts after impact. A prior debuff can amplify the hit. Automatic coverage excludes the firing Stukov when its cast interval exceeds the debuff lifetime. Other Stukovs still contribute their average coverage. The cast rate assumes an eligible ground target is in range."
+  }
+]

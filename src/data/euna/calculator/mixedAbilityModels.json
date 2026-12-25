@@ -1,0 +1,28 @@
+[
+  {
+    "id": "hybrid-dominator:ZHybridPlasmaBlast",
+    "unitId": "hybrid-dominator",
+    "name": "Plasma Blast",
+    "baseDamage": 92,
+    "damageKind": "Splash",
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0.10009765625,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "additionalHits": [
+      {
+        "name": "Area hit",
+        "damageKind": "Spell",
+        "fraction": "0.25",
+        "count": 1,
+        "radius": 0.2,
+        "primaryFallback": true,
+        "targetPlane": "ground-and-air"
+      }
+    ],
+    "directTargetPlane": "ground-only"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "apocalisk:ImmortalShakurasShadowCannon",
+  "unitId": "apocalisk",
+  "name": "Shadow Cannon",
+  "baseDamage": 128,
+  "pulses": 8,
+  "armorReduction": "0.9",
+  "damageKind": "Ranged",
+  "upgradeTrack": "UnknownUpgrade32",
+  "upgradeStat": "raceUpgradeTMech",
+  "upgradeFactor": "1.1",
+  "baseEnergyRegen": 10,
+  "energyCost": 150,
+  "minimumLocalInterval": 3,
+  "localAcquisitionFloor": 3.46875,
+  "directTargetPlane": "ground-and-air",
+  "assumption": "Eight single-target Ranged hits per complete cast with Terran Mech research and 90% armor. Uses sustained energy and cooldown, assuming Hold Position with a target in range. Useful damage is capped at one enemy's full life and shields. Paired stationary tests at 10, 25 and 60 local regeneration support full ordinary attack uptime. A measured 3.46875-local-second recast estimate caps fast casts.",
+  "singleTargetSalvo": true
+}

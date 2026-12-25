@@ -1,0 +1,11 @@
+{
+  "id": "hologram-nemesis:VoidSentryMiniTimeWarp",
+  "unitId": "hologram-nemesis",
+  "baseEnergyRegen": "30",
+  "localCooldown": "1",
+  "energyCost": 200,
+  "armorLoss": "25",
+  "acquireRadius": "7",
+  "areaRadius": "1.25",
+  "fieldDuration": "10"
+}

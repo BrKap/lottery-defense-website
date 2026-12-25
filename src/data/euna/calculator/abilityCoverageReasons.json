@@ -1,0 +1,8 @@
+{
+  "hybrid-behemoth:ZHybridPsionicShockwave": {
+    "blockedAutomaticReason": "Manual orders deal damage, but the unmodified 23.4 command starts with autocast off and produced no automatic Spell hits and finished at full energy when enabled in isolated combat. The calculator excludes Shockwave until automatic use is verified with the map's own settings."
+  },
+  "torrasque:UltraliskBurrowCharge": {
+    "blockedAutomaticReason": "Requires completed HotSUltraliskBurrowCharge research. The recovered 23.4 scripts contain no grant for it. The similarly named upgrade leaves the command hidden, and isolated controls with the exact research granted recorded zero automatic casts. The calculator excludes Burrow Charge until an in-map unlock and automatic cast are verified."
+  }
+}

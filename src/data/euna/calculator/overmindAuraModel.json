@@ -1,0 +1,17 @@
+{
+  "spellId": "overmind:VoidSentryCombatChronoAura2",
+  "automaticAvailable": true,
+  "reason": "NA 23.5 measured 41.1% aura uptime on nearby recipients. AD stacks are separate.",
+  "validator": "CasterIsFiringWeapon",
+  "requiredWeapon": "BattlecruiserWeaponSwitch",
+  "actualWeapon": "NydusBeastFireBreath2",
+  "normalDurationSeconds": 16,
+  "hofRecipientDurationSeconds": 17,
+  "normalCooldownSeconds": 30,
+  "hofCooldownSeconds": 60,
+  "legacyFit": {
+    "duration": 13.5,
+    "cycle": 27,
+    "nominalFinalDamagePercent": 5
+  }
+}

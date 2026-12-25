@@ -1,0 +1,39 @@
+[
+  {
+    "id": "science-vessel:Irradiate",
+    "unitId": "science-vessel",
+    "catalogId": "ScienceVessel",
+    "name": "Irradiate",
+    "baseDamage": 11.89990234375,
+    "damageKind": "Ranged",
+    "armorReduction": "1",
+    "pulses": 15,
+    "baseEnergyRegen": 10,
+    "energyCost": 125,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade32",
+    "upgradeStat": "raceUpgradeTMech",
+    "upgradeFactor": "1.1",
+    "areaDamageKind": "Ranged",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "splashRings": [
+      {
+        "radius": 1.5,
+        "fraction": 1,
+        "maxExtraTargets": 3
+      }
+    ],
+    "supportCastBudget": "vessel",
+    "guaranteedDebuff": "primary",
+    "refreshingDebuff": {
+      "periodSeconds": 1
+    },
+    "initialAreaHit": {
+      "baseDamage": 1,
+      "damageKind": "Spell",
+      "armorReduction": "0",
+      "splashRings": [{"radius": 1.5, "fraction": 1}]
+    }
+  }
+]

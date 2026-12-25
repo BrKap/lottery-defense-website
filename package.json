@@ -4,6 +4,10 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
+    "build:optimizer": "node scripts/calculator/build-optimizer.mjs",
+    "benchmark:optimizer": "node scripts/calculator/benchmark-optimizer.mjs",
+    "test:calculator": "node --test --test-concurrency=5 \"tests/calculator-*.test.mjs\"",
+    "validate:calculator-data": "node scripts/calculator/validate-data.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"

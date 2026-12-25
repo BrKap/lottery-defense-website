@@ -1,0 +1,36 @@
+[
+  {
+    "id": "spear-of-adun:SOAPurifierBeam",
+    "unitId": "spear-of-adun",
+    "name": "Purifier Beam",
+    "baseDamage": 100,
+    "damageKind": "Spell",
+    "damageSource": "initial-child-periodic-context",
+    "pulses": 120,
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 400,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade3",
+    "upgradeStat": "raceUpgradePMech",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "allowPrimaryHitOverride": true,
+    "extendByUnitRadius": true,
+    "splashRings": [
+      {
+        "radius": 3,
+        "fraction": "1"
+      }
+    ],
+    "freshTargetField": {
+      "windup": 1.5,
+      "period": 0.125,
+      "firstHitDelay": 1.5625,
+      "localAcquisitionFloor": 0.5
+    },
+    "assumption": "A separate field applies up to 120 Spell pulses per stationary ground or airborne enemy. Graviton Prison applies to its share of damage contacts after deployment. Tested carrier damage bonuses do not transfer. Fresh enemies supply a shared cast budget. A fast caster may place more than one field before the first pulse wounds a target. Automatic main-target hits account for enemy lifetime and the field wind-up. Extra targets use average spread per pulse. Stationary controls found no ordinary attack loss. Field movement and simultaneous acquisition by multiple casters remain approximate."
+  }
+]

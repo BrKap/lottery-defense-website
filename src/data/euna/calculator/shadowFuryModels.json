@@ -1,0 +1,25 @@
+[
+  {
+    "id": "vorazun-champion:VorazunShadowFury",
+    "unitId": "vorazun-champion",
+    "catalogId": "VorazunChampion",
+    "name": "Shadow Fury",
+    "baseDamage": 160,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 200,
+    "minimumLocalInterval": 0,
+    "pulses": 8,
+    "channelBudget": "shadow-fury",
+    "directTargetPlane": "ground-only",
+    "durationLocal": "2.1",
+    "finalDelayLocal": "0.3",
+    "defaultCastFloorLocalSeconds": 2.125,
+    "saturatedStrikes": 7,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "description": "Eight total Spell strikes are shared among nearby ground enemies, not multiplied by target count. Uses skill damage and Protoss Bio research, with no armor subtraction or physical criticals despite the tooltip. Automatic availability defaults to 0%: Hold Position and explicit attack orders blocked autocast in native controls. Select an average for idle acquisition when a ground target is available. Ground availability also scales ordinary attack loss. At high regeneration a bounded strike-rate average accounts for recasts interrupting the eighth hit; interpolation between normal and saturated controls is estimated. Ordinary attack loss defaults to the clock-scaled controller and final-delay time; a manual override is available. Initial energy, exact orders, movement, targeting, interruption and overkill are excluded."
+  }
+]

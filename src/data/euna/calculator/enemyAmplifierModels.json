@@ -1,0 +1,48 @@
+[
+  {
+    "id": "amon:ArtanisStasisField",
+    "unitId": "amon",
+    "name": "Amon curse",
+    "behaviorId": "ArtanisStasisField",
+    "baseEnergyRegen": "10",
+    "fraction": "1.4",
+    "duration": 10.0,
+    "radius": 2.0,
+    "maxTargets": 5,
+    "energyCost": 0.0,
+    "cooldown": 6.0
+  },
+  {
+    "id": "spec-ops-nova:NovaGadgetFlashBangGrenades",
+    "unitId": "spec-ops-nova",
+    "name": "Nova flashbang",
+    "behaviorId": "FlashBangGrenade",
+    "baseEnergyRegen": "10",
+    "fraction": "1.4",
+    "duration": 4.0,
+    "radius": 3.0,
+    "maxTargets": 4294967295,
+    "energyCost": 0.0,
+    "cooldown": 15.0
+  },
+  {
+    "id": "corsairmp:CorsairMPDisruptionWeb",
+    "unitId": "corsairmp",
+    "name": "Corsair web",
+    "behaviorId": "CorsairMPDisruptionWeb",
+    "castTargetPlane": "Ground",
+    "areaTargetPlane": "Ground",
+    "baseEnergyRegen": "10",
+    "fraction": "1.15",
+    "duration": 10.300048828125,
+    "targetRefresh": {
+      "period": 0.25,
+      "count": 40,
+      "targetDuration": 0.300048828125
+    },
+    "radius": 3.0,
+    "maxTargets": 4294967295,
+    "energyCost": 200.0,
+    "cooldown": 1.0
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "id": "flower-mist",
+  "unitId": "flower",
+  "name": "Pollen of Mist",
+  "behaviorId": "OracleRevelation22",
+  "baseEnergyRegen": "10",
+  "fraction": "1.1",
+  "duration": 33.4375,
+  "radius": 50,
+  "areaTargetPlane": "Ground",
+  "maxTargets": 4294967295,
+  "energyCost": 100,
+  "cooldown": 5
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "high-templar-taldarim:VoidHighTemplarPsiOrb",
+    "unitId": "high-templar-taldarim",
+    "catalogId": "HighTemplarTaldarim",
+    "name": "Psi Orb",
+    "baseDamage": 7.5,
+    "damageKind": "Spell",
+    "pulses": 6,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 200,
+    "minimumLocalInterval": 2,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "areaShape": "moving-pulses",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "primaryTargetRange": 11,
+    "areaGeometry": {
+      "kind": "pulse-disks",
+      "centers": [
+        1.5,
+        3.5,
+        5.5,
+        7.5,
+        9.5,
+        11.5
+      ]
+    },
+    "extendByUnitRadius": true,
+    "searchOriginRadius": 0,
+    "splashRings": [
+      {
+        "radius": 5,
+        "fraction": "1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "alarak-champion:AlarakKnockback",
+    "unitId": "alarak-champion",
+    "catalogId": "AlarakChampion",
+    "name": "Destruction Wave",
+    "baseDamage": 100,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "pulses": 1,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "areaShape": "sweep",
+    "areaGeometry": {
+      "kind": "rectangle",
+      "width": 6,
+      "from": -10.0,
+      "to": 4.0
+    },
+    "splashRings": [
+      {
+        "radius": 10,
+        "fraction": "1"
+      }
+    ]
+  }
+]

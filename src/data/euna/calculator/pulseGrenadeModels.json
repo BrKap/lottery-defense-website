@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hybrid-nemesis:NovaGadgetPulseGrenades",
+    "unitId": "hybrid-nemesis",
+    "name": "Pulse Grenade",
+    "baseDamage": 300,
+    "pulses": 1,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 200,
+    "minimumLocalInterval": 5,
+    "upgradeTracks": [
+      {
+        "id": "UnknownUpgrade34",
+        "stat": "raceUpgradeZerg",
+        "factor": "1.05"
+      },
+      {
+        "id": "UnknownUpgrade35",
+        "stat": "raceUpgradePBio",
+        "factor": "1.05"
+      }
+    ],
+    "areaShape": "radial",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "splashRings": [
+      {
+        "radius": 1.5,
+        "fraction": "1"
+      },
+      {
+        "radius": 2.5,
+        "fraction": "0.6"
+      }
+    ]
+  }
+]

@@ -1,0 +1,339 @@
+[
+  {
+    "id": "1",
+    "name": "Easy Rank Gem",
+    "description": "Increases the chance to get X or higher ranks on rank reset by 2",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "2",
+    "name": "Supporter Gem",
+    "description": "XP +10 every round.  (Works without equipping)  Other players without this rune get 50% of the effect.",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "3",
+    "name": "Helper Gem",
+    "description": "Receive +2 helpers",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "4",
+    "name": "Over Upgrade Gem",
+    "description": "Receive +3 upgrade attempts",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "5",
+    "name": "Gas Bank Gem",
+    "description": "Receive +2~7 gas every round",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "6",
+    "name": "Double Card Gem",
+    "description": "Golden Card units x2",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "7",
+    "name": "Horse Master Gem",
+    "description": "2nd place in Horse Racing gives the same rewards as 1st place",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "8",
+    "name": "Starter Gem",
+    "description": "Receive +5 AD, +5 AS; doubled when you have less than 20,000 XP",
+    "status": "implemented"
+  },
+  {
+    "id": "9",
+    "name": "Silence Gem",
+    "description": "Removes the Sealed Debuff and activates Power of Fury (not affected by SD)",
+    "status": "partial",
+    "modelNote": "Countering Sealed grants 25% attack speed. Skill damage does not increase this bonus."
+  },
+  {
+    "id": "10",
+    "name": "SD Gem",
+    "description": "Shrine spells get 1.5x SD",
+    "status": "implemented"
+  },
+  {
+    "id": "11",
+    "name": "Power Banker Gem",
+    "description": "Receive +1 AD per 20 minerals in the bank (+50 AD max)",
+    "status": "implemented"
+  },
+  {
+    "id": "13",
+    "name": "SXD Gem",
+    "description": "Select a unit and type @sxd to make it SXD rank (3 units max)",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "14",
+    "name": "Slow Gem",
+    "description": "Removes the Ensnare Debuff and slows enemy units by 10% every 3 seconds",
+    "status": "no-direct-dps",
+    "modelNote": "Movement changes do not affect estimated DPS."
+  },
+  {
+    "id": "15",
+    "name": "Multi Raptor Gem",
+    "description": "Spawn +1 Golden Raptor",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "17",
+    "name": "Meteor Gem",
+    "description": "2 Mini Meteors launch every 10 seconds",
+    "status": "implemented",
+    "modelNote": "Two meteors every 10.4 seconds. Set average targets on Main in Advanced."
+  },
+  {
+    "id": "18",
+    "name": "Artifact Gem",
+    "description": "Doubles artifact fragment chance, fragments sell for 16 minerals",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "21",
+    "name": "Starforce Gem",
+    "description": "Receive 50% more stars at game start",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "22",
+    "name": "Black Hole Gem",
+    "description": "Removes the Blink Debuff and activates Vortex (not affected by SD)",
+    "status": "no-direct-dps",
+    "modelNote": "Pulls enemies toward the center. No direct damage."
+  },
+  {
+    "id": "23",
+    "name": "Shield Off Gem",
+    "description": "Removes the Invulnerability Debuff and activates Power of Fury (not affected by SD)",
+    "status": "partial",
+    "modelNote": "Countering Invulnerability grants 40% attack damage. Skill damage does not increase this bonus."
+  },
+  {
+    "id": "24",
+    "name": "Limit Destroy Gem",
+    "description": "Limit Break destruction chance -33.3%",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "25",
+    "name": "Hard Rank Gem",
+    "description": "Increases the chance to get RXD rank on rank reset by 10",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "26",
+    "name": "Super-Buff Gem",
+    "description": "Super Hidden Buff x 1.33",
+    "status": "implemented"
+  },
+  {
+    "id": "27",
+    "name": "Arti-Force Gem",
+    "description": "Each @sa gives +5% Attack Damage (Max 75%)",
+    "status": "implemented"
+  },
+  {
+    "id": "31",
+    "name": "Easy Rank Gem +",
+    "description": "Increases the chance to get X or higher ranks on rank reset by 2.5",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "32",
+    "name": "Supporter Gem +",
+    "description": "XP +10 every round.  (Works without equipping)  Other players without this rune get 50% of the effect.",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "34",
+    "name": "Over Upgrade Gem +",
+    "description": "Receive +5 upgrade attempts",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "35",
+    "name": "Gas Bank Gem +",
+    "description": "Receive +4~12 gas every round",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "36",
+    "name": "Double Card Gem +",
+    "description": "Golden Card units x3",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "37",
+    "name": "Horse Master Gem +",
+    "description": "2nd and 3rd place in Horse Racing give the same rewards as 1st place",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "38",
+    "name": "Helper Gem +",
+    "description": "Receive +3 helpers",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "39",
+    "name": "Multi Raptor Gem +",
+    "description": "Spawn +2 Golden Raptors",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "40",
+    "name": "SXD Gem +",
+    "description": "Select a unit and type @sxd to make it SXD rank (5 units max)",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "41",
+    "name": "Meteor Gem +",
+    "description": "3 Mini Meteors launch every 10 seconds",
+    "status": "implemented",
+    "modelNote": "Three meteors every 10.4 seconds. Set average targets on Main in Advanced."
+  },
+  {
+    "id": "42",
+    "name": "Artifact Gem +",
+    "description": "x2.5 artifact fragment chance, fragments sell for 16 minerals",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "43",
+    "name": "Power Banker Gem +",
+    "description": "Receive +1 AD per 15 minerals in the bank (+60 AD max)",
+    "status": "implemented"
+  },
+  {
+    "id": "44",
+    "name": "Limit Destroy Gem +",
+    "description": "Break Safety +2 & Limit Break destruction chance -45%",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "45",
+    "name": "SD Gem +",
+    "description": "Shrine spells get 1.67x SD",
+    "status": "implemented"
+  },
+  {
+    "id": "47",
+    "name": "Super-Buff Gem +",
+    "description": "Super Hidden Buff x 1.5",
+    "status": "implemented"
+  },
+  {
+    "id": "48",
+    "name": "Arti-Force Gem +",
+    "description": "Each @sa gives +10% Attack Damage (Max 150%)",
+    "status": "implemented"
+  },
+  {
+    "id": "49",
+    "name": "Hard Rank Gem +",
+    "description": "10x chance to get RXD rank, +50% chance to get SXD rank.",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "51",
+    "name": "Solo Cri Gem H",
+    "description": "Receive +1 CC for each unit with \"single unit buff\" (max +20 CC)",
+    "status": "implemented"
+  },
+  {
+    "id": "53",
+    "name": "Return Gas Gem H",
+    "description": "25% chance to refund gas spent on rank reset",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "54",
+    "name": "Shield Master Gem",
+    "description": "Doubles the downtime between Super Shields (from the Super Shield debuff)",
+    "status": "implemented"
+  },
+  {
+    "id": "61",
+    "name": "Easy Rank Gem ++",
+    "description": "Increases the chance to get X or higher ranks on rank reset by 2.75",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "62",
+    "name": "Over Upgrade Gem ++",
+    "description": "Receive +6 upgrade attempts",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "63",
+    "name": "Helper Gem ++",
+    "description": "Receive +4 helpers",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "64",
+    "name": "Gas Bank Gem ++",
+    "description": "Receive +5~15 gas every round",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "65",
+    "name": "Multi Raptor Gem ++",
+    "description": "Spawn +4 Golden Raptors",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "66",
+    "name": "Artifact Gem ++",
+    "description": "x3 artifact fragment chance, fragments sell for 12 minerals",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "67",
+    "name": "Supporter Gem ++",
+    "description": "XP +10 every round.  (Works without equipping)  Other players without this rune get 50% of the effect.",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "68",
+    "name": "Double Card Gem ++",
+    "description": "4x Golden Card main units, 3x sub units.",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "69",
+    "name": "SD Gem ++",
+    "description": "Apply 1.67x SD to Special, return 25% energy for advanced special.",
+    "status": "implemented",
+    "modelNote": "Energy refunds reduce total cost. The minimum energy to start a spell stays the same."
+  },
+  {
+    "id": "70",
+    "name": "SXD Gem ++",
+    "description": "Select a unit and type @SXD to make it SXD rank (6 times per game)",
+    "status": "no-direct-dps"
+  },
+  {
+    "id": "71",
+    "name": "Arti-Force Gem ++",
+    "description": "Each @sa gives +15% Attack Damage (Max 225%)",
+    "status": "implemented"
+  },
+  {
+    "id": "72",
+    "name": "Horse Master Gem ++",
+    "description": "Finishing 1st, 2nd, 3rd or 4th in Horse Racing all count as 1st place",
+    "status": "no-direct-dps"
+  }
+]

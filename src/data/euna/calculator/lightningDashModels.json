@@ -1,0 +1,30 @@
+[
+  {
+    "id": "artanis:ArtanisLightningDash",
+    "unitId": "artanis",
+    "catalogId": "ArtanisVoid",
+    "name": "Lightning Dash",
+    "baseDamage": 140,
+    "damageKind": "Splash",
+    "areaDamageKind": "Splash",
+    "armorReduction": "0.85",
+    "baseEnergyRegen": 10,
+    "energyCost": 125,
+    "minimumLocalInterval": 0,
+    "defaultCastFloorSeconds": 0.5,
+    "castBudget": "lightning-dash",
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "splashRings": [
+      {
+        "radius": 1.5,
+        "fraction": "1",
+        "maxExtraTargets": 4
+      }
+    ]
+  }
+]

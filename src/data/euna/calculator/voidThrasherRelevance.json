@@ -1,0 +1,6 @@
+{
+  "void-thrasher:VoidThrasherLightningAoE": {
+    "classification": "control-only",
+    "reason": "Map searches apply MindBlastStun, not the inherited damage leaf. Successful full-root native execution applies the control with zero damage; no armor or incoming-damage modifier. Enemy movement/ability suppression is outside the average DPS scope."
+  }
+}

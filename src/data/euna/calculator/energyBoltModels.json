@@ -1,0 +1,24 @@
+[
+  {
+    "id": "k5-kerrigan:MindBolt",
+    "unitId": "k5-kerrigan",
+    "name": "Mind Bolt",
+    "baseDamage": 3000,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10.0,
+    "energyCost": 200,
+    "minimumLocalInterval": 0.0,
+    "directTargetPlane": "ground-only"
+  },
+  {
+    "id": "leviathan:BioPlasmidDischarge",
+    "unitId": "leviathan",
+    "name": "Bio-plasmid Discharge",
+    "baseDamage": 1500,
+    "armorReduction": "0",
+    "baseEnergyRegen": 10.0,
+    "energyCost": 125,
+    "minimumLocalInterval": 1.0,
+    "directTargetPlane": "ground-and-air"
+  }
+]

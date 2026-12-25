@@ -1,0 +1,10 @@
+{
+  "drone": {
+    "catalogId": "Drone",
+    "reason": "Drone has no attack. Construction and merging change the build; add the resulting unit separately. Its Build15 command creates Mini Sunken Colony."
+  },
+  "artifact": {
+    "catalogId": "Artifact",
+    "reason": "Artifact deals damage through its Energy Nova autocast. See the separate spell estimate."
+  }
+}

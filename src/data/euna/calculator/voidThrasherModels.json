@@ -1,0 +1,19 @@
+[
+  {
+    "id": "void-thrasher:KaiserWormScourgeMissile",
+    "unitId": "void-thrasher",
+    "catalogId": "VoidThrasherWalker",
+    "name": "Void Missile",
+    "baseDamage": 10000,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "pulses": 4,
+    "baseEnergyRegen": 10,
+    "energyCost": 125,
+    "minimumLocalInterval": 0,
+    "castBudget": "void-missile",
+    "defaultCastFloorSeconds": 0.5,
+    "directTargetPlane": "ground-and-air",
+    "singleTargetSalvo": true
+  }
+]

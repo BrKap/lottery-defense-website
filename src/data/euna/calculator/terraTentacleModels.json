@@ -1,0 +1,21 @@
+[
+  {
+    "id": "terra-tron:AmonTentacleA",
+    "unitId": "terra-tron",
+    "catalogId": "Loki",
+    "name": "Amon Tentacle",
+    "baseDamage": 10000,
+    "damageKind": "NoProc",
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 100,
+    "minimumLocalInterval": 0,
+    "channelPeriods": 10,
+    "channelPeriod": "0.1",
+    "pulses": 11,
+    "channelBudget": "terra-tentacle",
+    "defaultCastOverheadSeconds": 0.125,
+    "directTargetPlane": "ground-and-air",
+    "singleTargetSalvo": true
+  }
+]

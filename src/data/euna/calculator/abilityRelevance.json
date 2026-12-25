@@ -1,0 +1,34 @@
+{
+  "the-last-dominator:ScannerSweep": {
+    "classification": "control-only",
+    "reason": "Vision/detection only; creep visibility and target acquisition are outside the average DPS model."
+  },
+  "dark-templar-taldarim:StunningBlast": {
+    "classification": "control-only",
+    "reason": "Stun/reveal only; no damage, armor reduction or damage amplification in the resolved chain."
+  },
+  "tal-mothership:FlagshipTimeBomb": {
+    "classification": "control-only",
+    "reason": "Enemy movement and attack-speed slow only; no damage or damage amplification in the resolved chain."
+  },
+  "mothership-core:TemporalField": {
+    "classification": "control-only",
+    "reason": "Enemy time slow only. The inherited Spell dummy has zero damage; no damage amplification or armor reduction."
+  },
+  "selendis:TemporalField": {
+    "classification": "control-only",
+    "reason": "Enemy time slow only. The inherited Spell dummy has zero damage; no damage amplification or armor reduction."
+  },
+  "xelnaga-kerrigan:SOAMothershipGravitonPulse": {
+    "classification": "control-only",
+    "reason": "Enemy stun/lift only; crowd-control targeting effects are outside the average DPS model."
+  },
+  "vorazun-champion:VorazunShadowDash": {
+    "classification": "control-only",
+    "reason": "Blink resets Shadow Fury cooldown to zero, but this map already gives Shadow Fury zero cooldown and a 200-energy cost. No sustained DPS benefit; teleporting and target acquisition are outside the average DPS model. Shadow Fury damage remains under review."
+  },
+  "tychus:TheMorosDevice": {
+    "classification": "control-only",
+    "reason": "Enemy and missile time slow only; the native periodic chain has no damage amplification or armor reduction. Complete execution dealt zero damage. Assumed disabled so it does not spend the grenade energy budget."
+  }
+}

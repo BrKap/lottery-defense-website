@@ -1,0 +1,62 @@
+{
+  "sourceVersion": "23.5",
+  "sourceSha256": "7379f1a2d15b2f85bffe6517ade757e5bafc40092028bd757a07c2596e06e964",
+  "behaviors": {
+    "UnknownBehavior162222222232333": {
+      "order": 8050,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.9"
+      }
+    },
+    "UnknownBehavior1622222222323332": {
+      "order": 8067,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.3"
+      }
+    },
+    "DamageDouble242624222223": {
+      "order": 8082,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.245",
+        "DamageTotalMultiplier/Spell": "0.25",
+        "DamageTotalMultiplier/Melee": "0.25",
+        "DamageTotalMultiplier/Ranged": "0.25",
+        "DamageTotalMultiplier/Splash": "0.25"
+      }
+    },
+    "DamageDouble2522223": {
+      "order": 7985,
+      "maxStacks": 1,
+      "fields": {
+        "VitalRegenArray/Energy": "5"
+      }
+    },
+    "DamageDouble22224323": {
+      "order": 8003,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "2"
+      }
+    },
+    "DamageDouble2222244": {
+      "order": 8025,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "TimeWarpProduction": {
+      "order": 7931,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.2",
+        "AttackSpeedMultiplier": "1"
+      }
+    }
+  }
+}

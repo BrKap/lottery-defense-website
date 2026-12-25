@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "mapVersion": "23.4"
+  },
+  "units": {
+    "fusion-reactor": {
+      "catalogId": "FusionReactor",
+      "weapon": "VoidRaySwarmDummy2",
+      "effect": "OdinNukeDamage",
+      "damageKind": "Splash",
+      "areaTargetPlane": "Both",
+      "baseDamage": 120,
+      "basePeriodTicks": 97,
+      "baseInterval": 6.0625,
+      "attacks": 1,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "veterancy": {
+        "maxLevel": 0,
+        "damageFractionPerLevel": "0"
+      },
+      "splashRings": [
+        {
+          "radius": "5",
+          "fraction": "1",
+          "maxExtraTargets": 4
+        },
+        {
+          "radius": "9",
+          "fraction": "0.5",
+          "maxExtraTargets": 5
+        },
+        {
+          "radius": "12",
+          "fraction": "0.25"
+        }
+      ],
+      "abilityCycle": {
+        "id": "fusion-reactor:OdinNuclearStrike",
+        "targetEligibility": {
+          "ground": true,
+          "air": true
+        },
+        "scaledFinish": 4,
+        "unscaledChannel": 2,
+        "pollTicks": 1,
+        "baseEnergyRegen": 10,
+        "energyCost": 40
+      },
+      "sourceOnly": true
+    },
+    "widow-mine": {
+      "catalogId": "WidowMine",
+      "weapon": "WidowMineDummy",
+      "effect": "WidowMineExplodeDirect",
+      "areaTargetPlane": "Both",
+      "damageKind": "Spell",
+      "baseDamage": 12,
+      "basePeriodTicks": 104,
+      "baseInterval": 6.5,
+      "attacks": 1,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "veterancy": {
+        "maxLevel": 0,
+        "damageFractionPerLevel": "0"
+      },
+      "splashRings": [
+        {
+          "radius": "1.5",
+          "fraction": "1",
+          "baseDamage": "4.2"
+        }
+      ],
+      "abilityCycle": {
+        "id": "widow-mine:WidowMineAttack",
+        "targetEligibility": {
+          "ground": true,
+          "air": true
+        },
+        "kind": "cooldown-preparation",
+        "cooldown": 5,
+        "preparation": 1.5,
+        "acquisitionTicks": 8
+      },
+      "combatMode": "Assumes an armed, burrowed Widow Mine",
+      "description": "Armed autocast average uses the measured half-second scan and weights neighboring cooldown ticks at fractional speeds. Burrow setup, missile travel and interruption are excluded.",
+      "sourceOnly": true
+    },
+    "hercules": {
+      "catalogId": "Hercules",
+      "weapon": "MengskBCGDummy23",
+      "effect": "TitanMechRepelDamage",
+      "expandingSearches": {
+        "count": 8,
+        "firstRadius": "0.4",
+        "radiusStep": 1,
+        "maxTargetsPerSearch": 5
+      },
+      "areaProcTargetPlane": "Ground",
+      "damageKind": "Spell",
+      "baseDamage": 150,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "attacks": 1,
+      "defensePen": 0.10009765625,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "veterancy": {
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "splashRings": [
+        {
+          "radius": "7.4",
+          "fraction": "1",
+          "maxExtraTargets": 39
+        }
+      ],
+      "abilityCycle": {
+        "id": "hercules:TitanMechRepel",
+        "kind": "empirical-energy",
+        "baseEnergyRegen": 10,
+        "energyCost": 10,
+        "clockSamples": [
+          {
+            "timeScale": 0.5,
+            "samples": [
+              {
+                "worldRegen": 5.0,
+                "gaps": 514,
+                "ticks": 16466
+              },
+              {
+                "worldRegen": 7.5,
+                "gaps": 711,
+                "ticks": 16594
+              },
+              {
+                "worldRegen": 10.0,
+                "gaps": 1043,
+                "ticks": 16688
+              },
+              {
+                "worldRegen": 20.0,
+                "gaps": 2092,
+                "ticks": 16816
+              },
+              {
+                "worldRegen": 80.0,
+                "gaps": 8078,
+                "ticks": 16918
+              },
+              {
+                "worldRegen": 160,
+                "gaps": 16558,
+                "ticks": 16938
+              }
+            ]
+          },
+          {
+            "timeScale": 1.0,
+            "samples": [
+              {
+                "worldRegen": 5.0,
+                "gaps": 514,
+                "ticks": 16460
+              },
+              {
+                "worldRegen": 8.0,
+                "gaps": 747,
+                "ticks": 16537
+              },
+              {
+                "worldRegen": 9.0,
+                "gaps": 857,
+                "ticks": 16650
+              },
+              {
+                "worldRegen": 10.0,
+                "gaps": 1043,
+                "ticks": 16688
+              },
+              {
+                "worldRegen": 11.0,
+                "gaps": 862,
+                "ticks": 16617
+              },
+              {
+                "worldRegen": 12.0,
+                "gaps": 1146,
+                "ticks": 16699
+              },
+              {
+                "worldRegen": 13.0,
+                "gaps": 913,
+                "ticks": 16668
+              },
+              {
+                "worldRegen": 14.0,
+                "gaps": 1332,
+                "ticks": 16736
+              },
+              {
+                "worldRegen": 15.0,
+                "gaps": 1109,
+                "ticks": 16672
+              },
+              {
+                "worldRegen": 16.0,
+                "gaps": 1653,
+                "ticks": 16770
+              },
+              {
+                "worldRegen": 17.0,
+                "gaps": 1638,
+                "ticks": 16773
+              },
+              {
+                "worldRegen": 18.0,
+                "gaps": 1333,
+                "ticks": 16752
+              },
+              {
+                "worldRegen": 19.0,
+                "gaps": 1336,
+                "ticks": 16743
+              },
+              {
+                "worldRegen": 20.0,
+                "gaps": 2101,
+                "ticks": 16820
+              },
+              {
+                "worldRegen": 25.0,
+                "gaps": 1743,
+                "ticks": 16810
+              },
+              {
+                "worldRegen": 40.0,
+                "gaps": 4193,
+                "ticks": 16887
+              },
+              {
+                "worldRegen": 80.0,
+                "gaps": 7915,
+                "ticks": 16917
+              },
+              {
+                "worldRegen": 160,
+                "gaps": 33356,
+                "ticks": 33876
+              }
+            ]
+          },
+          {
+            "timeScale": 1.300048828125,
+            "samples": [
+              {
+                "worldRegen": 13.0,
+                "gaps": 968,
+                "ticks": 16680
+              },
+              {
+                "worldRegen": 19.5,
+                "gaps": 1408,
+                "ticks": 16767
+              },
+              {
+                "worldRegen": 26.0,
+                "gaps": 1746,
+                "ticks": 16824
+              },
+              {
+                "worldRegen": 52.0,
+                "gaps": 4206,
+                "ticks": 16884
+              },
+              {
+                "worldRegen": 160,
+                "gaps": 32047,
+                "ticks": 33874
+              }
+            ]
+          },
+          {
+            "timeScale": 2.0,
+            "samples": [
+              {
+                "worldRegen": 20.0,
+                "gaps": 2100,
+                "ticks": 16820
+              },
+              {
+                "worldRegen": 30.0,
+                "gaps": 2393,
+                "ticks": 16830
+              },
+              {
+                "worldRegen": 40.0,
+                "gaps": 4211,
+                "ticks": 16880
+              },
+              {
+                "worldRegen": 80.0,
+                "gaps": 7536,
+                "ticks": 16920
+              },
+              {
+                "worldRegen": 160,
+                "gaps": 33476,
+                "ticks": 33876
+              }
+            ]
+          }
+        ]
+      },
+      "description": "Average of 12 stationary casters per NA 23.5 trial. Timing varies between casters. Untested clock and energy combinations use interpolation. Attack speed and physical AD do not increase this spell. Initial energy and interruptions are excluded; efficiency and average extra targets are editable.",
+      "sourceOnly": true
+    },
+    "raven": {
+      "catalogId": "Raven",
+      "weapon": "MengskBCGDummy2",
+      "effect": "SeekerMissileDamage",
+      "areaTargetPlane": "Both",
+      "damageKind": "Splash",
+      "baseDamage": 180,
+      "basePeriodTicks": 80,
+      "baseInterval": 5,
+      "attacks": 1,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "veterancy": {
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "splashRings": [
+        {
+          "radius": "0.6",
+          "fraction": "1",
+          "maxExtraTargets": 3
+        },
+        {
+          "radius": "1.2",
+          "fraction": "0.5",
+          "maxExtraTargets": 2
+        },
+        {
+          "radius": "2.4",
+          "fraction": "0.25",
+          "maxExtraTargets": 2
+        }
+      ],
+      "abilityCycle": {
+        "id": "raven:SeekerMissile",
+        "targetEligibility": {
+          "ground": true,
+          "air": true
+        },
+        "kind": "energy-autocast",
+        "baseEnergyRegen": 10,
+        "energyCost": 50,
+        "acquisitionTicks": 8
+      },
+      "description": "Seeker Missile is Raven's primary attack (user-confirmed). Sustained energy-bound autocast average with physical splash damage, native upgrades and separate target caps. Initial energy, missile travel and interrupted casts are excluded. Acquisition timing beyond tested conditions is assumed.",
+      "sourceOnly": true
+    }
+  }
+}

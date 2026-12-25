@@ -1,0 +1,18 @@
+[
+  {
+    "id": "alarak-champion:AlarakDeadlyCharge",
+    "unitId": "alarak-champion",
+    "catalogId": "AlarakChampion",
+    "name": "Deadly Charge",
+    "baseDamage": 120,
+    "damageKind": "Ranged",
+    "armorReduction": "0",
+    "baseEnergyRegen": 10,
+    "energyCost": 0,
+    "minimumLocalInterval": 2,
+    "castBudget": "round-charge",
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1"
+  }
+]

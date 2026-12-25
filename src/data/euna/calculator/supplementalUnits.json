@@ -1,0 +1,27 @@
+[
+  {
+    "id": "helper-roachling",
+    "catalogId": "Roachling",
+    "name": "Helper (Roachling)",
+    "race": "Zerg",
+    "raceFlags": [],
+    "supplementalRoster": true,
+    "personalUpgrades": false,
+    "acquisitionLabel": "Helper / manually added",
+    "baseDamage": 4.5,
+    "baseInterval": 1.5,
+    "attackSpeed": 1.5,
+    "attacks": 1,
+    "defensePen": 0,
+    "weapon": "RoachlingNeedleClaws",
+    "calculationStatus": "basic-attacks",
+    "calculationReason": "Native ranged basic attack. Shared profile and assigned friendly buffs apply. No trait or race-upgrade scaling. No automatic title spawning. Jewel effects and Tanzanite transfers apply. No natural rank, level, Armor, Limit Break or earned upgrade stacks are assumed. Equivalent DPS includes the fixed-point shield break and averages critical hits and remaining attacks.",
+    "helperModel": {
+      "baseDamage": 4.5,
+      "basePeriodTicks": 24,
+      "armorReduction": 1,
+      "minimumDamage": 0.5,
+      "kind": "Ranged"
+    }
+  }
+]

@@ -1,0 +1,2785 @@
+{
+  "sourceVersion": "23.4",
+  "sourceSha256": "c66d80e83bb93a7a5ec80373ae38e6b0fe034bfba3369e467ada063e627030a2",
+  "behaviors": {
+    "ArtanisCloakingFieldEffect": {
+      "order": 6,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Cloak": "0"
+      }
+    },
+    "ArtanisStasisField": {
+      "order": 16,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Invulnerable": "0",
+        "StateFlags/Stasis": "0",
+        "StateFlags/Stun": "1"
+      }
+    },
+    "BlindingCloud": {
+      "order": 32,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "0",
+        "DamageDealtFraction/Melee": "0.25",
+        "DamageDealtFraction/Ranged": "0.25",
+        "DamageDealtFraction/Splash": "0.25"
+      }
+    },
+    "BlindingCloudStructure": {
+      "order": 40,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "0",
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "CloakFieldEffect": {
+      "order": 48,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Cloak": "0",
+        "DamageDealtFraction/Melee": "0.4",
+        "DamageDealtFraction/Ranged": "0.4",
+        "DamageDealtFraction/Splash": "0.4"
+      }
+    },
+    "CorsairMPDisruptionWeb": {
+      "order": 72,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/SuppressAttack": "0",
+        "AbilClassDisableArray/CAbilAttack": "0"
+      }
+    },
+    "DamageDouble2": {
+      "order": 85,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.03",
+        "DamageDealtFraction/Ranged": "0.03",
+        "DamageDealtFraction/Splash": "0.03"
+      }
+    },
+    "DamageDouble22": {
+      "order": 110,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.06",
+        "DamageDealtFraction/Ranged": "0.06",
+        "DamageDealtFraction/Splash": "0.06"
+      }
+    },
+    "DamageDouble222": {
+      "order": 135,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.09",
+        "DamageDealtFraction/Ranged": "0.09",
+        "DamageDealtFraction/Splash": "0.09"
+      }
+    },
+    "DamageDouble2222": {
+      "order": 160,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.12",
+        "DamageDealtFraction/Ranged": "0.12",
+        "DamageDealtFraction/Splash": "0.12"
+      }
+    },
+    "DamageDouble222222": {
+      "order": 185,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.05",
+        "DamageDealtFraction/Melee": "-0.05",
+        "DamageDealtFraction/Ranged": "-0.05",
+        "DamageDealtFraction/Splash": "-0.05"
+      }
+    },
+    "DamageDouble2222222": {
+      "order": 211,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.25",
+        "DamageDealtFraction/Melee": "-0.25",
+        "DamageDealtFraction/Ranged": "-0.25",
+        "DamageDealtFraction/Splash": "-0.25"
+      }
+    },
+    "DamageDouble2222223": {
+      "order": 237,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.1",
+        "DamageDealtFraction/Melee": "-0.1",
+        "DamageDealtFraction/Ranged": "-0.1",
+        "DamageDealtFraction/Splash": "-0.1"
+      }
+    },
+    "DamageDouble22222232": {
+      "order": 263,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.15",
+        "DamageDealtFraction/Melee": "-0.15",
+        "DamageDealtFraction/Ranged": "-0.15",
+        "DamageDealtFraction/Splash": "-0.15"
+      }
+    },
+    "DamageDouble222222322": {
+      "order": 289,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.2",
+        "DamageDealtFraction/Melee": "-0.2",
+        "DamageDealtFraction/Ranged": "-0.2",
+        "DamageDealtFraction/Splash": "-0.2"
+      }
+    },
+    "DamageDouble2222223222": {
+      "order": 315,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.3",
+        "DamageDealtFraction/Melee": "-0.3",
+        "DamageDealtFraction/Ranged": "-0.3",
+        "DamageDealtFraction/Splash": "-0.3"
+      }
+    },
+    "DamageDouble22222232222": {
+      "order": 341,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.5",
+        "DamageDealtFraction/Melee": "-0.5",
+        "DamageDealtFraction/Ranged": "-0.5",
+        "DamageDealtFraction/Splash": "-0.5"
+      }
+    },
+    "DamageDouble222222322222": {
+      "order": 367,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "-1",
+        "DamageDealtFraction/Melee": "-1",
+        "DamageDealtFraction/Ranged": "-1",
+        "DamageDealtFraction/Splash": "-1",
+        "DamageDealtFraction/NoProc": "-0.66"
+      }
+    },
+    "DamageDouble2222224": {
+      "order": 394,
+      "maxStacks": 200,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.07",
+        "DamageDealtFraction/Melee": "-0.07",
+        "DamageDealtFraction/Ranged": "-0.07",
+        "DamageDealtFraction/Splash": "-0.07"
+      }
+    },
+    "DamageDouble222223": {
+      "order": 422,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.4",
+        "DamageDealtFraction/Ranged": "0.4",
+        "DamageDealtFraction/Splash": "0.4"
+      }
+    },
+    "DamageDouble2222232": {
+      "order": 448,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.25"
+      }
+    },
+    "DamageDouble222224": {
+      "order": 472,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble2222242": {
+      "order": 497,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.4",
+        "DamageDealtFraction/Ranged": "0.4",
+        "DamageDealtFraction/Splash": "0.4"
+      }
+    },
+    "DamageDouble22222422": {
+      "order": 522,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.45",
+        "DamageDealtFraction/Ranged": "0.45",
+        "DamageDealtFraction/Splash": "0.45"
+      }
+    },
+    "DamageDouble222225": {
+      "order": 547,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "DamageDouble2222332222222222": {
+      "order": 572,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.5",
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "DamageDouble22224222222": {
+      "order": 599,
+      "maxStacks": 60,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.02"
+      }
+    },
+    "DamageDouble2222422232": {
+      "order": 624,
+      "maxStacks": 10,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.002"
+      }
+    },
+    "DamageDouble222242224": {
+      "order": 649,
+      "maxStacks": 14,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.02"
+      }
+    },
+    "DamageDouble2222432": {
+      "order": 674,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "1"
+      }
+    },
+    "DamageDouble22224322": {
+      "order": 696,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "1"
+      }
+    },
+    "DamageDouble222244222": {
+      "order": 718,
+      "maxStacks": 100,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.04",
+        "DamageDealtFraction/Ranged": "0.04",
+        "DamageDealtFraction/Splash": "0.04"
+      }
+    },
+    "DamageDouble22224442": {
+      "order": 744,
+      "maxStacks": 10,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.004",
+        "DamageDealtFraction/Ranged": "0.004",
+        "DamageDealtFraction/Splash": "0.004"
+      }
+    },
+    "DamageDouble2222462": {
+      "order": 770,
+      "maxStacks": 99,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.04",
+        "DamageDealtFraction/Ranged": "0.04",
+        "DamageDealtFraction/Splash": "0.04"
+      }
+    },
+    "DamageDouble2232": {
+      "order": 796,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.1",
+        "DamageDealtFraction/Spell": "0.1",
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble24222": {
+      "order": 823,
+      "maxStacks": 5,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.2"
+      }
+    },
+    "DamageDouble24223": {
+      "order": 847,
+      "maxStacks": 20,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.01"
+      }
+    },
+    "DamageDouble24232": {
+      "order": 871,
+      "maxStacks": 5,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.05"
+      }
+    },
+    "DamageDouble24233": {
+      "order": 895,
+      "maxStacks": 20,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.01"
+      }
+    },
+    "DamageDouble24242": {
+      "order": 919,
+      "maxStacks": 3,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble24243": {
+      "order": 946,
+      "maxStacks": 3,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble2425": {
+      "order": 973,
+      "maxStacks": 70,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble24252": {
+      "order": 999,
+      "maxStacks": 4,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.25",
+        "DamageDealtFraction/Ranged": "0.25",
+        "DamageDealtFraction/Splash": "0.25"
+      }
+    },
+    "DamageDouble2426": {
+      "order": 1025,
+      "maxStacks": 5,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble24262": {
+      "order": 1051,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "-0.3",
+        "DamageDealtFraction/Melee": "2",
+        "DamageDealtFraction/Ranged": "2",
+        "DamageDealtFraction/Splash": "2"
+      }
+    },
+    "DamageDouble2426225": {
+      "order": 1169,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.3",
+        "DamageDealtFraction/Melee": "2.5",
+        "DamageDealtFraction/Ranged": "2.5",
+        "DamageDealtFraction/Splash": "2.5"
+      }
+    },
+    "DamageDouble242623": {
+      "order": 1195,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.25",
+        "AdditiveMoveSpeedFactor": "1"
+      }
+    },
+    "DamageDouble2426232": {
+      "order": 1218,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.3",
+        "DamageTotalMultiplier/Melee": "0.3",
+        "DamageTotalMultiplier/Ranged": "0.3",
+        "DamageTotalMultiplier/Splash": "0.3"
+      }
+    },
+    "DamageDouble242623222": {
+      "order": 1253,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.45",
+        "DamageTotalMultiplier/Melee": "0.45",
+        "DamageTotalMultiplier/Ranged": "0.45",
+        "DamageTotalMultiplier/Splash": "0.45"
+      }
+    },
+    "DamageDouble2426233": {
+      "order": 1273,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.38",
+        "AdditiveMoveSpeedFactor": "1.5"
+      }
+    },
+    "DamageDouble242624": {
+      "order": 1296,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.25",
+        "DamageDealtFraction/Melee": "1.5",
+        "DamageDealtFraction/Ranged": "1.5",
+        "DamageDealtFraction/Splash": "1.5"
+      }
+    },
+    "DamageDouble2426242": {
+      "order": 1321,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "8"
+      }
+    },
+    "DamageDouble242624222": {
+      "order": 1365,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.2",
+        "DamageTotalMultiplier/Melee": "0.2",
+        "DamageTotalMultiplier/Ranged": "0.2",
+        "DamageTotalMultiplier/Splash": "0.2"
+      }
+    },
+    "DamageDouble2426242222": {
+      "order": 1385,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.2",
+        "DamageTotalMultiplier/Melee": "0.2",
+        "DamageTotalMultiplier/Ranged": "0.2",
+        "DamageTotalMultiplier/Splash": "0.2"
+      }
+    },
+    "DamageDouble24262422222": {
+      "order": 1405,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.09"
+      }
+    },
+    "DamageDouble2426242222222": {
+      "order": 1420,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMaximum": "0",
+        "MoveSpeedMultiplier": "0.01",
+        "WeaponRange": "3",
+        "DamageDealtFraction/Melee": "1.5",
+        "DamageDealtFraction/Ranged": "1.5",
+        "DamageDealtFraction/Splash": "1.5"
+      }
+    },
+    "DamageDouble24262423": {
+      "order": 1439,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "12",
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "DamageDouble242624232": {
+      "order": 1464,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1.25",
+        "DamageDealtFraction/Ranged": "1.25",
+        "DamageDealtFraction/Splash": "1.25"
+      }
+    },
+    "DamageDouble2426244": {
+      "order": 1489,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveMoveSpeedFactor": "1",
+        "DamageDealtFraction/Melee": "3",
+        "DamageDealtFraction/Ranged": "3",
+        "DamageDealtFraction/Splash": "3"
+      }
+    },
+    "DamageDouble242625": {
+      "order": 1515,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "DamageDouble2426252": {
+      "order": 1538,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.15",
+        "DamageTotalMultiplier/Melee": "0.15",
+        "DamageTotalMultiplier/Ranged": "0.15",
+        "DamageTotalMultiplier/Splash": "0.15"
+      }
+    },
+    "DamageDouble24262522": {
+      "order": 1558,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "DamageDouble242625222": {
+      "order": 1583,
+      "maxStacks": 12,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.03",
+        "DamageTotalMultiplier/Melee": "0.03",
+        "DamageTotalMultiplier/Ranged": "0.03",
+        "DamageTotalMultiplier/Splash": "0.03"
+      }
+    },
+    "DamageDouble24263": {
+      "order": 1604,
+      "maxStacks": 5,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble2427": {
+      "order": 1630,
+      "maxStacks": 40,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble25": {
+      "order": 1656,
+      "maxStacks": 24,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble252": {
+      "order": 1682,
+      "maxStacks": 2,
+      "fields": {
+        "WeaponRange": "1"
+      }
+    },
+    "DamageDouble2522": {
+      "order": 1705,
+      "maxStacks": 2,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.2",
+        "DamageDealtFraction/Ranged": "0.2",
+        "DamageDealtFraction/Splash": "0.2"
+      }
+    },
+    "DamageDouble25222": {
+      "order": 1731,
+      "maxStacks": 2,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "DamageDouble252222": {
+      "order": 1755,
+      "maxStacks": 2,
+      "fields": {
+        "AdditiveMoveSpeedFactor": "1"
+      }
+    },
+    "DamageDouble2522222": {
+      "order": 1779,
+      "maxStacks": 5,
+      "fields": {
+        "AdditiveMoveSpeedFactor": "0.1"
+      }
+    },
+    "DamageDouble253": {
+      "order": 1804,
+      "maxStacks": 24,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.05"
+      }
+    },
+    "DamageDouble254": {
+      "order": 1828,
+      "maxStacks": 1000,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "GuardianShield": {
+      "order": 1863,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "NovaWeaponBlazefireBladeShadowFuryController": {
+      "order": 1969,
+      "maxStacks": 1,
+      "fields": {
+        "ModifyFlags/DisableWeapons": "0"
+      }
+    },
+    "NovaWeaponBlazefireBladeShadowFuryFinalDelay": {
+      "order": 1974,
+      "maxStacks": 1,
+      "fields": {
+        "ModifyFlags/DisableWeapons": "0"
+      }
+    },
+    "SuperStimNova": {
+      "order": 1988,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.5",
+        "AttackSpeedMultiplier": "1",
+        "AdditiveAttackSpeedFactor": "0.5",
+        "VitalRegenArray/Life": "0"
+      }
+    },
+    "TychusCommandoStimPack": {
+      "order": 1997,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.1",
+        "AttackSpeedMultiplier": "1",
+        "AdditiveAttackSpeedFactor": "0.5"
+      }
+    },
+    "UnknownBehavior10223": {
+      "order": 2004,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.85"
+      }
+    },
+    "UnknownBehavior102232": {
+      "order": 2027,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.7"
+      }
+    },
+    "UnknownBehavior1022322": {
+      "order": 2050,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.55"
+      }
+    },
+    "UnknownBehavior10223222": {
+      "order": 2073,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.4"
+      }
+    },
+    "UnknownBehavior104": {
+      "order": 2096,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1.11",
+        "DamageDealtFraction/Ranged": "1.11",
+        "DamageDealtFraction/Splash": "1.11"
+      }
+    },
+    "UnknownBehavior1042": {
+      "order": 2106,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.5"
+      }
+    },
+    "UnknownBehavior10422": {
+      "order": 2124,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.15"
+      }
+    },
+    "UnknownBehavior104222": {
+      "order": 2140,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.15"
+      }
+    },
+    "UnknownBehavior105": {
+      "order": 2156,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "2",
+        "DamageDealtFraction/Ranged": "2",
+        "DamageDealtFraction/Splash": "2"
+      }
+    },
+    "UnknownBehavior1122": {
+      "order": 2172,
+      "maxStacks": 5,
+      "fields": {
+        "VitalRegenArray/Energy": "1"
+      }
+    },
+    "UnknownBehavior152": {
+      "order": 2190,
+      "maxStacks": 45,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "UnknownBehavior1622222222322": {
+      "order": 2200,
+      "maxStacks": 1,
+      "fields": {
+        "ShieldArmorBonus": "50",
+        "DamageDealtFraction/Spell": "0.5",
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "UnknownBehavior16222222223222": {
+      "order": 2220,
+      "maxStacks": 1,
+      "fields": {
+        "ShieldArmorBonus": "100",
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "UnknownBehavior162222222232222": {
+      "order": 2239,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.09",
+        "ShieldArmorBonus": "175",
+        "DamageDealtFraction/Melee": "1.75",
+        "DamageDealtFraction/Ranged": "1.75",
+        "DamageDealtFraction/Splash": "1.75"
+      }
+    },
+    "UnknownBehavior1622222222322222": {
+      "order": 2258,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.19",
+        "ShieldArmorBonus": "300",
+        "DamageDealtFraction/Melee": "3",
+        "DamageDealtFraction/Ranged": "3",
+        "DamageDealtFraction/Splash": "3"
+      }
+    },
+    "UnknownBehavior16222222223222222": {
+      "order": 2277,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.285",
+        "ShieldArmorBonus": "500",
+        "DamageDealtFraction/Melee": "5",
+        "DamageDealtFraction/Ranged": "5",
+        "DamageDealtFraction/Splash": "5"
+      }
+    },
+    "UnknownBehavior162222222232222222": {
+      "order": 2296,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.285",
+        "ShieldArmorBonus": "500",
+        "DamageDealtFraction/Melee": "5",
+        "DamageDealtFraction/Ranged": "5",
+        "DamageDealtFraction/Splash": "5",
+        "DamageTotalMultiplier/Melee": "0.2",
+        "DamageTotalMultiplier/Ranged": "0.2",
+        "DamageTotalMultiplier/Splash": "0.2"
+      }
+    },
+    "UnknownBehavior1622222222323": {
+      "order": 2318,
+      "maxStacks": 50,
+      "fields": {
+        "TimeScale": "1.016"
+      }
+    },
+    "UnknownBehavior16222222223232": {
+      "order": 2334,
+      "maxStacks": 20,
+      "fields": {
+        "TimeScale": "1.009"
+      }
+    },
+    "UnknownBehavior162222222232322": {
+      "order": 2350,
+      "maxStacks": 10,
+      "fields": {
+        "TimeScale": "1.009"
+      }
+    },
+    "UnknownBehavior162222222232323": {
+      "order": 2366,
+      "maxStacks": 3,
+      "fields": {
+        "TimeScale": "1.009"
+      }
+    },
+    "UnknownBehavior16222222223233": {
+      "order": 2382,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.85"
+      }
+    },
+    "UnknownBehavior162222222232332": {
+      "order": 2398,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.3"
+      }
+    },
+    "UnknownBehavior1622222222323322": {
+      "order": 2413,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.2",
+        "DamageTotalMultiplier/Ranged": "0.2",
+        "DamageTotalMultiplier/Splash": "0.2"
+      }
+    },
+    "UnknownBehavior16222222223233222": {
+      "order": 2432,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.33",
+        "DamageTotalMultiplier/Ranged": "0.33",
+        "DamageTotalMultiplier/Splash": "0.33"
+      }
+    },
+    "UnknownBehavior1622222222323323": {
+      "order": 2451,
+      "maxStacks": 20,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "UnknownBehavior16222222223233232": {
+      "order": 2477,
+      "maxStacks": 20,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "UnknownBehavior1622222222323324": {
+      "order": 2503,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.33",
+        "DamageTotalMultiplier/Ranged": "0.33",
+        "DamageTotalMultiplier/Splash": "0.33"
+      }
+    },
+    "UnknownBehavior1622222222324": {
+      "order": 2522,
+      "maxStacks": 10,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.025",
+        "DamageTotalMultiplier/Melee": "0.025",
+        "DamageTotalMultiplier/Ranged": "0.025",
+        "DamageTotalMultiplier/Splash": "0.025"
+      }
+    },
+    "UnknownBehavior16222222223242": {
+      "order": 2543,
+      "maxStacks": 15,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.01",
+        "DamageTotalMultiplier/Ranged": "0.01",
+        "DamageTotalMultiplier/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior162222222232422": {
+      "order": 2563,
+      "maxStacks": 16,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.01",
+        "DamageTotalMultiplier/Ranged": "0.01",
+        "DamageTotalMultiplier/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior1622222222324222": {
+      "order": 2583,
+      "maxStacks": 3,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.01",
+        "DamageTotalMultiplier/Ranged": "0.01",
+        "DamageTotalMultiplier/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior162222222232423": {
+      "order": 2603,
+      "maxStacks": 10,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "0.01",
+        "DamageTotalMultiplier/Ranged": "0.01",
+        "DamageTotalMultiplier/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior16222222223243": {
+      "order": 2623,
+      "maxStacks": 5,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.01",
+        "DamageTotalMultiplier/Melee": "0.01",
+        "DamageTotalMultiplier/Ranged": "0.01",
+        "DamageTotalMultiplier/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior162222222232432": {
+      "order": 2644,
+      "maxStacks": 15,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.02",
+        "DamageTotalMultiplier/Melee": "0.02",
+        "DamageTotalMultiplier/Ranged": "0.02",
+        "DamageTotalMultiplier/Splash": "0.02"
+      }
+    },
+    "UnknownBehavior162222222233": {
+      "order": 2665,
+      "maxStacks": 20,
+      "fields": {
+        "TimeScale": "1.0007"
+      }
+    },
+    "UnknownBehavior16222222224": {
+      "order": 2681,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.92",
+        "DamageTotalMultiplier/Melee": "-0.92",
+        "DamageTotalMultiplier/Ranged": "-0.92",
+        "DamageTotalMultiplier/Splash": "-0.92"
+      }
+    },
+    "UnknownBehavior162222222242": {
+      "order": 2701,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.94",
+        "DamageTotalMultiplier/Melee": "-0.94",
+        "DamageTotalMultiplier/Ranged": "-0.94",
+        "DamageTotalMultiplier/Splash": "-0.94"
+      }
+    },
+    "UnknownBehavior1622222222422": {
+      "order": 2721,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.96",
+        "DamageTotalMultiplier/Melee": "-0.96",
+        "DamageTotalMultiplier/Ranged": "-0.96",
+        "DamageTotalMultiplier/Splash": "-0.96"
+      }
+    },
+    "UnknownBehavior16222222224222": {
+      "order": 2741,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.97",
+        "DamageTotalMultiplier/Melee": "-0.97",
+        "DamageTotalMultiplier/Ranged": "-0.97",
+        "DamageTotalMultiplier/Splash": "-0.97"
+      }
+    },
+    "UnknownBehavior1822": {
+      "order": 2761,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.66"
+      }
+    },
+    "UnknownBehavior18222": {
+      "order": 2776,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.33"
+      }
+    },
+    "UnknownBehavior183": {
+      "order": 2791,
+      "maxStacks": 5,
+      "fields": {
+        "TimeScale": "1.018"
+      }
+    },
+    "UnknownBehavior202": {
+      "order": 2807,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Melee": "-0.8",
+        "DamageTotalMultiplier/Ranged": "-0.8",
+        "DamageTotalMultiplier/Splash": "-0.8"
+      }
+    },
+    "UnknownBehavior203": {
+      "order": 2818,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Passive": "1",
+        "AbilClassDisableArray/CAbilAttack": "1"
+      }
+    },
+    "UnknownBehavior92222": {
+      "order": 2828,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.5",
+        "ShieldArmorMultiplier": "0.5"
+      }
+    },
+    "UnknownBehavior922222": {
+      "order": 2844,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.4",
+        "ShieldArmorMultiplier": "0.4"
+      }
+    },
+    "UnknownBehavior92223": {
+      "order": 2860,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.55",
+        "ShieldArmorMultiplier": "0.55"
+      }
+    },
+    "UnknownBehavior9223": {
+      "order": 2876,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.65",
+        "ShieldArmorMultiplier": "0.65"
+      }
+    },
+    "UnknownBehavior9224": {
+      "order": 2892,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.7",
+        "ShieldArmorMultiplier": "0.7"
+      }
+    },
+    "UnknownBehavior923": {
+      "order": 2908,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.9",
+        "ShieldArmorMultiplier": "0.9"
+      }
+    },
+    "UnknownBehavior924": {
+      "order": 2924,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.8",
+        "ShieldArmorMultiplier": "0.8"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222222": {
+      "order": 2940,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "VileAcidSlowEffectsLevel12222222": {
+      "order": 2965,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.2"
+      }
+    },
+    "VileAcidSlowEffectsLevel122222222": {
+      "order": 2990,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.225"
+      }
+    },
+    "VoidSentryCombatChronoAura": {
+      "order": 3015,
+      "maxStacks": 1,
+      "fields": {
+        "AttackSpeedMultiplier": "1",
+        "DamageTotalMultiplier/Spell": "0.05",
+        "DamageTotalMultiplier/Melee": "0.05",
+        "DamageTotalMultiplier/Ranged": "0.05",
+        "DamageTotalMultiplier/Splash": "0.05"
+      }
+    },
+    "dbufff": {
+      "order": 3024,
+      "maxStacks": 100,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.1",
+        "DamageDealtFraction/Melee": "-0.1",
+        "DamageDealtFraction/Ranged": "-0.1",
+        "DamageDealtFraction/Splash": "-0.1",
+        "VitalRegenArray/Energy": "-1"
+      }
+    },
+    "DamageDouble22223": {
+      "order": 3052,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "DamageDouble222232": {
+      "order": 3077,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "DamageDouble2222322": {
+      "order": 3102,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble22223222": {
+      "order": 3127,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble222232222": {
+      "order": 3152,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.75",
+        "DamageDealtFraction/Ranged": "0.75",
+        "DamageDealtFraction/Splash": "0.75"
+      }
+    },
+    "DamageDouble2222322222": {
+      "order": 3177,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "DamageDouble22223222222": {
+      "order": 3202,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1.25",
+        "DamageDealtFraction/Ranged": "1.25",
+        "DamageDealtFraction/Splash": "1.25"
+      }
+    },
+    "DamageDouble222232222222": {
+      "order": 3227,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1.5",
+        "DamageDealtFraction/Ranged": "1.5",
+        "DamageDealtFraction/Splash": "1.5"
+      }
+    },
+    "DamageDouble2222322222222": {
+      "order": 3252,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1.75",
+        "DamageDealtFraction/Ranged": "1.75",
+        "DamageDealtFraction/Splash": "1.75"
+      }
+    },
+    "DamageDouble22223222222222": {
+      "order": 3277,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "2",
+        "DamageDealtFraction/Ranged": "2",
+        "DamageDealtFraction/Splash": "2"
+      }
+    },
+    "DamageDouble22223223": {
+      "order": 3302,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble222232232": {
+      "order": 3327,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble2222322322": {
+      "order": 3352,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble22223223222": {
+      "order": 3377,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.4",
+        "DamageDealtFraction/Ranged": "0.4",
+        "DamageDealtFraction/Splash": "0.4"
+      }
+    },
+    "DamageDouble222232232222": {
+      "order": 3402,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.85"
+      }
+    },
+    "DamageDouble2222322322222": {
+      "order": 3424,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.1",
+        "DamageDealtFraction/Spell": "0.5"
+      }
+    },
+    "DamageDouble222232232223": {
+      "order": 3447,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.18"
+      }
+    },
+    "DamageDouble2222322322232": {
+      "order": 3469,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.25"
+      }
+    },
+    "DamageDouble22223223222322": {
+      "order": 3491,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.5",
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble222232232223222": {
+      "order": 3517,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "DamageDouble2222322322233": {
+      "order": 3542,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "10"
+      }
+    },
+    "DamageDouble22223223222332": {
+      "order": 3565,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "2"
+      }
+    },
+    "DamageDouble222232232223322": {
+      "order": 3589,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.5"
+      }
+    },
+    "DamageDouble22223223223": {
+      "order": 3612,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "1",
+        "DamageDealtFraction/Ranged": "1",
+        "DamageDealtFraction/Splash": "1"
+      }
+    },
+    "DamageDouble222232232232": {
+      "order": 3637,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.5",
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble2222322322322": {
+      "order": 3663,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.3",
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble222233": {
+      "order": 3689,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "-0.1",
+        "DamageDealtFraction/Ranged": "-0.1",
+        "DamageDealtFraction/Splash": "-0.1"
+      }
+    },
+    "DamageDouble2222332": {
+      "order": 3715,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "-0.05",
+        "DamageDealtFraction/Ranged": "-0.05",
+        "DamageDealtFraction/Splash": "-0.05"
+      }
+    },
+    "DamageDouble222233222": {
+      "order": 3764,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "DamageDouble2222332222": {
+      "order": 3790,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble22223322222": {
+      "order": 3816,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.2",
+        "DamageDealtFraction/Ranged": "0.2",
+        "DamageDealtFraction/Splash": "0.2"
+      }
+    },
+    "DamageDouble222233222222": {
+      "order": 3842,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble2222332222222": {
+      "order": 3868,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.4",
+        "DamageDealtFraction/Ranged": "0.4",
+        "DamageDealtFraction/Splash": "0.4"
+      }
+    },
+    "DamageDouble22223322222222": {
+      "order": 3894,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble222233222222222": {
+      "order": 3920,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.2",
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "DamageDouble22224": {
+      "order": 3947,
+      "maxStacks": 5,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.03",
+        "DamageDealtFraction/Ranged": "0.03",
+        "DamageDealtFraction/Splash": "0.03"
+      }
+    },
+    "DamageDouble222242": {
+      "order": 3973,
+      "maxStacks": 5,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.05"
+      }
+    },
+    "DamageDouble2222422": {
+      "order": 3997,
+      "maxStacks": 5,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.03"
+      }
+    },
+    "DamageDouble22224222": {
+      "order": 4021,
+      "maxStacks": 10,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.005"
+      }
+    },
+    "DamageDouble222242222": {
+      "order": 4046,
+      "maxStacks": 15,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.05"
+      }
+    },
+    "DamageDouble2222422222": {
+      "order": 4071,
+      "maxStacks": 20,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.05"
+      }
+    },
+    "DamageDouble222242223": {
+      "order": 4096,
+      "maxStacks": 10,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.005"
+      }
+    },
+    "DamageDouble22224223": {
+      "order": 4121,
+      "maxStacks": 15,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.015"
+      }
+    },
+    "DamageDouble222242232": {
+      "order": 4145,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.225"
+      }
+    },
+    "DamageDouble22224224": {
+      "order": 4168,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "DamageDouble2222423": {
+      "order": 4191,
+      "maxStacks": 10,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.03"
+      }
+    },
+    "DamageDouble2222424": {
+      "order": 4215,
+      "maxStacks": 15,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.04"
+      }
+    },
+    "DamageDouble22224232": {
+      "order": 4239,
+      "maxStacks": 15,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.3"
+      }
+    },
+    "DamageDouble22224242": {
+      "order": 4263,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.6"
+      }
+    },
+    "DamageDouble2222425": {
+      "order": 4286,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.25"
+      }
+    },
+    "DamageDouble222244": {
+      "order": 4309,
+      "maxStacks": 10,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble222243": {
+      "order": 4335,
+      "maxStacks": 10,
+      "fields": {
+        "WeaponRange": "0.2"
+      }
+    },
+    "DamageDouble22224422": {
+      "order": 4358,
+      "maxStacks": 20,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble2222443": {
+      "order": 4384,
+      "maxStacks": 81,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble22224432": {
+      "order": 4410,
+      "maxStacks": 81,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.01"
+      }
+    },
+    "DamageDouble2222444": {
+      "order": 4434,
+      "maxStacks": 10,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble222245": {
+      "order": 4460,
+      "maxStacks": 15,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.02",
+        "DamageDealtFraction/Ranged": "0.02",
+        "DamageDealtFraction/Splash": "0.02"
+      }
+    },
+    "DamageDouble2222442": {
+      "order": 4486,
+      "maxStacks": 15,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble2222452": {
+      "order": 4512,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.3",
+        "DamageDealtFraction/Ranged": "0.3",
+        "DamageDealtFraction/Splash": "0.3"
+      }
+    },
+    "DamageDouble222246": {
+      "order": 4537,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "DamageDouble2223": {
+      "order": 4562,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.1",
+        "AdditiveAttackSpeedFactor": "0.05",
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "DamageDouble22222": {
+      "order": 4589,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "DamageDouble22232": {
+      "order": 4614,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.05",
+        "AdditiveAttackSpeedFactor": "0.1",
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    },
+    "DamageDouble223": {
+      "order": 4641,
+      "maxStacks": 2,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.05",
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "DamageDouble23": {
+      "order": 4668,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.1"
+      }
+    },
+    "DamageDouble232": {
+      "order": 4691,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.2"
+      }
+    },
+    "DamageDouble2322": {
+      "order": 4714,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.3"
+      }
+    },
+    "DamageDouble23222": {
+      "order": 4737,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.4"
+      }
+    },
+    "DamageDouble232222": {
+      "order": 4760,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Spell": "5"
+      }
+    },
+    "DamageDouble24": {
+      "order": 4783,
+      "maxStacks": 1000,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble242": {
+      "order": 4810,
+      "maxStacks": 45,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "DamageDouble2422": {
+      "order": 4836,
+      "maxStacks": 45,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.01"
+      }
+    },
+    "DamageDouble2423": {
+      "order": 4860,
+      "maxStacks": 45,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.01"
+      }
+    },
+    "DamageDouble2424": {
+      "order": 4884,
+      "maxStacks": 3,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.2",
+        "DamageDealtFraction/Ranged": "0.2",
+        "DamageDealtFraction/Splash": "0.2"
+      }
+    },
+    "DamageDouble243": {
+      "order": 4911,
+      "maxStacks": 1000,
+      "fields": {
+        "DamageDealtFraction/Spell": "0.01",
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01",
+        "LifeArmorBonus": "1"
+      }
+    },
+    "DamageDouble244": {
+      "order": 4940,
+      "maxStacks": 1000,
+      "fields": {
+        "DamageDealtFraction/Spell": "-0.02",
+        "DamageDealtFraction/Melee": "-0.02",
+        "DamageDealtFraction/Ranged": "-0.02",
+        "DamageDealtFraction/Splash": "-0.02"
+      }
+    },
+    "DarkTemplarVoidStasis": {
+      "order": 4968,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Stasis": "0",
+        "StateFlags/SuppressAttack": "0",
+        "AbilClassDisableArray/CAbilAttack": "0"
+      }
+    },
+    "Detector10": {
+      "order": 4982,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "0"
+      }
+    },
+    "Detector11": {
+      "order": 4985,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "0"
+      }
+    },
+    "Detector12": {
+      "order": 4988,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "0"
+      }
+    },
+    "Detector8": {
+      "order": 4991,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "0"
+      }
+    },
+    "Detector9": {
+      "order": 4994,
+      "maxStacks": 1,
+      "fields": {
+        "Detect": "0"
+      }
+    },
+    "GhostCloak": {
+      "order": 5006,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Cloak": "0",
+        "AdditiveAttackSpeedFactor": "0.5",
+        "VitalRegenArray/Energy": "-20"
+      }
+    },
+    "HardenedShield22": {
+      "order": 5053,
+      "maxStacks": 100,
+      "fields": {
+        "VitalMaxArray/Shields": "5"
+      }
+    },
+    "NoxiousDamage": {
+      "order": 5426,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.9"
+      }
+    },
+    "OracleRevelation": {
+      "order": 5430,
+      "maxStacks": 1,
+      "fields": {
+        "ModifyFlags/Reveal": "0",
+        "StateFlags/SuppressCloak": "0",
+        "DamageDealtFraction/Spell": "0.4",
+        "DamageDealtFraction/Melee": "0.2",
+        "DamageDealtFraction/Ranged": "0.2",
+        "DamageDealtFraction/Splash": "0.2"
+      }
+    },
+    "OracleRevelation2": {
+      "order": 5442,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.25",
+        "AdditiveAttackSpeedFactor": "0.15",
+        "DamageDealtFraction/Spell": "0",
+        "DamageDealtFraction/Melee": "0",
+        "DamageDealtFraction/Ranged": "0",
+        "DamageDealtFraction/Splash": "0"
+      }
+    },
+    "OracleRevelation22": {
+      "order": 5455,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.8",
+        "StateFlags/SuppressCloak": "1",
+        "DamageDealtFraction/Spell": "0",
+        "DamageDealtFraction/Melee": "0",
+        "DamageDealtFraction/Ranged": "0",
+        "DamageDealtFraction/Splash": "0"
+      }
+    },
+    "ProdigalEngineerAttackTarget": {
+      "order": 5493,
+      "maxStacks": 1,
+      "fields": {
+        "AttackSpeedMultiplier": "1"
+      }
+    },
+    "PsiDisruption": {
+      "order": 5496,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1",
+        "AttackSpeedMultiplier": "1",
+        "LifeArmorMultiplier": "0.5",
+        "RateMultiplierArray/Queueable": "1"
+      }
+    },
+    "PurifierPlanetCrackerCharge": {
+      "order": 5507,
+      "maxStacks": 1,
+      "fields": {
+        "VitalRegenArray/Energy": "1"
+      }
+    },
+    "PurifierPlanetCrackerVoid": {
+      "order": 5512,
+      "maxStacks": 1,
+      "fields": {
+        "ModifyFlags/SuppressMoving": "0",
+        "VitalRegenArray/Energy": "-10",
+        "AbilLinkDisableArray/0": ""
+      }
+    },
+    "RaynorTimeBombMissile": {
+      "order": 5525,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.5"
+      }
+    },
+    "RaynorTimeBombUnit": {
+      "order": 5528,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.5"
+      }
+    },
+    "SJHyperionShield": {
+      "order": 5531,
+      "maxStacks": 1,
+      "fields": {
+        "VitalMaxArray/Shields": "0"
+      }
+    },
+    "SOAHeroicShieldImmunity": {
+      "order": 5539,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Invulnerable": "0"
+      }
+    },
+    "SmokeScreenTimedLife2": {
+      "order": 5551,
+      "maxStacks": 1,
+      "fields": {
+        "StateFlags/Summoned": "1"
+      }
+    },
+    "Stimpack2": {
+      "order": 5578,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.5",
+        "AttackSpeedMultiplier": "1.5"
+      }
+    },
+    "SwarmQueenRegenAuraTarget": {
+      "order": 5590,
+      "maxStacks": 1,
+      "fields": {
+        "WeaponRange": "2"
+      }
+    },
+    "TemporalRiftUnit": {
+      "order": 5594,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.5"
+      }
+    },
+    "UnknownBehavior10": {
+      "order": 5692,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.5"
+      }
+    },
+    "UnknownBehavior102": {
+      "order": 5698,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.95"
+      }
+    },
+    "UnknownBehavior1022": {
+      "order": 5721,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.9"
+      }
+    },
+    "UnknownBehavior10222": {
+      "order": 5744,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.8"
+      }
+    },
+    "UnknownBehavior102222": {
+      "order": 5767,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.7"
+      }
+    },
+    "UnknownBehavior1022222": {
+      "order": 5790,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.3"
+      }
+    },
+    "UnknownBehavior1022223": {
+      "order": 5813,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "0.5"
+      }
+    },
+    "UnknownBehavior103": {
+      "order": 5836,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.15"
+      }
+    },
+    "UnknownBehavior11": {
+      "order": 5852,
+      "maxStacks": 20,
+      "fields": {
+        "VitalRegenArray/Energy": "0.25"
+      }
+    },
+    "UnknownBehavior112": {
+      "order": 5860,
+      "maxStacks": 1,
+      "fields": {
+        "VitalRegenArray/Energy": "5"
+      }
+    },
+    "UnknownBehavior13": {
+      "order": 5984,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "1.1",
+        "ShieldArmorMultiplier": "1.1"
+      }
+    },
+    "UnknownBehavior132": {
+      "order": 5989,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.3"
+      }
+    },
+    "UnknownBehavior132222": {
+      "order": 6035,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.7"
+      }
+    },
+    "UnknownBehavior14": {
+      "order": 6050,
+      "maxStacks": 1,
+      "fields": {
+        "VitalMaxArray/Life": "50000"
+      }
+    },
+    "UnknownBehavior142": {
+      "order": 6057,
+      "maxStacks": 1,
+      "fields": {
+        "VitalMaxArray/Life": "75000"
+      }
+    },
+    "UnknownBehavior1422": {
+      "order": 6080,
+      "maxStacks": 1,
+      "fields": {
+        "VitalMaxArray/Life": "125000"
+      }
+    },
+    "UnknownBehavior14222": {
+      "order": 6103,
+      "maxStacks": 1,
+      "fields": {
+        "VitalMaxArray/Life": "149999"
+      }
+    },
+    "UnknownBehavior142222": {
+      "order": 6126,
+      "maxStacks": 5,
+      "fields": {
+        "ShieldArmorBonus": "300",
+        "ShieldDamageRatioMultiplier": "0.9",
+        "VitalMaxArray/Shields": "99999"
+      }
+    },
+    "UnknownBehavior1422222": {
+      "order": 6150,
+      "maxStacks": 6,
+      "fields": {
+        "ShieldArmorBonus": "300",
+        "ShieldDamageRatioMultiplier": "0.9"
+      }
+    },
+    "UnknownBehavior15": {
+      "order": 6173,
+      "maxStacks": 60,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.01",
+        "DamageDealtFraction/Ranged": "0.01",
+        "DamageDealtFraction/Splash": "0.01"
+      }
+    },
+    "UnknownBehavior16": {
+      "order": 6183,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.1",
+        "DamageTotalMultiplier/Melee": "-0.1",
+        "DamageTotalMultiplier/Ranged": "-0.1",
+        "DamageTotalMultiplier/Splash": "-0.1"
+      }
+    },
+    "UnknownBehavior162": {
+      "order": 6193,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.2",
+        "DamageTotalMultiplier/Melee": "-0.2",
+        "DamageTotalMultiplier/Ranged": "-0.2",
+        "DamageTotalMultiplier/Splash": "-0.2"
+      }
+    },
+    "UnknownBehavior1622": {
+      "order": 6213,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.3",
+        "DamageTotalMultiplier/Melee": "-0.3",
+        "DamageTotalMultiplier/Ranged": "-0.3",
+        "DamageTotalMultiplier/Splash": "-0.3"
+      }
+    },
+    "UnknownBehavior16222": {
+      "order": 6233,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.4",
+        "DamageTotalMultiplier/Melee": "-0.4",
+        "DamageTotalMultiplier/Ranged": "-0.4",
+        "DamageTotalMultiplier/Splash": "-0.4"
+      }
+    },
+    "UnknownBehavior162222": {
+      "order": 6253,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.5",
+        "DamageTotalMultiplier/Melee": "-0.5",
+        "DamageTotalMultiplier/Ranged": "-0.5",
+        "DamageTotalMultiplier/Splash": "-0.5"
+      }
+    },
+    "UnknownBehavior1622222": {
+      "order": 6273,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.6",
+        "DamageTotalMultiplier/Melee": "-0.6",
+        "DamageTotalMultiplier/Ranged": "-0.6",
+        "DamageTotalMultiplier/Splash": "-0.6"
+      }
+    },
+    "UnknownBehavior16222222": {
+      "order": 6293,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.7",
+        "DamageTotalMultiplier/Melee": "-0.7",
+        "DamageTotalMultiplier/Ranged": "-0.7",
+        "DamageTotalMultiplier/Splash": "-0.7"
+      }
+    },
+    "UnknownBehavior162222222": {
+      "order": 6313,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.8",
+        "DamageTotalMultiplier/Melee": "-0.8",
+        "DamageTotalMultiplier/Ranged": "-0.8",
+        "DamageTotalMultiplier/Splash": "-0.8"
+      }
+    },
+    "UnknownBehavior1622222222": {
+      "order": 6333,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.9",
+        "DamageTotalMultiplier/Melee": "-0.9",
+        "DamageTotalMultiplier/Ranged": "-0.9",
+        "DamageTotalMultiplier/Splash": "-0.9"
+      }
+    },
+    "UnknownBehavior16222222222": {
+      "order": 6353,
+      "maxStacks": 1,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "-0.99",
+        "DamageTotalMultiplier/Melee": "-0.99",
+        "DamageTotalMultiplier/Ranged": "-0.99",
+        "DamageTotalMultiplier/Splash": "-0.99",
+        "DamageTotalMultiplier/NoProc": "-0.99"
+      }
+    },
+    "UnknownBehavior16222222223": {
+      "order": 6374,
+      "maxStacks": 10,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.0024",
+        "DamageTotalMultiplier/Melee": "0.0024",
+        "DamageTotalMultiplier/Ranged": "0.0024",
+        "DamageTotalMultiplier/Splash": "0.0024"
+      }
+    },
+    "UnknownBehavior162222222232": {
+      "order": 6395,
+      "maxStacks": 10,
+      "fields": {
+        "DamageTotalMultiplier/Spell": "0.025",
+        "DamageTotalMultiplier/Melee": "0.025",
+        "DamageTotalMultiplier/Ranged": "0.025",
+        "DamageTotalMultiplier/Splash": "0.025"
+      }
+    },
+    "UnknownBehavior18": {
+      "order": 6420,
+      "maxStacks": 20,
+      "fields": {
+        "TimeScale": "1.0024"
+      }
+    },
+    "UnknownBehavior182": {
+      "order": 6426,
+      "maxStacks": 5,
+      "fields": {
+        "TimeScale": "1.049"
+      }
+    },
+    "UnknownBehavior2": {
+      "order": 6442,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "10000",
+        "VitalMaxArray/Shields": "10000"
+      }
+    },
+    "UnknownBehavior22": {
+      "order": 6451,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "15000",
+        "VitalMaxArray/Shields": "15000"
+      }
+    },
+    "UnknownBehavior222": {
+      "order": 6476,
+      "maxStacks": 5,
+      "fields": {
+        "VitalMaxArray/Life": "29999",
+        "VitalMaxArray/Shields": "29999"
+      }
+    },
+    "UnknownBehavior23": {
+      "order": 6501,
+      "maxStacks": 100,
+      "fields": {
+        "ShieldArmorBonus": "1",
+        "LifeArmorBonus": "1"
+      }
+    },
+    "UnknownBehavior24": {
+      "order": 6525,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "3500"
+      }
+    },
+    "UnknownBehavior242": {
+      "order": 6549,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "3000"
+      }
+    },
+    "UnknownBehavior243": {
+      "order": 6573,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "4000"
+      }
+    },
+    "UnknownBehavior2432": {
+      "order": 6597,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "4500"
+      }
+    },
+    "UnknownBehavior24322": {
+      "order": 6621,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "5000"
+      }
+    },
+    "UnknownBehavior243222": {
+      "order": 6645,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "6000"
+      }
+    },
+    "UnknownBehavior2432222": {
+      "order": 6669,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "7000"
+      }
+    },
+    "UnknownBehavior24322222": {
+      "order": 6693,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Life": "8000"
+      }
+    },
+    "UnknownBehavior243222222": {
+      "order": 6717,
+      "maxStacks": 10,
+      "fields": {
+        "VitalMaxArray/Shields": "20000"
+      }
+    },
+    "UnknownBehavior2432222222": {
+      "order": 6741,
+      "maxStacks": 9,
+      "fields": {
+        "VitalMaxArray/Shields": "30000"
+      }
+    },
+    "UnknownBehavior3": {
+      "order": 6765,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "1.25"
+      }
+    },
+    "UnknownBehavior32": {
+      "order": 6770,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2"
+      }
+    },
+    "UnknownBehavior322": {
+      "order": 6792,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2.5"
+      }
+    },
+    "UnknownBehavior3222": {
+      "order": 6814,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "3"
+      }
+    },
+    "UnknownBehavior32222": {
+      "order": 6836,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "3.5"
+      }
+    },
+    "UnknownBehavior33": {
+      "order": 6858,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "1.5"
+      }
+    },
+    "UnknownBehavior332": {
+      "order": 6880,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "1.75"
+      }
+    },
+    "UnknownBehavior3322": {
+      "order": 6902,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2"
+      }
+    },
+    "UnknownBehavior33222": {
+      "order": 6924,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2.25"
+      }
+    },
+    "UnknownBehavior332222": {
+      "order": 6946,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2.5"
+      }
+    },
+    "UnknownBehavior3322222": {
+      "order": 6968,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "2.75"
+      }
+    },
+    "UnknownBehavior33222222": {
+      "order": 6990,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "3"
+      }
+    },
+    "UnknownBehavior332222222": {
+      "order": 7012,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "3.25"
+      }
+    },
+    "UnknownBehavior3322222222": {
+      "order": 7034,
+      "maxStacks": 1,
+      "fields": {
+        "XPMultiplier": "3.5"
+      }
+    },
+    "UnknownBehavior5": {
+      "order": 7059,
+      "maxStacks": 50,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.05",
+        "DamageDealtFraction/Ranged": "0.05",
+        "DamageDealtFraction/Splash": "0.05"
+      }
+    },
+    "UnknownBehavior6": {
+      "order": 7069,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.2"
+      }
+    },
+    "UnknownBehavior52": {
+      "order": 7074,
+      "maxStacks": 20,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.15",
+        "DamageDealtFraction/Ranged": "0.15",
+        "DamageDealtFraction/Splash": "0.15"
+      }
+    },
+    "UnknownBehavior62": {
+      "order": 7100,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveMoveSpeedFactor": "0.5"
+      }
+    },
+    "UnknownBehavior72": {
+      "order": 7117,
+      "maxStacks": 1,
+      "fields": {
+        "AbilLinkEnableArray": "InvulnerabilityShield"
+      }
+    },
+    "UnknownBehavior7": {
+      "order": 7139,
+      "maxStacks": 1,
+      "fields": {
+        "TimeScale": "1.5"
+      }
+    },
+    "UnknownBehavior8": {
+      "order": 7164,
+      "maxStacks": 10,
+      "fields": {
+        "DamageDealtAttributeMultiplier/Heroic": "0.03"
+      }
+    },
+    "UnknownBehavior82": {
+      "order": 7172,
+      "maxStacks": 15,
+      "fields": {
+        "DamageDealtAttributeMultiplier/Heroic": "0.3"
+      }
+    },
+    "UnknownBehavior9": {
+      "order": 7196,
+      "maxStacks": 20,
+      "fields": {
+        "LifeArmorMultiplier": "0.989",
+        "ShieldArmorMultiplier": "0.989"
+      }
+    },
+    "UnknownBehavior92": {
+      "order": 7202,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.85",
+        "ShieldArmorMultiplier": "0.85"
+      }
+    },
+    "UnknownBehavior922": {
+      "order": 7218,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.75",
+        "ShieldArmorMultiplier": "0.75"
+      }
+    },
+    "UnknownBehavior9222": {
+      "order": 7234,
+      "maxStacks": 1,
+      "fields": {
+        "LifeArmorMultiplier": "0.6",
+        "ShieldArmorMultiplier": "0.6"
+      }
+    },
+    "VileAcidSlowEffectsLevel12": {
+      "order": 7250,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.03"
+      }
+    },
+    "VileAcidSlowEffectsLevel122": {
+      "order": 7275,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.06"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222": {
+      "order": 7300,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.09"
+      }
+    },
+    "VileAcidSlowEffectsLevel12222": {
+      "order": 7325,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.12"
+      }
+    },
+    "VileAcidSlowEffectsLevel122222": {
+      "order": 7350,
+      "maxStacks": 1,
+      "fields": {
+        "AdditiveAttackSpeedFactor": "0.15"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223": {
+      "order": 7375,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.1"
+      }
+    },
+    "VileAcidSlowEffectsLevel122232": {
+      "order": 7399,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.2"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322": {
+      "order": 7423,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.3"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222": {
+      "order": 7447,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.4"
+      }
+    },
+    "VileAcidSlowEffectsLevel122232222": {
+      "order": 7471,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.5"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322222": {
+      "order": 7495,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "2"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222222": {
+      "order": 7519,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "4"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322223": {
+      "order": 7543,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.6"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222232": {
+      "order": 7567,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.3"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322224": {
+      "order": 7591,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.75"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222242": {
+      "order": 7615,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.4"
+      }
+    },
+    "VileAcidSlowEffectsLevel122232222422": {
+      "order": 7639,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.6"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322224222": {
+      "order": 7663,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.8"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322225": {
+      "order": 7687,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.6"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222252": {
+      "order": 7711,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.7"
+      }
+    },
+    "VileAcidSlowEffectsLevel122232222522": {
+      "order": 7735,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.8"
+      }
+    },
+    "VileAcidSlowEffectsLevel1222322225222": {
+      "order": 7759,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "1.9"
+      }
+    },
+    "VileAcidSlowEffectsLevel12223222252222": {
+      "order": 7783,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "4"
+      }
+    },
+    "VileAcidSlowEffectsLevel122233": {
+      "order": 7808,
+      "maxStacks": 15,
+      "fields": {
+        "MoveSpeedMultiplier": "0.9"
+      }
+    },
+    "VileAcidSlowFlatAmount": {
+      "order": 7835,
+      "maxStacks": 1,
+      "fields": {
+        "MoveSpeedMultiplier": "0.7",
+        "AttackSpeedMultiplier": "1"
+      }
+    },
+    "VoidRaySwarmDamageBoost": {
+      "order": 7838,
+      "maxStacks": 1,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.5",
+        "DamageDealtFraction/Ranged": "0.5",
+        "DamageDealtFraction/Splash": "0.5"
+      }
+    },
+    "ZeratulStun": {
+      "order": 7853,
+      "maxStacks": 1,
+      "fields": {
+        "SightBonus": "-6",
+        "StateFlags/SuppressCollision": "1"
+      }
+    },
+    "dbufff2": {
+      "order": 7869,
+      "maxStacks": 6,
+      "fields": {
+        "DamageDealtFraction/Melee": "0.1",
+        "DamageDealtFraction/Ranged": "0.1",
+        "DamageDealtFraction/Splash": "0.1"
+      }
+    }
+  }
+}

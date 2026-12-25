@@ -1,0 +1,14 @@
+{
+  "immortal:ImmortalBarrierBase": {
+    "available": false,
+    "reason": "User-confirmed unavailable on Immortal in Lottery Defense. Isolated inherited campaign autocast metadata does not establish map availability."
+  },
+  "science-vessel:NanoRepair": {
+    "available": false,
+    "reason": "User-confirmed unavailable on Science Vessel in Lottery Defense. A retained command-card reference does not establish an available map repair ability."
+  },
+  "science-vessel:VoidScienceVesselNanoRepair": {
+    "available": false,
+    "reason": "User-confirmed unavailable on Science Vessel in Lottery Defense. Isolated inherited campaign autocast metadata does not establish map availability."
+  }
+}

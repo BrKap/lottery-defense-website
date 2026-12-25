@@ -1,0 +1,7 @@
+{
+  "id": "selendis:PhoenixDoubleGravitonBeam",
+  "unitId": "selendis",
+  "localRechargeSeconds": 5,
+  "minimumLifeFraction": 0,
+  "targetDurationSeconds": 10
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {},
+  "units": {
+    "warp-prism": {
+      "catalogId": "WarpPrism",
+      "combatCatalogId": "WarpPrismPhasing",
+      "weapon": "HybridNemesisWeapon",
+      "weaponEffect": "HybridNemesisWeaponPersistent",
+      "effect": "HybridNemesisWeaponDamage",
+      "kind": "channel",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 20,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 134.78125,
+      "damageAt21": 148.2724609375,
+      "combatMode": "Phasing mode while attacking; setup and movement time excluded",
+      "channel": {
+        "state": "Sustained",
+        "ignoreAttackSpeed": true,
+        "sourceWeaponPeriodTicks": 16,
+        "pulseEffect": "HybridNemesisWeaponPersistent",
+        "description": "One sustained pulse per local second. Acceleration changes cadence. Pollen of Wind changes the weapon speed getter while the persistent pulse timing stays the same. Initial hits, morph setup, retargeting and interruptions are outside the steady-state average."
+      }
+    }
+  }
+}

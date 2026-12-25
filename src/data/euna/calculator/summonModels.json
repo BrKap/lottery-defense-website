@@ -1,0 +1,34 @@
+{
+  "swarm-hostmp": {
+    "unitId": "swarm-hostmp",
+    "abilityId": "swarm-hostmp:SpawnLocustsTargeted",
+    "catalogAbilityId": "SpawnLocustsTargeted",
+    "childrenPerCast": 2,
+    "energyCost": 175,
+    "baseEnergyRegen": 10,
+    "acquisitionTicks": 8,
+    "lifetime": 25,
+    "lifetimeRandomMax": 0.5,
+    "basePeriodTicks": 9.6015625,
+    "randomDelayMin": -0.0625,
+    "randomDelayMax": 0.125,
+    "baseDamage": 2.39990234375,
+    "upgradeFactor": 1.1,
+    "upgradeStat": "raceUpgradeZerg",
+    "defensePen": 0,
+    "childBehaviors": [
+      "OracleRevelation",
+      "OracleRevelation2",
+      "GuardianShield",
+      "DamageDouble222223",
+      "DamageDouble2222232",
+      "DamageDouble22223223222332",
+      "UnknownBehavior10",
+      "UnknownBehavior104",
+      "UnknownBehavior1042",
+      "UnknownBehavior10422",
+      "UnknownBehavior104222"
+    ],
+    "description": "Steady-state Locust average. Assumes uniform lifetime and weapon-delay randomness, and continuous target access. Parent acquisition uses the measured half-second scan. Startup, travel, interruptions and exact cohort scheduling are excluded."
+  }
+}

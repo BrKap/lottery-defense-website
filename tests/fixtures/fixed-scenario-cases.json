@@ -1,0 +1,55 @@
+{
+  "policy": "truncate-toward-zero",
+  "cases": [
+    {
+      "mode": "Classic",
+      "round": 180,
+      "requiredDps": 388490.0185546875,
+      "mitigation": 0.53173828125,
+      "seconds": 104.5625,
+      "legacyRequiredDps": 391674.31201171875,
+      "previous23_0RequiredDps": 391674.31201171875,
+      "previousNominalTimingRequiredDps": 395990.28271484375
+    },
+    {
+      "mode": "Classic",
+      "round": 269,
+      "requiredDps": 9415935.372070312,
+      "mitigation": 0.055908203125,
+      "seconds": 82.0625,
+      "legacyRequiredDps": 9566092.577636719,
+      "previous23_0RequiredDps": 9566092.577636719,
+      "previousNominalTimingRequiredDps": 9731569.815185547
+    },
+    {
+      "mode": "Classic",
+      "round": 270,
+      "requiredDps": 8765240.651611328,
+      "mitigation": 0.06005859375,
+      "seconds": 82.0625,
+      "legacyRequiredDps": 8915598.282958984,
+      "previous23_0RequiredDps": 8915598.282958984,
+      "previousNominalTimingRequiredDps": 9059062.958496094
+    },
+    {
+      "mode": "ToC",
+      "round": 70,
+      "requiredDps": 216060812.0859375,
+      "mitigation": 0.0615234375,
+      "seconds": 60.5,
+      "legacyRequiredDps": 172655495.48706055,
+      "previous23_0RequiredDps": 214766591.94799805,
+      "previousNominalTimingRequiredDps": 218175585.44360352
+    },
+    {
+      "mode": "ToC",
+      "round": 90,
+      "requiredDps": 12738119139.90503,
+      "mitigation": 0.0615234375,
+      "seconds": 71.8125,
+      "legacyRequiredDps": 9849325253.327637,
+      "previous23_0RequiredDps": 13199619233.018555,
+      "previousNominalTimingRequiredDps": 13409136996.96289
+    }
+  ]
+}

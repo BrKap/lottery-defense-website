@@ -1,0 +1,828 @@
+{
+  "metadata": {
+    "mapVersion": "23.5",
+    "sourceSha256": "600d00a304a7e1484ec7d47b63447953e50d5c25a22e46494dccb3b43d6a01c5"
+  },
+  "units": [
+    {
+      "id": "devourer",
+      "catalogId": "Devourer",
+      "name": "Devourer",
+      "race": "Zerg",
+      "recipeId": "devourer",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "Devourer",
+        "level": false,
+        "armor": false,
+        "lb": false,
+        "enhancementAbilities": []
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "guardian",
+      "catalogId": "PrimalFlyer",
+      "name": "Guardian",
+      "race": "Zerg",
+      "recipeId": "guardian",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "PrimalFlyer",
+        "level": false,
+        "armor": false,
+        "lb": false,
+        "enhancementAbilities": []
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "alexander",
+      "catalogId": "Guardian",
+      "name": "Alexander",
+      "race": "Zerg",
+      "recipeId": "alexander",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "Guardian",
+        "level": true,
+        "armor": false,
+        "lb": false,
+        "enhancementAbilities": [],
+        "inheritedArmor": {
+          "donorCatalogId": "HyperionKorhal",
+          "donorName": "Hyperion"
+        }
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "hologram-nemesis",
+      "catalogId": "Mutalisk",
+      "name": "Hologram Nemesis",
+      "race": "Protoss Mech + Zerg",
+      "recipeId": "hologram-nemesis",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "Mutalisk",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "tyrannozor",
+      "catalogId": "Terrorzor",
+      "name": "Tyrannozor",
+      "race": "Zerg + Neutral",
+      "recipeId": "tyrannozor",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "Terrorzor",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "prometheus-company",
+      "catalogId": "MengskFirebat",
+      "name": "Prometheus Company",
+      "race": "Terran Bio",
+      "recipeId": "prometheus-company",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "MengskFirebat",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "miles-blaze-lewis",
+      "catalogId": "DevilDog",
+      "name": "Miles \"Blaze\" Lewis",
+      "race": "Terran Bio",
+      "recipeId": "miles-blaze-lewis",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "DevilDog",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "khaydarin-monolith",
+      "catalogId": "KhaydarinMonolith",
+      "name": "Khaydarin Monolith",
+      "race": "Protoss Mech",
+      "recipeId": "khaydarin-monolith",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "KhaydarinMonolith",
+        "level": false,
+        "armor": false,
+        "lb": false,
+        "enhancementAbilities": []
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "rogue-purifier",
+      "catalogId": "RoguePurifier",
+      "name": "Rogue Purifier",
+      "race": "Protoss Mech",
+      "recipeId": "rogue-purifier",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "RoguePurifier",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "zeus-bomber",
+      "catalogId": "MilitarizedColonistShipFlying",
+      "name": "Zeus Bomber",
+      "race": "Terran Mech",
+      "recipeId": "zeus-bomber",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "MilitarizedColonistShipFlying",
+        "level": true,
+        "armor": true,
+        "lb": false,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "pride-of-augustgrad",
+      "catalogId": "MengskBC",
+      "name": "Pride of Augustgrad",
+      "race": "Terran Mech",
+      "recipeId": "pride-of-augustgrad",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "MengskBC",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "sky-fury",
+      "catalogId": "MengskVikingFighter",
+      "name": "Sky Fury",
+      "race": "Terran Mech",
+      "recipeId": "sky-fury",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "MengskVikingFighter",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "malash",
+      "catalogId": "PitMalash",
+      "name": "Malash",
+      "race": "Protoss Bio",
+      "recipeId": "malash",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "PitMalash",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "apocalisk",
+      "catalogId": "Ultralisk",
+      "name": "Apocalisk",
+      "race": "Zerg",
+      "recipeId": "apocalisk",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "Ultralisk",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "narud",
+      "catalogId": "NarudEpilogue",
+      "name": "Narud",
+      "race": "Terran Bio + Zerg + Protoss Bio",
+      "recipeId": "narud",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "NarudEpilogue",
+        "level": true,
+        "armor": true,
+        "lb": true,
+        "enhancementAbilities": [
+          "UnknownAbil333222223",
+          "UnknownAbil3332222232",
+          "UnknownAbil33322222322"
+        ]
+      },
+      "eligibleForUnitCountEffects": false
+    },
+    {
+      "id": "xelnaga-construct",
+      "catalogId": "XelNagaConstruct",
+      "name": "Xel'Naga Construct",
+      "race": "Protoss Mech + Protoss Bio",
+      "recipeId": "xelnaga-construct",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "XelNagaConstruct",
+        "level": true,
+        "armor": false,
+        "lb": true,
+        "enhancementAbilities": [],
+        "inheritedArmor": {
+          "donorCatalogId": "KaraxChampion",
+          "donorName": "Karax",
+          "minimumAtMerge": 200
+        }
+      },
+      "eligibleForUnitCountEffects": true
+    },
+    {
+      "id": "amon-xelnaga-construct",
+      "catalogId": "XelNagaConstruct2",
+      "name": "Amon's Xel'Naga Construct",
+      "race": "Protoss Mech + Protoss Bio",
+      "recipeId": "amon-xelnaga-construct",
+      "acquisitionLabel": "Hidden · NA 23.5",
+      "upgradeAccess": {
+        "catalogId": "XelNagaConstruct2",
+        "level": true,
+        "armor": false,
+        "lb": true,
+        "enhancementAbilities": [],
+        "inheritedArmor": {
+          "donorCatalogId": "XelNagaConstruct",
+          "donorName": "Xel'Naga Construct"
+        }
+      },
+      "eligibleForUnitCountEffects": true
+    }
+  ],
+  "weaponModels": {
+    "devourer": {
+      "catalogId": "Devourer",
+      "weapon": "Devourer",
+      "effect": "DevourerDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 80.0,
+      "basePeriodTicks": 56.0,
+      "baseInterval": 3.5,
+      "attacks": 1,
+      "defensePen": 10.009765625,
+      "raceFlags": [
+        "zerg"
+      ],
+      "damageAt20": 539.152099609375,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeFactor": "1.1"
+    },
+    "guardian": {
+      "catalogId": "PrimalFlyer",
+      "weapon": "LocustFlyingPressurizedGlands",
+      "effect": "LocustFlyingDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 75.0,
+      "basePeriodTicks": 44.0,
+      "baseInterval": 2.75,
+      "attacks": 1,
+      "defensePen": 10.009765625,
+      "raceFlags": [
+        "zerg"
+      ],
+      "damageAt20": 505.45556640625,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeFactor": "1.1",
+      "corrosiveStacksByImpact": [
+        5
+      ]
+    },
+    "alexander": {
+      "catalogId": "Guardian",
+      "weapon": "JavelinMissileLaunchers",
+      "effect": "JavelinMissileLaunchersDamage",
+      "kind": "equal-hit-burst",
+      "damageKind": "Ranged",
+      "baseDamage": 72.0,
+      "basePeriodTicks": 23.19921875,
+      "baseInterval": 1.449951171875,
+      "attacks": 4,
+      "defensePen": 19.9951171875,
+      "raceFlags": [
+        "zerg"
+      ],
+      "damageAt20": 485.23486328125,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeFactor": "1.1",
+      "corrosiveStacksByImpact": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    "hologram-nemesis": {
+      "catalogId": "Mutalisk",
+      "weapon": "MengskVikingAssault",
+      "effect": "MengskVikingAssault",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 150.0,
+      "basePeriodTicks": 20.0,
+      "baseInterval": 1.25,
+      "attacks": 1,
+      "defensePen": 14.990234375,
+      "raceFlags": [
+        "pMech",
+        "zerg"
+      ],
+      "damageAt20": 1057.951416015625,
+      "targetEligibility": {
+        "ground": true,
+        "air": false
+      },
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade3",
+          "stat": "raceUpgradePMech",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.05"
+        }
+      ]
+    },
+    "tyrannozor": {
+      "catalogId": "Terrorzor",
+      "weapon": "SpikeBurst",
+      "effect": "SpikeBurstDamage",
+      "kind": "equal-hit-burst",
+      "damageKind": "Ranged",
+      "baseDamage": 128.0,
+      "basePeriodTicks": 40.0,
+      "baseInterval": 2.5,
+      "attacks": 5,
+      "defensePen": 25.0,
+      "raceFlags": [
+        "zerg",
+        "neutral"
+      ],
+      "damageAt20": 902.78125,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade342",
+          "stat": "raceUpgradeNeutral",
+          "factor": "1.05"
+        }
+      ]
+    },
+    "prometheus-company": {
+      "catalogId": "MengskFirebat",
+      "weapon": "MengskGoliathG",
+      "effect": "MengskGoliathG",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 75.0,
+      "basePeriodTicks": 28.80078125,
+      "baseInterval": 1.800048828125,
+      "attacks": 1,
+      "defensePen": 10.009765625,
+      "raceFlags": [
+        "tBio"
+      ],
+      "damageAt20": 505.45556640625,
+      "targetEligibility": {
+        "ground": true,
+        "air": false
+      },
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "upgradeFactor": "1.1"
+    },
+    "miles-blaze-lewis": {
+      "catalogId": "DevilDog",
+      "weapon": "CannonKR",
+      "effect": "CannonUKR",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 180.0,
+      "basePeriodTicks": 35.19921875,
+      "baseInterval": 2.199951171875,
+      "attacks": 1,
+      "defensePen": 14.990234375,
+      "raceFlags": [
+        "tBio"
+      ],
+      "damageAt20": 1213.09521484375,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "upgradeFactor": "1.1"
+    },
+    "khaydarin-monolith": {
+      "catalogId": "KhaydarinMonolith",
+      "weapon": "KhaydarinBeam",
+      "effect": "KhaydarinBeamDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 99.0,
+      "basePeriodTicks": 48.0,
+      "baseInterval": 3.0,
+      "attacks": 1,
+      "defensePen": 10.009765625,
+      "raceFlags": [
+        "pMech"
+      ],
+      "damageAt20": 667.198974609375,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "upgradeFactor": "1.1",
+      "inherentBehaviorIds": [
+        "TimeWarpProduction"
+      ]
+    },
+    "rogue-purifier": {
+      "catalogId": "RoguePurifier",
+      "weapon": "Dragoon",
+      "effect": "DragoonDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 335.0,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "attacks": 1,
+      "defensePen": 25.0,
+      "raceFlags": [
+        "pMech"
+      ],
+      "damageAt20": 2257.711181640625,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "upgradeFactor": "1.1"
+    },
+    "zeus-bomber": {
+      "catalogId": "MilitarizedColonistShipFlying",
+      "weapon": "MilitarizedColonistShipAir",
+      "effect": "MilitarizedColonistShipAirDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 155.0,
+      "basePeriodTicks": 11.19921875,
+      "baseInterval": 0.699951171875,
+      "attacks": 1,
+      "defensePen": 19.9951171875,
+      "raceFlags": [
+        "tMech"
+      ],
+      "damageAt20": 1044.610595703125,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "upgradeFactor": "1.1"
+    },
+    "pride-of-augustgrad": {
+      "catalogId": "MengskBC",
+      "weapon": "MengskBCCannonsG",
+      "effect": "MengskBCCannonsG",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 240.0,
+      "basePeriodTicks": 21.6015625,
+      "baseInterval": 1.35009765625,
+      "attacks": 1,
+      "defensePen": 14.990234375,
+      "raceFlags": [
+        "tMech"
+      ],
+      "damageAt20": 1617.4638671875,
+      "targetEligibility": {
+        "ground": true,
+        "air": false
+      },
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "upgradeFactor": "1.1"
+    },
+    "sky-fury": {
+      "catalogId": "MengskVikingFighter",
+      "weapon": "LanzerTorpedoes",
+      "effect": "LanzerTorpedoesDamage",
+      "kind": "equal-hit-burst",
+      "damageKind": "Ranged",
+      "baseDamage": 95.0,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "attacks": 2,
+      "defensePen": 14.990234375,
+      "raceFlags": [
+        "tMech"
+      ],
+      "damageAt20": 640.240234375,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "upgradeFactor": "1.1"
+    },
+    "malash": {
+      "catalogId": "PitMalash",
+      "weapon": "PitMalash",
+      "effect": "PitMalashDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 190.0,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "attacks": 1,
+      "defensePen": 14.990234375,
+      "raceFlags": [
+        "pBio"
+      ],
+      "damageAt20": 1280.490234375,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "upgradeFactor": "1.1",
+      "description": "Basic attack estimate. Explosive Glaive is estimated separately under Abilities and assumes Hold Position."
+    },
+    "apocalisk": {
+      "catalogId": "Ultralisk",
+      "weapon": "Omegalisk",
+      "effect": "OmegaliskU",
+      "kind": "direct",
+      "damageKind": "Melee",
+      "baseDamage": 60.0,
+      "basePeriodTicks": 27.19921875,
+      "baseInterval": 1.699951171875,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "raceFlags": [
+        "zerg"
+      ],
+      "damageAt20": 404.361083984375,
+      "targetEligibility": {
+        "ground": true,
+        "air": false
+      },
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeFactor": "1.1",
+      "areaDamageKind": "Melee",
+      "areaTargetPlane": "Ground",
+      "splashRings": [
+        {
+          "radius": 1.5,
+          "fraction": 1,
+          "baseDamage": 15,
+          "maxExtraTargets": 3
+        }
+      ],
+      "extendByUnitRadius": true
+    },
+    "narud": {
+      "catalogId": "NarudEpilogue",
+      "weapon": "NarudEpilogue",
+      "effect": "NarudEpilogueDamage",
+      "kind": "equal-hit-burst",
+      "damageKind": "Ranged",
+      "baseDamage": 230.0,
+      "basePeriodTicks": 6.87890625,
+      "baseInterval": 0.429931640625,
+      "attacks": 2,
+      "defensePen": 39.990234375,
+      "raceFlags": [
+        "tBio",
+        "zerg",
+        "pBio"
+      ],
+      "damageAt20": 1609.5595703125,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade33",
+          "stat": "raceUpgradeTBio",
+          "factor": "1.033"
+        },
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.033"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.033"
+        }
+      ]
+    },
+    "xelnaga-construct": {
+      "catalogId": "XelNagaConstruct",
+      "weapon": "XelNagaChargedCrystal",
+      "effect": "XelNagaChargedCrystalDamage",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 190.0,
+      "basePeriodTicks": 16.0,
+      "baseInterval": 1.0,
+      "attacks": 1,
+      "defensePen": 19.9951171875,
+      "raceFlags": [
+        "pMech",
+        "pBio"
+      ],
+      "damageAt20": 1340.076171875,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade3",
+          "stat": "raceUpgradePMech",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ]
+    },
+    "amon-xelnaga-construct": {
+      "catalogId": "XelNagaConstruct2",
+      "weapon": "XelNagaChargedCrystal2",
+      "effect": "XelNagaChargedCrystalDamage2",
+      "kind": "direct",
+      "damageKind": "Ranged",
+      "baseDamage": 275.0,
+      "basePeriodTicks": 8.80078125,
+      "baseInterval": 0.550048828125,
+      "attacks": 1,
+      "defensePen": 25.0,
+      "raceFlags": [
+        "pMech",
+        "pBio"
+      ],
+      "damageAt20": 1939.587890625,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade3",
+          "stat": "raceUpgradePMech",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ]
+    }
+  },
+  "personalUpgrades": {
+    "armorBehaviorId": "DamageDouble243",
+    "limitBreakBehaviorIds": [
+      null,
+      "UnknownBehavior1622222222322",
+      "UnknownBehavior16222222223222",
+      "UnknownBehavior162222222232222",
+      "UnknownBehavior1622222222322222",
+      "UnknownBehavior16222222223222222",
+      "UnknownBehavior162222222232222222"
+    ],
+    "overmindStackBehaviorId": "DamageDouble24263"
+  },
+  "veterancy": {
+    "behaviorId": "UnknownBehavior",
+    "maxLevel": 11,
+    "damageFractionPerLevel": "0.05"
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "the-last-dominator:HybridDominatorVoidGravitonPrison",
+    "unitId": "the-last-dominator",
+    "catalogId": "HybridDominatorVoid",
+    "name": "Graviton Prison",
+    "baseDamage": 6,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "pulses": 11,
+    "baseEnergyRegen": 10,
+    "energyCost": 50,
+    "minimumLocalInterval": 0,
+    "castBudget": "graviton-prison",
+    "targetDurationSeconds": 4,
+    "acquisitionFloorSeconds": 0.5,
+    "ownIncomingFraction": "1.3",
+    "pulsePeriod": "0.4",
+    "singleTargetSalvo": true
+  }
+]

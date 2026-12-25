@@ -1,0 +1,48 @@
+[
+  {
+    "id": "zeus-bomber:TitanMechRepelKR",
+    "unitId": "zeus-bomber",
+    "catalogId": "MilitarizedColonistShipFlying",
+    "name": "Repel",
+    "baseDamage": 150,
+    "damageKind": "Spell",
+    "areaDamageKind": "Spell",
+    "armorReduction": "0.9",
+    "baseEnergyRegen": 10,
+    "energyCost": 10,
+    "minimumLocalInterval": "2.4",
+    "stormIntervals": [
+      {"regen": 5, "gaps": 1187, "ticks": 45574},
+      {"regen": 6, "gaps": 1176, "ticks": 45480},
+      {"regen": 7, "gaps": 1176, "ticks": 45588},
+      {"regen": 8, "gaps": 1176, "ticks": 45564},
+      {"regen": 9, "gaps": 1176, "ticks": 45564},
+      {"regen": 10, "gaps": 1175, "ticks": 45586},
+      {"regen": 12, "gaps": 1187, "ticks": 45574},
+      {"regen": 15, "gaps": 1176, "ticks": 45312},
+      {"regen": 20, "gaps": 1183, "ticks": 45482},
+      {"regen": 25, "gaps": 1178, "ticks": 45352},
+      {"regen": 40, "gaps": 1187, "ticks": 45574}
+    ],
+    "upgradeTrack": "UnknownUpgrade32",
+    "upgradeStat": "raceUpgradeTMech",
+    "upgradeFactor": "1.1",
+    "areaShape": "radial",
+    "expandingSearches": {
+      "count": 8,
+      "firstRadius": "0.4",
+      "radiusStep": 1,
+      "maxTargetsPerSearch": 5
+    },
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "splashRings": [
+      {
+        "radius": 7.4,
+        "fraction": "1",
+        "maxExtraTargets": 39
+      }
+    ],
+    "assumption": "Models a stationary encounter with an enemy entering autocast range. The expected rate is bounded by energy and the 2.4-second local cooldown. Each affected ground enemy takes one Spell hit. Lightning Storm deals zero damage but can delay Repel by spending all 300 energy. The optional adjustment uses measured stationary averages. Moving targets and external refills remain approximate."
+  }
+]

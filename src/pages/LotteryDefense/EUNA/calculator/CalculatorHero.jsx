@@ -1,18 +1,18 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-export default function CalculatorHero({ settings }) {
+export default function CalculatorHero({ settings, versionConfig }) {
   return (
     <div className="calculator-hero card">
       <div>
         <div className="breadcrumb-row">
-          <Link to="/lottery-defense/euna">Lottery Defense - EUNA</Link>
+          <Link to={`/${versionConfig.id}`}>{versionConfig.name}</Link>
           <span>/</span>
           <span>Calculator</span>
         </div>
-        <h2>Lottery Defense EUNA Calculator</h2>
+        <h2>{versionConfig.name} Calculator</h2>
         <p>
-          UI scaffolding for the main dashboard, presets, and future DPS logic.
+          Configure your build and compare damage, upgrades and resources for the selected scenario.
         </p>
       </div>
       <div className="hero-summary-pills">

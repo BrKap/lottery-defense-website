@@ -1,0 +1,31 @@
+[
+  {
+    "id": "tassadar:PsiStorm",
+    "unitId": "tassadar",
+    "catalogId": "Tassadar",
+    "name": "Psi Storm",
+    "baseDamage": 15,
+    "damageKind": "Spell",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "armorReduction": "0",
+    "pulses": 9,
+    "allowPrimaryHitOverride": true,
+    "mainTargetPulseTicks": [0, 8, 16, 24, 32, 40, 48, 56, 64],
+    "baseEnergyRegen": 10,
+    "energyCost": 150,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade35",
+    "upgradeStat": "raceUpgradePBio",
+    "upgradeFactor": "1.1",
+    "splashRings": [
+      {
+        "radius": 2,
+        "fraction": 1
+      }
+    ],
+    "supportCastBudget": "tassadar",
+    "guaranteedDebuff": "all",
+    "assumption": "One initial and eight periodic Spell hits on each eligible ground target that stays in the storm. Uses Protoss Psionic research and applies the storm\u2019s own incoming damage response once to each hit. Automatic main-target hits use expected remaining enemy lifetime. Nearby targets use average spread per pulse. Concurrent storms share one damage stream on each ground target. The overlap estimate uses average enemy count and independent caster assignments. Exact ownership, movement and target reacquisition remain approximate."
+  }
+]

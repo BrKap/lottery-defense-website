@@ -1,0 +1,953 @@
+{
+  "metadata": {
+    "mapVersion": "23.4"
+  },
+  "units": {
+    "alarak-champion": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "anteplott": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "artosilope": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "corsairmp": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "leviathan": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "liberator": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "marine-warfield": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      }
+    },
+    "mohandar": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "omegalisk": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "overmind": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "purifier": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "science-vessel": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      }
+    },
+    "titan-mech-fighter": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "void-seeker": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "vorazun-champion": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "hercules": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "raven": {
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    }
+  },
+  "legacyUnits": {
+    "artanis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "broodlord": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "spear-of-adun": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "talandar": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "gorgon-cruiser": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "torrasque": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "hybrid-behemoth": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "the-last-dominator": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "hybrid-nemesis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "hyperion": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "k5-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "xelnaga-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "sarah-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "terra-tron": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "nova": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "spec-ops-nova": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "nydus": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "hybridlope": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "commando-raynor": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "pirate-capital-ship": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "tal-mothership": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "super-space-starship": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "selendis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "amon": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "tychus": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "destroyer": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "void-thrasher": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "spellBudget": {
+        "baseEnergyRegen": "10"
+      }
+    },
+    "flower": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    }
+  },
+  "exceptionalLegacyUnits": {
+    "artifact": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    }
+  }
+}

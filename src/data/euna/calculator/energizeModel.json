@@ -1,0 +1,216 @@
+{
+  "sha256": "9090ab5c0cbbcb7637af6c3f1159ebcaab1b2998bf9e1dbcb6a15c4636f0d2fb",
+  "energyCost": 200,
+  "baseEnergyRegen": 10,
+  "pulseFractionUnits": 410,
+  "pulses": 10,
+  "recipientCapacity": {
+    "apocalisk": 200,
+    "hologram-nemesis": 200,
+    "tyrannozor": 250,
+    "sky-fury": 250,
+    "pride-of-augustgrad": 200,
+    "zeus-bomber": 300,
+    "miles-blaze-lewis": 125,
+    "amon": 600.0,
+    "anteplott": 300.0,
+    "artosilope": 200.0,
+    "broodlord": 200.0,
+    "commando-raynor": 200.0,
+    "corsairmp": 200.0,
+    "destroyer": 100.0,
+    "flower": 300.0,
+    "fusion-reactor": 100.0,
+    "gorgon-cruiser": 200.0,
+    "hercules": 10.0,
+    "hybrid-behemoth": 300.0,
+    "hybrid-nemesis": 200.0,
+    "hybridlope": 100.0,
+    "hyperion": 300.0,
+    "infested-stukov": 250.0,
+    "karax-champion": 300.0,
+    "leviathan": 300.0,
+    "odin": 300.0,
+    "pirate-capital-ship": 500.0,
+    "queen-classic": 80.0,
+    "raven": 100.0,
+    "science-vessel": 125.0,
+    "selendis": 200.0,
+    "stetmann": 300.0,
+    "swann": 400.0,
+    "swarm-hostmp": 175.0,
+    "talandar": 150.0,
+    "tempest-purifier": 200.0,
+    "terra-tron": 100.0,
+    "the-last-dominator": 50.0,
+    "titan-mech-assault": 150.0,
+    "titan-mech-fighter": 30.0,
+    "torrasque": 120.0,
+    "tychus": 200.0,
+    "void-ray": 400.0,
+    "void-seeker": 200.0,
+    "void-thrasher": 200.0
+  },
+  "energySpenders": {
+    "apocalisk": [
+      "apocalisk:ImmortalShakurasShadowCannon"
+    ],
+    "hologram-nemesis": [
+      "hologram-nemesis:VoidSentryMiniTimeWarp"
+    ],
+    "tyrannozor": [
+      "tyrannozor:WildMutationKR"
+    ],
+    "sky-fury": [
+      "sky-fury:MedivacSpeedBoost"
+    ],
+    "pride-of-augustgrad": [
+      "pride-of-augustgrad:MengskBCYamato"
+    ],
+    "zeus-bomber": [
+      "zeus-bomber:TitanMechRepelKR"
+    ],
+    "miles-blaze-lewis": [],
+    "amon": [
+      "amon:HybridConsumeZerg"
+    ],
+    "anteplott": [],
+    "artosilope": [
+      "artosilope:MothershipCoreEnergize"
+    ],
+    "broodlord": [
+      "broodlord:CorruptionBomb"
+    ],
+    "commando-raynor": [
+      "commando-raynor:RaynorC4"
+    ],
+    "corsairmp": [
+      "corsairmp:CorsairMPDisruptionWeb"
+    ],
+    "destroyer": [],
+    "flower": [
+      "flower:OracleRevelation22",
+      "flower:OracleRevelation",
+      "flower:OracleRevelation2"
+    ],
+    "fusion-reactor": [
+      "fusion-reactor:OdinNuclearStrike"
+    ],
+    "gorgon-cruiser": [
+      "gorgon-cruiser:SJPirateYamato"
+    ],
+    "hercules": [
+      "hercules:TitanMechRepel"
+    ],
+    "hybrid-behemoth": [
+      "hybrid-behemoth:HybridFAoEStun",
+      "hybrid-behemoth:ZHybridPsionicShockwave"
+    ],
+    "hybrid-nemesis": [
+      "hybrid-nemesis:NovaGadgetPulseGrenades"
+    ],
+    "hybridlope": [
+      "hybridlope:Corruption"
+    ],
+    "hyperion": [
+      "hyperion:HyperionKorhalYamato"
+    ],
+    "infested-stukov": [
+      "infested-stukov:DevastatingShot",
+      "infested-stukov:StukovInfestedTerrans"
+    ],
+    "karax-champion": [],
+    "leviathan": [
+      "leviathan:BioPlasmidDischarge",
+      "leviathan:BioStasis"
+    ],
+    "odin": [
+      "odin:OdinBarrage"
+    ],
+    "pirate-capital-ship": [
+      "pirate-capital-ship:SJPirateYamato",
+      "pirate-capital-ship:SJPirateLightningStorm"
+    ],
+    "queen-classic": [
+      "queen-classic:SpawnBroodlings"
+    ],
+    "raven": [
+      "raven:SeekerMissile"
+    ],
+    "science-vessel": [
+      "science-vessel:Irradiate"
+    ],
+    "selendis": [
+      "selendis:TemporalField"
+    ],
+    "stetmann": [
+      "stetmann:GuardianShield"
+    ],
+    "swann": [
+      "swann:DutchPlaceTurret"
+    ],
+    "swarm-hostmp": [
+      "swarm-hostmp:SpawnLocustsTargeted"
+    ],
+    "talandar": [
+      "talandar:FenixWhirlwind"
+    ],
+    "tempest-purifier": [
+      "tempest-purifier:LightningBomb"
+    ],
+    "terra-tron": [
+      "terra-tron:AmonTentacleA"
+    ],
+    "the-last-dominator": [
+      "the-last-dominator:HybridDominatorVoidGravitonPrison"
+    ],
+    "titan-mech-assault": [
+      "titan-mech-assault:TitanMechMissileShot"
+    ],
+    "titan-mech-fighter": [
+      "titan-mech-fighter:TitanMechBombardment"
+    ],
+    "torrasque": [
+      "torrasque:PoisonNova"
+    ],
+    "tychus": [
+      "tychus:TheMorosDevice",
+      "tychus:BonesTossGrenade"
+    ],
+    "void-ray": [
+      "void-ray:VoidRaySwarmDamageBoost"
+    ],
+    "void-seeker": [
+      "void-seeker:VoidSeekerPhaseMineBlast"
+    ],
+    "void-thrasher": [
+      "void-thrasher:KaiserWormScourgeMissile"
+    ]
+  },
+  "castFloorLocalSeconds": 1,
+  "castFloorGlobalSeconds": 0.125,
+  "exchangeLocalSeconds": 2.0,
+  "ordinaryAttackCurve": [
+    {
+      "fractionOfSaturatedRate": 0.0,
+      "ordinaryAttackShare": 1
+    },
+    {
+      "fractionOfSaturatedRate": 0.05405405405405406,
+      "ordinaryAttackShare": 0.987012987012987
+    },
+    {
+      "fractionOfSaturatedRate": 0.2702702702702703,
+      "ordinaryAttackShare": 0.7792207792207793
+    },
+    {
+      "fractionOfSaturatedRate": 0.5405405405405406,
+      "ordinaryAttackShare": 0.7792207792207793
+    },
+    {
+      "fractionOfSaturatedRate": 1.0,
+      "ordinaryAttackShare": 0.0
+    }
+  ],
+  "timingAssumption": "One local second plus two global ticks interpolates the measured normal/HoF saturated periods. Other clocks remain estimated."
+}

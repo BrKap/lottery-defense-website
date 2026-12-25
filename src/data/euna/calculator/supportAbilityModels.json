@@ -1,0 +1,102 @@
+{
+  "stukov": {
+    "baseEnergyRegen": "10",
+    "localCooldown": "0",
+    "id": "infested-stukov:DevastatingShot",
+    "unitId": "infested-stukov",
+    "catalogAbilityId": "DevastatingShot",
+    "behaviorId": "DevastatingShotExtraDamage",
+    "fraction": "1.2",
+    "catalogDuration": "5",
+    "energyCost": 125,
+    "coverageStatus": "Native base regeneration, energy cost, local cooldown and active damage response; cast acquisition, Artifact allowance and target efficiency remain empirical. Catalog duration alone does not describe refreshed area coverage.",
+    "castTargetPlane": "Ground",
+    "incompleteReason": "Paired Hold Position tests found no ordinary attack loss at base regeneration. Target selection, overlap and faster recasts remain approximate."
+  },
+  "talTempest": {
+    "baseEnergyRegen": "10",
+    "localCooldown": "0",
+    "id": "tempest-purifier:LightningBomb",
+    "unitId": "tempest-purifier",
+    "catalogAbilityId": "LightningBomb",
+    "behaviorId": "LightningBomb",
+    "fraction": "1.3",
+    "catalogDuration": "20",
+    "energyCost": 130,
+    "coverageStatus": "Native health eligibility and same-target cadence with analytical wave availability.",
+    "coverage": {
+      "minimumLifeFraction": "0.75",
+      "sameTargetInterval": 20.5,
+      "period": "1"
+    },
+    "ordinaryLossAbilityName": "Lightning Bomb",
+    "ordinaryLossSecondsPerCast": {
+      "normal": 0.24751947082044168,
+      "hallOfFame": 0.07100591715976332
+    },
+    "incompleteReason": "Ordinary attack loss scales with the shared cast budget using paired fresh-target tests. Other target turnover and intermediate difficulty clocks remain approximate."
+  },
+  "tassadar": {
+    "baseEnergyRegen": "10",
+    "localCooldown": "0",
+    "id": "tassadar:PsiStorm",
+    "unitId": "tassadar",
+    "catalogAbilityId": "PsiStorm",
+    "behaviorId": "PsiStorm",
+    "fraction": "1.1",
+    "catalogDuration": "0.6555",
+    "energyCost": 150,
+    "coverageStatus": "Native refresh timing and radius with analytical per-provider overlap and target exposure.",
+    "coverage": {
+      "refreshes": 8,
+      "refreshPeriod": "0.5",
+      "radius": "2"
+    },
+    "incompleteReason": "Ordinary attack loss uses paired fresh-target controls. Target turnover and movement remain approximate.",
+    "ordinaryLossAbilityName": "Psi Storm",
+    "ordinaryLossSecondsPerCast": {
+      "normal": 0.11302482538519894,
+      "hallOfFame": 0.07619047619047618
+    }
+  },
+  "vessel": {
+    "baseEnergyRegen": "10",
+    "localCooldown": "0",
+    "id": "science-vessel:Irradiate",
+    "unitId": "science-vessel",
+    "catalogAbilityId": "Irradiate",
+    "behaviorId": "Irradiate",
+    "fraction": "1.3",
+    "catalogDuration": "15",
+    "energyCost": 125,
+    "coverageStatus": "Native single-train refresh and latest-caster damage ownership with analytical target occupancy.",
+    "castTargetPlane": "Ground",
+    "coverage": {
+      "period": "1"
+    },
+    "incompleteReason": "Latest-caster ownership is verified. The estimate shares pulses by cast rate. Ordinary attack loss uses paired fresh-target controls. Target turnover and movement remain approximate.",
+    "ordinaryLossAbilityName": "Irradiate",
+    "ordinaryLossSecondsPerCast": {
+      "normal": 0.34572553771409253,
+      "hallOfFame": 0.20718105423987776
+    }
+  },
+  "hybridlope": {
+    "baseEnergyRegen": "10",
+    "localCooldown": "0.25",
+    "id": "hybridlope:Corruption",
+    "unitId": "hybridlope",
+    "catalogAbilityId": "Corruption",
+    "behaviorId": "Corruption",
+    "fraction": "1.3",
+    "catalogDuration": "15",
+    "energyCost": 40,
+    "coverageStatus": "Native exclusion of active Corruption and measured energy cadence with analytical target turnover.",
+    "ordinaryLossAbilityName": "Corruption",
+    "ordinaryLossSecondsPerCast": {
+      "normal": 0.13713126637344594,
+      "hallOfFame": 0.09588373857148562
+    },
+    "incompleteReason": "Ordinary attack loss uses paired NA 23.5 fresh-target trials. Target turnover, travel and intermediate difficulty clocks remain approximate."
+  }
+}

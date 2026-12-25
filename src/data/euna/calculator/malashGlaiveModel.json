@@ -1,0 +1,30 @@
+{
+  "id": "malash:PitMalashSuperMove",
+  "unitId": "malash",
+  "catalogId": "PitMalash",
+  "name": "Explosive Glaive",
+  "baseDamage": 380,
+  "damageKind": "Splash",
+  "areaDamageKind": "Splash",
+  "pulses": 1,
+  "armorReduction": "1",
+  "baseEnergyRegen": 10,
+  "energyCost": 200,
+  "minimumLocalInterval": 0,
+  "upgradeTrack": "UnknownUpgrade35",
+  "upgradeStat": "raceUpgradePBio",
+  "upgradeFactor": "1.1",
+  "directTargetPlane": "ground-and-air",
+  "areaTargetPlane": "Both",
+  "areaShape": "radial",
+  "extendByUnitRadius": true,
+  "searchOriginRadius": 0,
+  "splashRings": [
+    {
+      "radius": 5,
+      "fraction": "1",
+      "maxExtraTargets": 6
+    }
+  ],
+  "assumption": "One physical Splash burst around the acquired target, with Protoss Bio research and full armor. The surrounding target estimate uses the catalog search cap and assumes the target stays in range through impact."
+}

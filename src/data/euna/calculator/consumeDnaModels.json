@@ -1,0 +1,21 @@
+[
+  {
+    "id": "hybrid:ConsumeDNA",
+    "unitId": "hybrid",
+    "catalogId": "Hybrid",
+    "name": "Consume DNA",
+    "baseDamage": 27.199951171875,
+    "damageKind": "Splash",
+    "pulses": 4,
+    "armorReduction": "1",
+    "baseEnergyRegen": 0,
+    "energyCost": 0,
+    "minimumLocalInterval": 10,
+    "upgradeTrack": "UnknownUpgrade34",
+    "upgradeStat": "raceUpgradeZerg",
+    "upgradeFactor": "1.1",
+    "defaultOrdinaryLossPercent": 5,
+    "directTargetPlane": "ground-only",
+    "singleTargetSalvo": true
+  }
+]

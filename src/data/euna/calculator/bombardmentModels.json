@@ -1,0 +1,48 @@
+[
+  {
+    "id": "titan-mech-fighter:TitanMechBombardment",
+    "unitId": "titan-mech-fighter",
+    "catalogId": "TitanMechFighter",
+    "name": "Bombardment",
+    "baseDamage": 108,
+    "damageKind": "Spell",
+    "armorReduction": "0",
+    "pulses": 7,
+    "baseEnergyRegen": 3,
+    "energyCost": 15,
+    "minimumLocalInterval": 0,
+    "upgradeTrack": "UnknownUpgrade32",
+    "upgradeStat": "raceUpgradeTMech",
+    "upgradeFactor": "1.1",
+    "areaShape": "moving-pulses",
+    "areaTargetPlane": "Ground",
+    "directTargetPlane": "ground-impact",
+    "areaGeometry": {
+      "kind": "pulse-disks",
+      "centers": [
+        0.10009765625,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    "primaryTargetRange": 4.5,
+    "primaryImpactTiming": {
+      "delayLocalSeconds": "3",
+      "periodLocalSeconds": "0.125"
+    },
+    "extendByUnitRadius": true,
+    "splashRings": [
+      {
+        "radius": 0.75,
+        "fraction": 1
+      }
+    ],
+    "castBudget": "bombardment",
+    "localOccupiedSeconds": 0.875,
+    "globalReacquisitionTicks": 1
+  }
+]

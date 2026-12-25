@@ -1,0 +1,4295 @@
+{
+  "metadata": {
+    "mapVersion": "23.4"
+  },
+  "units": {
+    "brutalisk": {
+      "catalogId": "Brutalisk",
+      "effect": "FerociousSpewDamage",
+      "weapon": "FerociousSpew",
+      "weaponEffect": "FerociousSpewLaunchMissile",
+      "baseDamage": 3.840087890625,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 25.872314453125,
+      "damageAt21": 28.4619140625
+    },
+    "dog": {
+      "catalogId": "Dog",
+      "effect": "Spines",
+      "weapon": "Spines",
+      "baseDamage": 2.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 13.47314453125,
+      "damageAt21": 14.821533203125
+    },
+    "ghost": {
+      "catalogId": "Ghost",
+      "effect": "C10CanisterRifle",
+      "weapon": "C10CanisterRifle",
+      "baseDamage": 1.43994140625,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 9.697265625,
+      "damageAt21": 10.667724609375
+    },
+    "ghost-alternate": {
+      "catalogId": "GhostAlternate",
+      "effect": "C10CanisterRifle",
+      "weapon": "C10CanisterRifle",
+      "baseDamage": 1.43994140625,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 9.697265625,
+      "damageAt21": 10.667724609375
+    },
+    "ghost-laser-lines": {
+      "catalogId": "GhostLaserLines",
+      "effect": "Nova",
+      "weapon": "Nova",
+      "baseDamage": 2.800048828125,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 18.864013671875,
+      "damageAt21": 20.752197265625
+    },
+    "ghost-nova": {
+      "catalogId": "GhostNova",
+      "effect": "C10CanisterRifle",
+      "weapon": "C10CanisterRifle",
+      "baseDamage": 1.43994140625,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 9.697265625,
+      "damageAt21": 10.667724609375
+    },
+    "infested-stukov": {
+      "catalogId": "InfestedStukov",
+      "effect": "InfestedStukovDamage",
+      "weapon": "InfestedStukov",
+      "weaponEffect": "InfestedStukov",
+      "baseDamage": 23.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 50.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 155.00048828125,
+      "damageAt21": 170.515625
+    },
+    "karak-female": {
+      "catalogId": "KarakFemale",
+      "effect": "ZaGaraAcidSpinesDamage2",
+      "weapon": "ZaGaraAcidSpines2",
+      "weaponEffect": "ZaGaraAcidSpinesLaunchMissile2",
+      "baseDamage": 8.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 53.909423828125,
+      "damageAt21": 59.305419921875
+    },
+    "karak-male": {
+      "catalogId": "KarakMale",
+      "effect": "ZaGaraAcidSpinesDamage",
+      "weapon": "ZaGaraAcidSpines",
+      "weaponEffect": "ZaGaraAcidSpinesLaunchMissile",
+      "baseDamage": 6.0,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 40.43115234375,
+      "damageAt21": 44.47802734375
+    },
+    "kraith": {
+      "catalogId": "Kraith",
+      "effect": "AcidSpines",
+      "weapon": "AcidSpines",
+      "weaponEffect": "AcidSpinesLM",
+      "baseDamage": 71.5,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 481.864501953125,
+      "damageAt21": 530.097900390625
+    },
+    "lyote": {
+      "catalogId": "Lyote",
+      "effect": "Spines2",
+      "weapon": "Spines2",
+      "baseDamage": 1.300048828125,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 8.75634765625,
+      "damageAt21": 9.6328125
+    },
+    "marine": {
+      "catalogId": "Marine",
+      "effect": "GuassRifle",
+      "weapon": "GuassRifle",
+      "baseDamage": 0.719970703125,
+      "baseInterval": 0.86083984375,
+      "basePeriodTicks": 13.7734375,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 4.845947265625,
+      "damageAt21": 5.330810546875
+    },
+    "marine-warfield": {
+      "catalogId": "MarineWarfield",
+      "effect": "MarineWarfieldDamage",
+      "weapon": "MarineWarfield",
+      "weaponEffect": "MarineWarfield",
+      "baseDamage": 56.800048828125,
+      "baseInterval": 1.300048828125,
+      "basePeriodTicks": 20.80078125,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 382.795166015625,
+      "damageAt21": 421.112060546875,
+      "areaProcChance": "0.2",
+      "splashRings": [
+        {
+          "radius": 0.8,
+          "fraction": "1",
+          "maxExtraTargets": 4
+        }
+      ],
+      "description": "Basic attack estimate. EMP sometimes replaces the ordinary shot with a ground-only search for up to five equal Ranged hits. An airborne primary can be skipped while nearby ground enemies take damage.",
+      "areaProcTargetPlane": "Ground"
+    },
+    "mengsk-diamondback": {
+      "catalogId": "MengskDiamondback",
+      "effect": "MengskReaperD8ChargeDamage",
+      "weapon": "MengskReaperD8Charge",
+      "weaponEffect": "MengskReaperD8ChargeLaunchMissile",
+      "baseDamage": 24.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 161.7412109375,
+      "damageAt21": 177.930908203125
+    },
+    "monitor": {
+      "catalogId": "Monitor",
+      "effect": "RoguePurifierAirWeaponDamage",
+      "weapon": "RoguePurifierAirWeapon",
+      "weaponEffect": "RoguePurifierAirWeaponLM",
+      "baseDamage": 5.89990234375,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 39.754638671875,
+      "damageAt21": 43.73388671875
+    },
+    "mothership-core": {
+      "catalogId": "MothershipCore",
+      "effect": "MothershipCoreRepulsorCannonDamage",
+      "weapon": "RepulsorCannon",
+      "weaponEffect": "MothershipCorePlasmaDisruptorLaunchMissile",
+      "baseDamage": 21.0,
+      "baseInterval": 0.5,
+      "basePeriodTicks": 8.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 141.521728515625,
+      "damageAt21": 155.6875
+    },
+    "murloc-marine": {
+      "catalogId": "MurlocMarine",
+      "effect": "InfestedTerranCampaign",
+      "weapon": "InfestedTerranCampaign",
+      "baseDamage": 30.0,
+      "baseInterval": 1.25,
+      "basePeriodTicks": 20.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 202.176025390625,
+      "damageAt21": 222.413330078125
+    },
+    "queen-classic": {
+      "catalogId": "QueenClassic",
+      "effect": "PrimalRoachDamage",
+      "weapon": "PrimalRoach",
+      "weaponEffect": "PrimalRoachLM",
+      "baseDamage": 4.800048828125,
+      "baseInterval": 2.0,
+      "basePeriodTicks": 32.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 32.34423828125,
+      "damageAt21": 35.581787109375
+    },
+    "scantipede": {
+      "catalogId": "Scantipede",
+      "effect": "AcidSporesDamage",
+      "weapon": "AcidSpores",
+      "weaponEffect": "AcidSporesLaunchMissile",
+      "baseDamage": 4.5,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 30.3212890625,
+      "damageAt21": 33.356201171875
+    },
+    "spectre": {
+      "catalogId": "Spectre",
+      "effect": "SpecterU",
+      "weapon": "Specter",
+      "baseDamage": 4.60009765625,
+      "baseInterval": 1.25,
+      "basePeriodTicks": 20.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 30.995361328125,
+      "damageAt21": 34.097900390625
+    },
+    "stetmann": {
+      "catalogId": "Stetmann",
+      "effect": "ArbiterMPWeaponDamage",
+      "weapon": "ArbiterMPWeapon",
+      "weaponEffect": "ArbiterMPWeaponLaunch",
+      "baseDamage": 120.0,
+      "baseInterval": 1.800048828125,
+      "basePeriodTicks": 28.80078125,
+      "attacks": 1,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 808.728759765625,
+      "damageAt21": 889.680419921875
+    },
+    "tassadar": {
+      "catalogId": "Tassadar",
+      "effect": "VoidSeekerU",
+      "weapon": "VoidSeeker",
+      "weaponEffect": "VoidSeekerLM",
+      "baseDamage": 25.0,
+      "baseInterval": 0.75,
+      "basePeriodTicks": 12.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 168.47998046875,
+      "damageAt21": 185.34423828125
+    },
+    "tauren-space-marine": {
+      "catalogId": "TaurenSpaceMarine",
+      "effect": "TaurenSpaceMarineGaussRifleDamage",
+      "weapon": "TaurenSpaceMarineGaussRifle",
+      "baseDamage": 8.39990234375,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 56.60107421875,
+      "damageAt21": 62.2666015625
+    },
+    "tosh": {
+      "catalogId": "Tosh",
+      "effect": "ToshU",
+      "weapon": "Tosh",
+      "baseDamage": 50.0,
+      "baseInterval": 3.0,
+      "basePeriodTicks": 48.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 336.96728515625,
+      "damageAt21": 370.69677734375
+    },
+    "viper": {
+      "catalogId": "Viper",
+      "effect": "ViperAirDamage",
+      "weapon": "ViperAir",
+      "weaponEffect": "ViperAirLaunchMissile",
+      "baseDamage": 22.5,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 151.631103515625,
+      "damageAt21": 166.808837890625
+    },
+    "war-hound": {
+      "catalogId": "WarHound",
+      "effect": "WarHound",
+      "weapon": "WarHound",
+      "weaponEffect": "WarHoundLM",
+      "baseDamage": 12.5,
+      "baseInterval": 1.300048828125,
+      "basePeriodTicks": 20.80078125,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 84.238037109375,
+      "damageAt21": 92.669921875
+    },
+    "war-pig": {
+      "catalogId": "WarPig",
+      "effect": "GuassRifle",
+      "weapon": "KelmorianMinerGaussRifle",
+      "baseDamage": 0.719970703125,
+      "baseInterval": 0.3798828125,
+      "basePeriodTicks": 6.078125,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 4.845947265625,
+      "damageAt21": 5.330810546875
+    },
+    "yeti": {
+      "catalogId": "Yeti",
+      "effect": "YetiClaws",
+      "weapon": "YetiClaws",
+      "baseDamage": 21.0,
+      "baseInterval": 0.696044921875,
+      "basePeriodTicks": 11.13671875,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 141.521728515625,
+      "damageAt21": 155.6875
+    },
+    "yeti-momma": {
+      "catalogId": "YetiMomma",
+      "effect": "YetiMatriarchClaws",
+      "weapon": "YetiMommaClaws",
+      "baseDamage": 20.60009765625,
+      "baseInterval": 0.85009765625,
+      "basePeriodTicks": 13.6015625,
+      "attacks": 1,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 138.8271484375,
+      "damageAt21": 152.723388671875
+    },
+    "marauder": {
+      "catalogId": "Marauder",
+      "weapon": "PunisherGrenades",
+      "weaponEffect": "PunisherGrenadesLM",
+      "effect": "PunisherGrenadesU",
+      "damageEffects": [
+        "PunisherGrenadesU"
+      ],
+      "attacks": 1,
+      "executionEffect": "PunisherGrenadesSet",
+      "kind": "impact-set",
+      "baseDamage": 1.199951171875,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 8.080322265625,
+      "damageAt21": 8.888916015625
+    },
+    "mengsk-marauder": {
+      "catalogId": "MengskMarauder",
+      "weapon": "MengskMarauder",
+      "weaponEffect": "MengskMarauderLM",
+      "effect": "MengskMarauderDamage",
+      "damageEffects": [
+        "MengskMarauderDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": "MengskMarauderSet",
+      "kind": "impact-set",
+      "baseDamage": 42.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 283.05029296875,
+      "damageAt21": 311.3828125
+    },
+    "hammer-security": {
+      "catalogId": "HammerSecurity",
+      "weapon": "HammerSecurity",
+      "weaponEffect": "HammerSecurityLM",
+      "effect": "HammerSecurityDamage",
+      "damageEffects": [
+        "HammerSecurityDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": "HammerSecuritySet",
+      "kind": "impact-set",
+      "baseDamage": 1.449951171875,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 9.7646484375,
+      "damageAt21": 10.741943359375
+    },
+    "dominion-kill-team": {
+      "catalogId": "DominionKillTeam",
+      "weapon": "DominionKillTeam",
+      "weaponEffect": "DominionKillTeamLM",
+      "effect": "DominionKillTeamDamage",
+      "damageEffects": [
+        "DominionKillTeamDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": "DominionKillTeamSet",
+      "kind": "impact-set",
+      "baseDamage": 36.0,
+      "baseInterval": 1.75,
+      "basePeriodTicks": 28.0,
+      "defensePen": 100.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 242.613525390625,
+      "damageAt21": 266.8984375
+    },
+    "ursadak-male-exotic": {
+      "catalogId": "UrsadakMaleExotic",
+      "weapon": "ScantipedeParasiticSmall",
+      "weaponEffect": "ScantipedeParasiticSmallLM",
+      "effect": "ScantipedeParasiticSmallDamage",
+      "damageEffects": [
+        "ScantipedeParasiticSmallDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": "ScantipedeParasiticSmallSet",
+      "kind": "impact-set",
+      "baseDamage": 20.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 134.78125,
+      "damageAt21": 148.2724609375
+    },
+    "mengsk-thor": {
+      "catalogId": "MengskThor",
+      "weapon": "MengskThorsHammer",
+      "weaponEffect": "MengskThorsHammer",
+      "effect": "MengskThorsHammerDamage",
+      "damageEffects": [
+        "MengskThorsHammerDamage",
+        "MengskThorsHammerDamage"
+      ],
+      "attacks": 2,
+      "executionEffect": null,
+      "kind": "burst",
+      "baseDamage": 4.0,
+      "baseInterval": 1.89990234375,
+      "basePeriodTicks": 30.3984375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 26.951171875,
+      "damageAt21": 29.648681640625
+    },
+    "odin": {
+      "catalogId": "Odin",
+      "weapon": "Odin",
+      "weaponEffect": "Odin",
+      "effect": "OdinDamageLeft",
+      "damageEffects": [
+        "OdinDamageLeft",
+        "OdinDamageRight"
+      ],
+      "attacks": 2,
+      "executionEffect": null,
+      "kind": "burst",
+      "baseDamage": 9.0,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 60.649658203125,
+      "damageAt21": 66.720458984375
+    },
+    "adept": {
+      "catalogId": "Adept",
+      "weapon": "Adept",
+      "weaponEffect": "AdeptLM",
+      "effect": "AdeptDamage",
+      "damageEffects": [
+        "AdeptDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "projectile",
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 6.39990234375,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 43.123291015625,
+      "damageAt21": 47.439697265625
+    },
+    "dark-templar": {
+      "catalogId": "DarkTemplar",
+      "weapon": "WarpBlades",
+      "weaponEffect": "WarpBlades",
+      "effect": "WarpBlades",
+      "damageEffects": [
+        "WarpBlades"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "direct",
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff",
+        "VoidDetectorRadar"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 15.10009765625,
+      "baseInterval": 1.39990234375,
+      "basePeriodTicks": 22.3984375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 101.759765625,
+      "damageAt21": 111.945556640625
+    },
+    "dark-templar-taldarim": {
+      "catalogId": "DarkTemplarTaldarim",
+      "weapon": "DarkTemplarTaldarim",
+      "weaponEffect": "WarpBlades2",
+      "effect": "WarpBlades2",
+      "damageEffects": [
+        "WarpBlades2"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "direct",
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "WarpBlades",
+      "baseDamage": 69.0,
+      "baseInterval": 1.699951171875,
+      "basePeriodTicks": 27.19921875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 465.014892578125,
+      "damageAt21": 511.561767578125
+    },
+    "sentry": {
+      "catalogId": "Sentry",
+      "weapon": "ParticleBeam",
+      "weaponEffect": "ParticleBeam",
+      "effect": "ParticleBeam",
+      "damageEffects": [
+        "ParticleBeam"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "direct",
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff",
+        "VoidSentrySubgroupModifier"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 2.0,
+      "baseInterval": 2.0,
+      "basePeriodTicks": 32.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 13.47314453125,
+      "damageAt21": 14.821533203125
+    },
+    "sentry2": {
+      "catalogId": "Sentry2",
+      "weapon": "ParticleBeam2",
+      "weaponEffect": "ParticleBeam",
+      "effect": "ParticleBeam",
+      "damageEffects": [
+        "ParticleBeam"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "direct",
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff",
+        "VoidSentrySubgroupModifier"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "ParticleBeam",
+      "baseDamage": 2.0,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 13.47314453125,
+      "damageAt21": 14.821533203125
+    },
+    "hybrid": {
+      "catalogId": "Hybrid",
+      "weapon": "HybridAntiAirAttack",
+      "weaponEffect": "HybridAntiAirAttackLaunchMissile",
+      "effect": "HybridAntiAirAttackDamage",
+      "damageEffects": [
+        "HybridAntiAirAttackDamage"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "projectile",
+      "passiveBehaviors": [
+        "Detector9"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "HybridF",
+      "baseDamage": 27.199951171875,
+      "baseInterval": 1.60009765625,
+      "basePeriodTicks": 25.6015625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 183.307373046875,
+      "damageAt21": 201.656005859375
+    },
+    "zeratul": {
+      "catalogId": "Zeratul",
+      "weapon": "Zeratul",
+      "weaponEffect": "Zeratul",
+      "effect": "Zeratul",
+      "damageEffects": [
+        "Zeratul"
+      ],
+      "attacks": 1,
+      "executionEffect": null,
+      "kind": "direct",
+      "passiveBehaviors": [
+        "HeroDetectorRadar"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 17.300048828125,
+      "baseInterval": 1.694091796875,
+      "basePeriodTicks": 27.10546875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 116.588623046875,
+      "damageAt21": 128.2587890625
+    },
+    "merc-reaper": {
+      "catalogId": "MercReaper",
+      "weapon": "MercReaperP38ScytheGuassPistol",
+      "weaponEffect": "MercReaperP38ScytheGuassPistolBurst",
+      "effect": "MercReaperP38ScytheGuassPistol",
+      "damageEffects": [
+        "MercReaperP38ScytheGuassPistol",
+        "MercReaperP38ScytheGuassPistol"
+      ],
+      "attacks": 2,
+      "executionEffect": null,
+      "kind": "repeated-burst",
+      "passiveBehaviors": [
+        "MercReaperJump"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 2.159912109375,
+      "baseInterval": 1.10009765625,
+      "basePeriodTicks": 17.6015625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 14.550048828125,
+      "damageAt21": 16.00634765625
+    },
+    "ravasaur": {
+      "catalogId": "Ravasaur",
+      "weapon": "Ravasaur",
+      "weaponEffect": "RavasaurLM",
+      "effect": "RavasaurDamage",
+      "damageEffects": [
+        "RavasaurDamage"
+      ],
+      "executionEffect": "RavasaurSearch",
+      "attacks": 1,
+      "kind": "area-search",
+      "splashRings": [
+        {
+          "radius": "1.5",
+          "fraction": "1"
+        }
+      ],
+      "baseDamage": 4.0,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 26.951171875,
+      "damageAt21": 29.648681640625
+    },
+    "ursadak-female": {
+      "catalogId": "UrsadakFemale",
+      "weapon": "BrakkAir",
+      "weaponEffect": "BrakkAirLM",
+      "effect": "BrakkAirDamage",
+      "damageEffects": [
+        "BrakkAirDamage"
+      ],
+      "executionEffect": "BrakkAirSearch",
+      "attacks": 1,
+      "kind": "area-search",
+      "splashRings": [
+        {
+          "radius": "0.66",
+          "fraction": "1"
+        }
+      ],
+      "baseDamage": 13.199951171875,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 88.953125,
+      "damageAt21": 97.85693359375
+    },
+    "dark-archon": {
+      "catalogId": "DarkArchon",
+      "weapon": "DarkArchonWeapon",
+      "weaponEffect": "DarkArchonWeaponDamage",
+      "effect": "DarkArchonWeaponDamage",
+      "damageEffects": [
+        "DarkArchonWeaponDamage"
+      ],
+      "executionEffect": "DarkArchonWeaponDamage",
+      "attacks": 1,
+      "kind": "area-damage",
+      "splashRings": [
+        {
+          "radius": "0.25",
+          "fraction": "1"
+        },
+        {
+          "radius": "0.5",
+          "fraction": "0.5"
+        },
+        {
+          "radius": "1",
+          "fraction": "0.25"
+        }
+      ],
+      "baseDamage": 10.800048828125,
+      "basePeriodTicks": 28.0625,
+      "baseInterval": 1.75390625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 72.781494140625,
+      "damageAt21": 80.066650390625
+    },
+    "colossus-taldarim": {
+      "catalogId": "ColossusTaldarim",
+      "weapon": "ColossusTaldarimChargedBeam",
+      "weaponEffect": "ColossusTaldarimLM",
+      "effect": "ColossusTaldarimDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "ColossusTaldarimDamage"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "ThermalLances",
+      "baseDamage": 40.800048828125,
+      "baseInterval": 2.0,
+      "basePeriodTicks": 32.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 274.96484375,
+      "damageAt21": 302.488037109375
+    },
+    "hybrid-dominator": {
+      "catalogId": "HybridDominator",
+      "weapon": "ZHybrid",
+      "weaponEffect": "ZHybridDamage",
+      "effect": "ZHybridDamage",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "ZHybridDamage"
+      ],
+      "passiveBehaviors": [
+        "Detector10"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 23.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 155.00048828125,
+      "damageAt21": 170.515625
+    },
+    "immortal-shakuras": {
+      "catalogId": "ImmortalShakuras",
+      "weapon": "AnnihilatorParticleDisruptors",
+      "weaponEffect": "AnnihilatorSplashSet",
+      "effect": "AnnihilatorParticleDisruptors",
+      "kind": "set",
+      "attacks": 1,
+      "damageEffects": [
+        "AnnihilatorParticleDisruptors"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "PhaseDisruptors",
+      "baseDamage": 13.199951171875,
+      "baseInterval": 1.449951171875,
+      "basePeriodTicks": 23.19921875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 88.953125,
+      "damageAt21": 97.85693359375
+    },
+    "tempest": {
+      "catalogId": "Tempest",
+      "weapon": "TempestGround",
+      "weaponEffect": "TempestLaunchMissileGround",
+      "effect": "TempestDamageGround",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "TempestDamageGround"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 52.5,
+      "baseInterval": 2.5,
+      "basePeriodTicks": 40.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 353.814208984375,
+      "damageAt21": 389.22998046875
+    },
+    "tempest-purifier": {
+      "catalogId": "TempestPurifier",
+      "weapon": "TempestGround2",
+      "weaponEffect": "TempestLaunchMissileGround",
+      "effect": "TempestDamageGround",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "TempestDamageGround"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 52.5,
+      "baseInterval": 0.800048828125,
+      "basePeriodTicks": 12.80078125,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 353.814208984375,
+      "damageAt21": 389.22998046875
+    },
+    "zealot-purifier": {
+      "catalogId": "ZealotPurifier",
+      "weapon": "SelendisVoidPsiBlades",
+      "weaponEffect": "SelendisVoidPsiBladesBurst",
+      "effect": "SelendisVoidPsiBlades",
+      "kind": "repeated-burst",
+      "attacks": 2,
+      "damageEffects": [
+        "SelendisVoidPsiBlades",
+        "SelendisVoidPsiBlades"
+      ],
+      "passiveBehaviors": [
+        "ZealotRespawnDeath",
+        "SOAHeroicShieldProcBuff",
+        "ZealotPurifierRevive"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "PsiBlades",
+      "baseDamage": 12.300048828125,
+      "baseInterval": 1.199951171875,
+      "basePeriodTicks": 19.19921875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 82.889892578125,
+      "damageAt21": 91.186767578125
+    },
+    "zealot-shakuras": {
+      "catalogId": "ZealotShakuras",
+      "weapon": "SelendisVoidPsiBlades",
+      "weaponEffect": "SelendisVoidPsiBladesBurst",
+      "effect": "SelendisVoidPsiBlades",
+      "kind": "repeated-burst",
+      "attacks": 2,
+      "damageEffects": [
+        "SelendisVoidPsiBlades",
+        "SelendisVoidPsiBlades"
+      ],
+      "passiveBehaviors": [
+        "ZealotRespawnDeath",
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "PsiBlades",
+      "baseDamage": 12.300048828125,
+      "baseInterval": 1.199951171875,
+      "basePeriodTicks": 19.19921875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 82.889892578125,
+      "damageAt21": 91.186767578125
+    },
+    "alarak-champion": {
+      "catalogId": "AlarakChampion",
+      "weapon": "DarkArchonChampionWeapon",
+      "weaponEffect": "AlarakBaneBlades",
+      "effect": "AlarakBaneBladesDamage",
+      "kind": "repeated-burst",
+      "attacks": 1,
+      "damageEffects": [
+        "AlarakBaneBladesDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "baseDamage": 150.0,
+      "baseInterval": 1.199951171875,
+      "basePeriodTicks": 19.19921875,
+      "defensePen": 14.990234375,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1010.9140625,
+      "damageAt21": 1112.10400390625,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "auto-turret": {
+      "catalogId": "AutoTurret",
+      "weapon": "AutoTurret",
+      "weaponEffect": "AutoTurret",
+      "effect": "AutoTurret",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "AutoTurret"
+      ],
+      "passiveBehaviors": [
+        "TerranBuildingBurnDown",
+        "FireSuppressionSystem"
+      ],
+      "baseDamage": 4.0,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 26.951171875,
+      "damageAt21": 29.648681640625
+    },
+    "leviathan": {
+      "catalogId": "Leviathan",
+      "weapon": "ParasiteSpore",
+      "weaponEffect": "ParasiteSporeLaunchMissile",
+      "effect": "ParasiteSporeDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "ParasiteSporeDamage"
+      ],
+      "passiveBehaviors": [
+        "Detector11",
+        "UnknownBehavior"
+      ],
+      "baseDamage": 46.199951171875,
+      "baseInterval": 0.75,
+      "basePeriodTicks": 12.0,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 311.35400390625,
+      "damageAt21": 342.519775390625,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "omegalisk": {
+      "catalogId": "Omegalisk",
+      "weapon": "OmegaliskHeadAttack",
+      "weaponEffect": "OmegaliskHeadAttackDamage",
+      "effect": "OmegaliskHeadAttackDamage",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "OmegaliskHeadAttackDamage"
+      ],
+      "passiveBehaviors": [
+        "NoxiousFumes",
+        "UnknownBehavior"
+      ],
+      "baseDamage": 110.0,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 14.990234375,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 741.332275390625,
+      "damageAt21": 815.537841796875,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "raynor-commando": {
+      "catalogId": "RaynorCommando",
+      "weapon": "CommandoRifle",
+      "weaponEffect": "CommandoRifle",
+      "effect": "CommandoRifle",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "CommandoRifle"
+      ],
+      "passiveBehaviors": [
+        "HeroDeathPrevention"
+      ],
+      "baseDamage": 7.800048828125,
+      "baseInterval": 1.0,
+      "basePeriodTicks": 16.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 52.5625,
+      "damageAt21": 57.82373046875
+    },
+    "titan-mech-fighter": {
+      "catalogId": "TitanMechFighter",
+      "weapon": "MengskVikingFighter",
+      "weaponEffect": "MengskVikingFighter",
+      "effect": "MengskVikingFighterDamage",
+      "kind": "projectile-burst-area",
+      "attacks": 2,
+      "damageEffects": [
+        "MengskVikingFighterDamage",
+        "MengskVikingFighterDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "baseDamage": 36.0,
+      "baseInterval": 2.0,
+      "basePeriodTicks": 32.0,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 242.613525390625,
+      "damageAt21": 266.8984375,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "splashRings": [
+        {
+          "radius": "0.3",
+          "fraction": "1"
+        },
+        {
+          "radius": "0.6",
+          "fraction": "0.5"
+        },
+        {
+          "radius": "1.2",
+          "fraction": "0.25"
+        }
+      ]
+    },
+    "vulture": {
+      "catalogId": "Vulture",
+      "weapon": "Vulture",
+      "weaponEffect": "Vulture",
+      "effect": "VultureU",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "VultureU"
+      ],
+      "passiveBehaviors": [
+        "ScavengingSystemsMechDeath"
+      ],
+      "baseDamage": 1.919921875,
+      "baseInterval": 1.694091796875,
+      "basePeriodTicks": 27.10546875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 12.9306640625,
+      "damageAt21": 14.224853515625
+    },
+    "zealot": {
+      "catalogId": "Zealot",
+      "weapon": "PsiBlades",
+      "weaponEffect": "ZealotPsiBladesCleaveSet",
+      "effect": "PsiBlades",
+      "kind": "set-repeated-burst",
+      "attacks": 2,
+      "damageEffects": [
+        "PsiBlades",
+        "PsiBlades"
+      ],
+      "passiveBehaviors": [
+        "ZealotRespawnDeath",
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 1.080078125,
+      "baseInterval": 1.89990234375,
+      "basePeriodTicks": 30.3984375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 7.272216796875,
+      "damageAt21": 8.0,
+      "eligibility": {
+        "plane": "Ground",
+        "maximumImpactRange": "2.1"
+      }
+    },
+    "zealot2": {
+      "catalogId": "Zealot2",
+      "weapon": "PsiBlades2",
+      "weaponEffect": "ZealotPsiBladesCleaveSet",
+      "effect": "PsiBlades",
+      "kind": "set-repeated-burst",
+      "attacks": 2,
+      "damageEffects": [
+        "PsiBlades",
+        "PsiBlades"
+      ],
+      "passiveBehaviors": [
+        "ZealotRespawnDeath",
+        "SOAHeroicShieldProcBuff"
+      ],
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "PsiBlades",
+      "baseDamage": 1.080078125,
+      "baseInterval": 0.89990234375,
+      "basePeriodTicks": 14.3984375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 7.272216796875,
+      "damageAt21": 8.0,
+      "eligibility": {
+        "plane": "Ground",
+        "maximumImpactRange": "2.1"
+      }
+    },
+    "corsairmp": {
+      "catalogId": "CorsairMP",
+      "weapon": "P38ScytheGuassPistol",
+      "weaponEffect": "P38ScytheGuassPistol",
+      "effect": "P38ScytheGuassPistol",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "P38ScytheGuassPistol"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "runtimeWeaponCount": 1,
+      "disabledSecondaryWeapon": null,
+      "baseDamage": 100.0,
+      "baseInterval": 0.89990234375,
+      "basePeriodTicks": 14.3984375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 673.93994140625,
+      "damageAt21": 741.399658203125,
+      "eligibility": {
+        "plane": "Ground"
+      },
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "goliath": {
+      "catalogId": "Goliath",
+      "weapon": "GoliathG",
+      "weaponEffect": "GoliathG",
+      "effect": "GoliathG",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "GoliathG"
+      ],
+      "passiveBehaviors": [
+        "MultilockTargetingSystems",
+        "ScavengingSystemsMechDeath"
+      ],
+      "runtimeWeaponCount": 2,
+      "secondaryWeapons": [
+        {
+          "slot": 2,
+          "weapon": "GoliathGUpgraded",
+          "enabled": false,
+          "damage": 1.800048828125
+        }
+      ],
+      "baseDamage": 1.800048828125,
+      "baseInterval": 1.5,
+      "basePeriodTicks": 24.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 12.1240234375,
+      "damageAt21": 13.33740234375
+    },
+    "siege-tank": {
+      "catalogId": "SiegeTank",
+      "weapon": "90mmCannons",
+      "weaponEffect": "90mmCannons",
+      "effect": "90mmCannons",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "90mmCannons"
+      ],
+      "passiveBehaviors": [],
+      "runtimeWeaponCount": 3,
+      "secondaryWeapons": [
+        {
+          "slot": 2,
+          "weapon": "90mmCannonsFake",
+          "enabled": true,
+          "damage": 0.0
+        },
+        {
+          "slot": 3,
+          "weapon": "CrucioShockCannon",
+          "enabled": false,
+          "damage": 1.800048828125
+        }
+      ],
+      "baseDamage": 1.5,
+      "baseInterval": 1.199951171875,
+      "basePeriodTicks": 19.19921875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 10.102294921875,
+      "damageAt21": 11.11328125
+    },
+    "spartan-company": {
+      "catalogId": "SpartanCompany",
+      "weapon": "SpartanCompanyG",
+      "weaponEffect": "GoliathG",
+      "effect": "GoliathG",
+      "kind": "direct",
+      "attacks": 1,
+      "damageEffects": [
+        "GoliathG"
+      ],
+      "passiveBehaviors": [
+        "MultilockTargetingSystems",
+        "ScavengingSystemsMechDeath"
+      ],
+      "runtimeWeaponCount": 2,
+      "secondaryWeapons": [
+        {
+          "slot": 2,
+          "weapon": "SpartanCompanyGUpgraded",
+          "enabled": false,
+          "damage": 1.800048828125
+        }
+      ],
+      "baseDamage": 1.800048828125,
+      "baseInterval": 0.75,
+      "basePeriodTicks": 12.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 12.1240234375,
+      "damageAt21": 13.33740234375
+    },
+    "primal-hydralisk": {
+      "catalogId": "PrimalHydralisk",
+      "weapon": "PrimalNeedleSpines",
+      "weaponEffect": "PrimalNeedleSpinesLaunchMissile",
+      "effect": "PrimalNeedleSpinesDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "PrimalNeedleSpinesDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "runtimeWeaponSlot": 2,
+      "runtimeWeaponCount": 2,
+      "baseDamage": 1.320068359375,
+      "basePeriodTicks": 13.28125,
+      "baseInterval": 0.830078125,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 8.889404296875,
+      "damageAt21": 9.779052734375,
+      "meleeWeapon": {
+        "catalogId": "PrimalHydralisk",
+        "weapon": "PrimalHydraliskMelee",
+        "weaponEffect": "PrimalHydraliskMelee",
+        "effect": "PrimalHydraliskMelee",
+        "kind": "melee",
+        "attacks": 1,
+        "damageEffects": [
+          "PrimalHydraliskMelee"
+        ],
+        "passiveBehaviors": [],
+        "damageKind": "Melee",
+        "runtimeWeaponSlot": 1,
+        "runtimeWeaponCount": 2,
+        "baseDamage": 12.0,
+        "basePeriodTicks": 13.28125,
+        "baseInterval": 0.830078125,
+        "defensePen": 0.0,
+        "upgradeTrack": "UnknownUpgrade34",
+        "upgradeStat": "raceUpgradeZerg",
+        "raceFlag": "zerg",
+        "upgradeFactor": "1",
+        "damageAt20": 12.0,
+        "damageAt21": 12.0
+      },
+      "pendingEffects": []
+    },
+    "primal-roach": {
+      "catalogId": "PrimalRoach",
+      "weapon": "PrimalRoach",
+      "weaponEffect": "PrimalRoachLM",
+      "effect": "PrimalRoachDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "PrimalRoachDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "runtimeWeaponSlot": 2,
+      "runtimeWeaponCount": 2,
+      "baseDamage": 4.800048828125,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 32.34423828125,
+      "damageAt21": 35.581787109375,
+      "meleeWeapon": {
+        "catalogId": "PrimalRoach",
+        "weapon": "PrimalRoachMelee",
+        "weaponEffect": "PrimalRoachMelee",
+        "effect": "PrimalRoachMelee",
+        "kind": "melee",
+        "attacks": 1,
+        "damageEffects": [
+          "PrimalRoachMelee"
+        ],
+        "passiveBehaviors": [],
+        "damageKind": "Melee",
+        "runtimeWeaponSlot": 1,
+        "runtimeWeaponCount": 2,
+        "baseDamage": 16.0,
+        "basePeriodTicks": 32.0,
+        "baseInterval": 2.0,
+        "defensePen": 0.0,
+        "upgradeTrack": "UnknownUpgrade34",
+        "upgradeStat": "raceUpgradeZerg",
+        "raceFlag": "zerg",
+        "upgradeFactor": "1",
+        "damageAt20": 16.0,
+        "damageAt21": 16.0
+      },
+      "pendingEffects": []
+    },
+    "roach": {
+      "catalogId": "Roach",
+      "weapon": "AcidSaliva",
+      "weaponEffect": "AcidSalivaLM",
+      "effect": "AcidSalivaU",
+      "kind": "projectile-set",
+      "attacks": 1,
+      "damageEffects": [
+        "AcidSalivaU"
+      ],
+      "passiveBehaviors": [
+        "RoachShield"
+      ],
+      "executionEffect": "AcidSalivaSet",
+      "damageKind": "Ranged",
+      "runtimeWeaponSlot": 2,
+      "runtimeWeaponCount": 4,
+      "baseDamage": 2.280029296875,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 15.358154296875,
+      "damageAt21": 16.895263671875,
+      "meleeWeapon": {
+        "catalogId": "Roach",
+        "weapon": "RoachMelee",
+        "weaponEffect": "RoachMeleeSet",
+        "effect": "RoachUMelee",
+        "kind": "melee",
+        "attacks": 1,
+        "damageEffects": [
+          "RoachUMelee"
+        ],
+        "passiveBehaviors": [
+          "RoachShield"
+        ],
+        "executionEffect": "RoachMeleeSet",
+        "damageKind": "Melee",
+        "runtimeWeaponSlot": 1,
+        "runtimeWeaponCount": 4,
+        "baseDamage": 16.0,
+        "basePeriodTicks": 32.0,
+        "baseInterval": 2.0,
+        "defensePen": 0.0,
+        "upgradeTrack": "UnknownUpgrade34",
+        "upgradeStat": "raceUpgradeZerg",
+        "raceFlag": "zerg",
+        "upgradeFactor": "1",
+        "damageAt20": 16.0,
+        "damageAt21": 16.0
+      }
+    },
+    "swann": {
+      "catalogId": "Swann",
+      "weapon": "DutchConcussiveGrenade",
+      "weaponEffect": "DutchConcussiveGrenadeCreatePersistent",
+      "effect": "DutchConcussiveGrenadeDamage",
+      "kind": "persistent-projectile-set",
+      "attacks": 1,
+      "damageEffects": [
+        "DutchConcussiveGrenadeDamage"
+      ],
+      "passiveBehaviors": [
+        "HeroDeathPrevention"
+      ],
+      "executionEffect": "UnknownEffect",
+      "damageKind": "Ranged",
+      "runtimeWeaponSlot": 1,
+      "runtimeWeaponCount": 2,
+      "baseDamage": 90.0,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 606.544189453125,
+      "damageAt21": 667.2578125,
+      "meleeWeapon": {
+        "catalogId": "Swann",
+        "weapon": "SwannMelee",
+        "weaponEffect": "SwannMeleeCP",
+        "effect": "SwannMelee",
+        "kind": "melee",
+        "attacks": 1,
+        "damageEffects": [
+          "SwannMelee"
+        ],
+        "passiveBehaviors": [
+          "HeroDeathPrevention"
+        ],
+        "damageKind": "Melee",
+        "runtimeWeaponSlot": 2,
+        "runtimeWeaponCount": 2,
+        "baseDamage": 2.5,
+        "basePeriodTicks": 19.19921875,
+        "baseInterval": 1.199951171875,
+        "defensePen": 0.0,
+        "upgradeTrack": "UnknownUpgrade33",
+        "upgradeStat": "raceUpgradeTBio",
+        "raceFlag": "tBio",
+        "upgradeFactor": "1",
+        "damageAt20": 2.5,
+        "damageAt21": 2.5
+      }
+    },
+    "archon": {
+      "catalogId": "Archon",
+      "weapon": "PsionicShockwave",
+      "weaponEffect": "PsionicShockwaveDamage",
+      "effect": "PsionicShockwaveDamage",
+      "executionEffect": "PsionicShockwaveDamage",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "PsionicShockwaveDamage"
+      ],
+      "passiveBehaviors": [
+        "VoidArchonFinalAct",
+        "VoidArchonShockAttack",
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Splash",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 2.159912109375,
+      "basePeriodTicks": 28.0625,
+      "baseInterval": 1.75390625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 14.550048828125,
+      "damageAt21": 16.00634765625,
+      "splashRings": [
+        {
+          "radius": "0.25",
+          "fraction": "1"
+        },
+        {
+          "radius": "0.5",
+          "fraction": "0.5"
+        },
+        {
+          "radius": "1",
+          "fraction": "0.25"
+        }
+      ]
+    },
+    "archon2": {
+      "catalogId": "Archon2",
+      "weapon": "PsionicShockwave2",
+      "weaponEffect": "PsionicShockwaveDamage",
+      "effect": "PsionicShockwaveDamage",
+      "executionEffect": "PsionicShockwaveDamage",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "PsionicShockwaveDamage"
+      ],
+      "passiveBehaviors": [
+        "VoidArchonFinalAct",
+        "VoidArchonShockAttack",
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Splash",
+      "runtimeWeaponCount": 2,
+      "baseDamage": 2.159912109375,
+      "basePeriodTicks": 18.3984375,
+      "baseInterval": 1.14990234375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 14.550048828125,
+      "damageAt21": 16.00634765625,
+      "splashRings": [
+        {
+          "radius": "0.25",
+          "fraction": "1"
+        },
+        {
+          "radius": "0.5",
+          "fraction": "0.5"
+        },
+        {
+          "radius": "1",
+          "fraction": "0.25"
+        }
+      ],
+      "disabledSecondaryWeapon": "PsionicShockwave"
+    },
+    "immortal": {
+      "catalogId": "Immortal",
+      "weapon": "PhaseDisruptors",
+      "weaponEffect": "ImmortalSplashSet",
+      "effect": "PhaseDisruptors",
+      "executionEffect": "ImmortalSplashSet",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "PhaseDisruptors"
+      ],
+      "passiveBehaviors": [
+        "BarrierDamageResponse",
+        "ImmortalOverload"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 1.56005859375,
+      "basePeriodTicks": 25.6015625,
+      "baseInterval": 1.60009765625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 10.50634765625,
+      "damageAt21": 11.557861328125
+    },
+    "immortal2": {
+      "catalogId": "Immortal2",
+      "weapon": "WreckingCrewAssault",
+      "weaponEffect": "WreckingCrewAssault",
+      "effect": "WreckingCrewAssault",
+      "executionEffect": "WreckingCrewAssault",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "WreckingCrewAssault"
+      ],
+      "passiveBehaviors": [
+        "BarrierDamageResponse",
+        "ImmortalOverload"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 2,
+      "baseDamage": 2.280029296875,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 15.358154296875,
+      "damageAt21": 16.895263671875,
+      "disabledSecondaryWeapon": "PhaseDisruptors"
+    },
+    "kerrigan-char": {
+      "catalogId": "KerriganChar",
+      "weapon": "Val03QueenOfBladesPsiBlast",
+      "weaponEffect": "Val03PsiBlastLaunchMissile",
+      "effect": "Val03PsiBlastDamage",
+      "executionEffect": "Val03PsiBlastDamage",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "Val03PsiBlastDamage"
+      ],
+      "passiveBehaviors": [
+        "OnCreep",
+        "ForceShieldSpell",
+        "ForceShield",
+        "TValerian03QueenOfBladesDontDie",
+        "Detector10"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 12.0,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 80.8671875,
+      "damageAt21": 88.961669921875
+    },
+    "science-vessel": {
+      "catalogId": "ScienceVessel",
+      "weapon": "SJSpaceStationMercenary",
+      "weaponEffect": "SJSpaceStationMercenaryLM",
+      "effect": "SJSpaceStationMercenaryDamage",
+      "executionEffect": "SJSpaceStationMercenaryDamage",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "SJSpaceStationMercenaryDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 11.89990234375,
+      "basePeriodTicks": 6.3984375,
+      "baseInterval": 0.39990234375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 80.19140625,
+      "damageAt21": 88.21826171875
+    },
+    "stalker": {
+      "catalogId": "Stalker",
+      "weapon": "ParticleDisruptors",
+      "weaponEffect": "ParticleDisruptors",
+      "effect": "ParticleDisruptorsU",
+      "executionEffect": "StalkerEntropyLanceSearchSet",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "ParticleDisruptorsU"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 2.35009765625,
+      "basePeriodTicks": 34.55859375,
+      "baseInterval": 2.159912109375,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 15.8310546875,
+      "damageAt21": 17.41552734375
+    },
+    "stalker-purifier": {
+      "catalogId": "StalkerPurifier",
+      "weapon": "ParticleDisruptors22",
+      "weaponEffect": "ParticleDisruptors",
+      "effect": "ParticleDisruptorsU",
+      "executionEffect": "StalkerEntropyLanceSearchSet",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "ParticleDisruptorsU"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 2.35009765625,
+      "basePeriodTicks": 8.80078125,
+      "baseInterval": 0.550048828125,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 15.8310546875,
+      "damageAt21": 17.41552734375
+    },
+    "stalker2": {
+      "catalogId": "Stalker2",
+      "weapon": "ParticleDisruptors2",
+      "weaponEffect": "ParticleDisruptors",
+      "effect": "ParticleDisruptorsU",
+      "executionEffect": "StalkerEntropyLanceSearchSet",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "ParticleDisruptorsU"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 2,
+      "baseDamage": 2.35009765625,
+      "basePeriodTicks": 15.6015625,
+      "baseInterval": 0.97509765625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 15.8310546875,
+      "damageAt21": 17.41552734375,
+      "disabledSecondaryWeapon": "ParticleDisruptors"
+    },
+    "vorazun-champion": {
+      "catalogId": "VorazunChampion",
+      "weapon": "DarkTemplarChampionWeapon",
+      "weaponEffect": "DarkTemplarChampionSet",
+      "effect": "DarkTemplarChampionDamage",
+      "executionEffect": "DarkTemplarChampionSet",
+      "kind": "conditional-impact",
+      "attacks": 1,
+      "damageEffects": [
+        "DarkTemplarChampionDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 1,
+      "baseDamage": 88.0,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 14.990234375,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 593.06640625,
+      "damageAt21": 652.430908203125,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "void-seeker": {
+      "catalogId": "VoidSeeker",
+      "weapon": "Tempest",
+      "weaponEffect": "TempestLaunchMissile",
+      "effect": "TempestDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "TempestDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 59.39990234375,
+      "basePeriodTicks": 17.6015625,
+      "baseInterval": 1.10009765625,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 400.315673828125,
+      "damageAt21": 440.38623046875,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "siege-breaker": {
+      "catalogId": "SiegeBreaker",
+      "weapon": "SiegeBreaker",
+      "weaponEffect": "SiegeBreakerDamage",
+      "effect": "SiegeBreakerDamage",
+      "executionEffect": "SiegeBreakerDamage",
+      "kind": "ordinary-creep",
+      "attacks": 1,
+      "damageEffects": [
+        "SiegeBreakerDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "baseDamage": 1.919921875,
+      "basePeriodTicks": 19.19921875,
+      "baseInterval": 1.199951171875,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 12.9306640625,
+      "damageAt21": 14.224853515625,
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "ArcliteShockCannon"
+    },
+    "titan-mech-assault": {
+      "catalogId": "TitanMechAssault",
+      "weapon": "TwinGatlingCannon",
+      "weaponEffect": "TwinGatlingCannons",
+      "effect": "TwinGatlingCannons",
+      "executionEffect": "TwinGatlingCannons",
+      "kind": "ordinary-creep",
+      "attacks": 1,
+      "damageEffects": [
+        "TwinGatlingCannons"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "baseDamage": 6.0,
+      "basePeriodTicks": 12.0,
+      "baseInterval": 0.75,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 40.43115234375,
+      "damageAt21": 44.47802734375,
+      "runtimeWeaponCount": 1
+    },
+    "karass": {
+      "catalogId": "Karass",
+      "weapon": "UrunEnergyBeam",
+      "weaponEffect": "EnergyBeamCreatePersistent",
+      "effect": "UrunEnergyBeamDamage",
+      "executionEffect": null,
+      "kind": "ordinary-creep",
+      "attacks": 2,
+      "damageEffects": [
+        "UrunEnergyBeamDamage",
+        "UrunEnergyBeamDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "baseDamage": 1.320068359375,
+      "basePeriodTicks": 17.76171875,
+      "baseInterval": 1.110107421875,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 8.889404296875,
+      "damageAt21": 9.779052734375,
+      "runtimeWeaponCount": 1
+    },
+    "anteplott": {
+      "catalogId": "Anteplott",
+      "weapon": "HybridD",
+      "weaponEffect": "HybridDLM",
+      "effect": "ShockDDamage",
+      "executionEffect": "UnknownEffect5",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "ShockDDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 80.0,
+      "basePeriodTicks": 27.10546875,
+      "baseInterval": 1.694091796875,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 539.152099609375,
+      "damageAt21": 593.119873046875,
+      "runtimeWeaponCount": 1,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "artosilope": {
+      "catalogId": "Artosilope",
+      "weapon": "PrimalViperAir",
+      "weaponEffect": "PrimalViperAirLaunchMissile",
+      "effect": "PrimalViperAirDamage",
+      "executionEffect": "UnknownEffect6",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "PrimalViperAirDamage"
+      ],
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 91.0,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 613.28369140625,
+      "damageAt21": 674.671875,
+      "runtimeWeaponCount": 1,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "diamondback": {
+      "catalogId": "Diamondback",
+      "weapon": "Diamondback",
+      "weaponEffect": "Diamondback",
+      "effect": "DiamondbackBeam",
+      "executionEffect": "Diamondback",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "DiamondbackBeam"
+      ],
+      "passiveBehaviors": [
+        "ScavengingSystemsMechDeath"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 2.639892578125,
+      "basePeriodTicks": 17.6015625,
+      "baseInterval": 1.10009765625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 17.78271484375,
+      "damageAt21": 19.5625,
+      "runtimeWeaponCount": 1
+    },
+    "high-templar-taldarim": {
+      "catalogId": "HighTemplarTaldarim",
+      "weapon": "AscendantWeapon",
+      "weaponEffect": "AscendantWeaponLM",
+      "effect": "AscendantWeaponDamage",
+      "executionEffect": "AscendantWeapon",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "AscendantWeaponDamage"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff",
+        "DamageDisablesAttackHighTemplar"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 63.0,
+      "basePeriodTicks": 28.0625,
+      "baseInterval": 1.75390625,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 424.577880859375,
+      "damageAt21": 467.076904296875,
+      "runtimeWeaponCount": 3,
+      "disabledSecondaryWeapons": [
+        "PsiDischarge",
+        "HighTemplarWeapon"
+      ]
+    },
+    "hydralisk": {
+      "catalogId": "Hydralisk",
+      "weapon": "NeedleSpines",
+      "weaponEffect": "NeedleSpinesLaunchMissile",
+      "effect": "NeedleSpinesDamage",
+      "executionEffect": "NeedleSpinesImpactSwitch",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "NeedleSpinesDamage"
+      ],
+      "passiveBehaviors": [],
+      "damageKind": "Ranged",
+      "baseDamage": 0.89990234375,
+      "basePeriodTicks": 13.296875,
+      "baseInterval": 0.8310546875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 6.056396484375,
+      "damageAt21": 6.66259765625,
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapons": [
+        "LurkerMP"
+      ]
+    },
+    "roach-vile": {
+      "catalogId": "RoachVile",
+      "weapon": "RoachVileAcidSaliva",
+      "weaponEffect": "RoachVileAcidSalivaLM",
+      "effect": "RoachVileAcidSalivaU",
+      "executionEffect": "RoachVileAcidSalivaSet",
+      "kind": "impact-set",
+      "attacks": 1,
+      "damageEffects": [
+        "RoachVileAcidSalivaU"
+      ],
+      "passiveBehaviors": [
+        "RoachShield"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 27.5,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 185.32861328125,
+      "damageAt21": 203.87939453125,
+      "runtimeWeaponCount": 1
+    },
+    "warbot": {
+      "catalogId": "Warbot",
+      "weapon": "WarbotC",
+      "weaponEffect": "WarbotCCP",
+      "effect": "WarbotC",
+      "kind": "beam-cycle",
+      "attacks": 1,
+      "damageEffects": [
+        "WarbotC"
+      ],
+      "passiveBehaviors": [],
+      "executionEffect": "WarbotCCP",
+      "damageKind": "Splash",
+      "baseDamage": 6.0,
+      "basePeriodTicks": 20.0,
+      "baseInterval": 1.25,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 40.43115234375,
+      "damageAt21": 44.47802734375,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "fraction": "1"
+        }
+      ]
+    },
+    "colossus": {
+      "catalogId": "Colossus",
+      "weapon": "ThermalLances",
+      "weaponEffect": "ThermalLances",
+      "effect": "ThermalLancesMU",
+      "kind": "beam-cycle",
+      "attacks": 2,
+      "damageEffects": [
+        "ThermalLancesMU",
+        "ThermalLancesMU"
+      ],
+      "passiveBehaviors": [],
+      "executionEffect": "ThermalLances",
+      "damageKind": "Ranged",
+      "baseDamage": 8.300048828125,
+      "basePeriodTicks": 24.0,
+      "baseInterval": 1.5,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 55.930908203125,
+      "damageAt21": 61.529296875,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "fraction": "1"
+        }
+      ]
+    },
+    "stone-zealot": {
+      "catalogId": "StoneZealot",
+      "weapon": "StoneZealot",
+      "weaponEffect": "EyeBeamsGroundSet",
+      "effect": "EyeBeamsGroundLineDamage",
+      "kind": "beam-cycle",
+      "attacks": 2,
+      "damageEffects": [
+        "EyeBeamsGroundLineDamage",
+        "EyeBeamsGroundLineDamage"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "executionEffect": "EyeBeamsGroundSet",
+      "groundOnlyAreaFraction": 0.5,
+      "damageKind": "Splash",
+      "baseDamage": 2.60009765625,
+      "basePeriodTicks": 19.19921875,
+      "baseInterval": 1.199951171875,
+      "defensePen": 0.0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 17.517333984375,
+      "damageAt21": 19.270751953125,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "fraction": "1"
+        }
+      ]
+    },
+    "purifier": {
+      "catalogId": "Purifier",
+      "weapon": "PurifierWeapon",
+      "weaponEffect": "PurifierBeamSet",
+      "effect": "PurifierBeamDamage",
+      "kind": "beam-cycle",
+      "attacks": 6,
+      "damageEffects": [
+        "PurifierBeamDamage",
+        "PurifierBeamDamage",
+        "PurifierBeamDamage",
+        "PurifierBeamDamage",
+        "PurifierBeamDamage",
+        "PurifierBeamDamage"
+      ],
+      "passiveBehaviors": [
+        "InvulnerabilityShield",
+        "UnknownBehavior"
+      ],
+      "executionEffect": "PurifierBeamSet",
+      "damageKind": "Ranged",
+      "baseDamage": 21.0,
+      "basePeriodTicks": 32.0,
+      "baseInterval": 2.0,
+      "defensePen": 10.009765625,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 141.521728515625,
+      "damageAt21": 155.6875,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      }
+    },
+    "colossus-purifier": {
+      "catalogId": "ColossusPurifier",
+      "weapon": "ColossusPurifierThermalLances",
+      "weaponEffect": "ColossusPurifierThermalLances",
+      "effect": "ColossusPurifierThermalLancesDamage",
+      "kind": "beam-cycle",
+      "attacks": 2,
+      "damageEffects": [
+        "ColossusPurifierThermalLancesDamage",
+        "ColossusPurifierThermalLancesDamage"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "executionEffect": "ColossusPurifierThermalLances",
+      "damageKind": "Splash",
+      "runtimeWeaponCount": 2,
+      "baseDamage": 39.5,
+      "basePeriodTicks": 35.19921875,
+      "baseInterval": 2.199951171875,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 266.20263671875,
+      "damageAt21": 292.848876953125,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "fraction": "1"
+        }
+      ],
+      "description": "Basic attack estimate. Two direct beams deal physical splash damage. The separate lingering fire estimate shares a cap of two ticks per second per enemy across all Purifier Colossi."
+    },
+    "high-templar": {
+      "catalogId": "HighTemplar",
+      "weapon": "PsiDischarge",
+      "weaponEffect": "PsiDischargeLaunchMissile",
+      "effect": "PsiDischargeDamage",
+      "kind": "projectile",
+      "attacks": 1,
+      "damageEffects": [
+        "PsiDischargeDamage"
+      ],
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff",
+        "DamageDisablesAttackHighTemplar"
+      ],
+      "executionEffect": "PsiDischargeLaunchMissile",
+      "damageKind": "Ranged",
+      "runtimeWeaponCount": 2,
+      "baseDamage": 1.080078125,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "defensePen": 100,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 7.272216796875,
+      "damageAt21": 8.0,
+      "linkedSecondaryWeapon": "HighTemplarWeapon",
+      "defaultSelection": "PsiDischarge; verified with both linked weapons ready and sustained fire"
+    },
+    "redstone-lava-critter-injured": {
+      "catalogId": "RedstoneLavaCritterInjured",
+      "weapon": "InfernalFlameThrower",
+      "weaponEffect": "InfernalFlameThrowerCP",
+      "effect": "InfernalFlameThrower",
+      "kind": "marked-sweep",
+      "attacks": 1,
+      "damageEffects": [
+        "InfernalFlameThrower"
+      ],
+      "passiveBehaviors": [],
+      "executionEffect": "InfernalFlameThrowerCP",
+      "damageKind": "Ranged",
+      "baseDamage": 2.800048828125,
+      "basePeriodTicks": 24,
+      "baseInterval": 1.5,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 18.864013671875,
+      "damageAt21": 20.752197265625,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "fraction": "1"
+        }
+      ]
+    },
+    "mohandar": {
+      "catalogId": "Mohandar",
+      "weapon": "MohandarPrismaticBeam",
+      "weaponEffect": "Mohandar",
+      "effect": "MohandarMUx3",
+      "kind": "charged-channel",
+      "attacks": 1,
+      "passiveBehaviors": [
+        "UnknownBehavior"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 150,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1010.9140625,
+      "damageAt21": 1112.10400390625,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "channel": {
+        "state": "Fully charged",
+        "ignoreAttackSpeed": true,
+        "sourceWeaponPeriodTicks": 16,
+        "pulseEffect": "MohandarChargeEffect03"
+      },
+      "pendingEffects": [
+        "startup, retargeting and interruptions are not averaged"
+      ]
+    },
+    "void-ray": {
+      "catalogId": "VoidRay",
+      "weapon": "VoidRayChargeBeamBase",
+      "weaponEffect": "VoidRayChargeBeamBase",
+      "effect": "VoidRayChargeBeamBaseDamageCharge1",
+      "kind": "channel",
+      "attacks": 1,
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 9,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 60.649658203125,
+      "damageAt21": 66.720458984375,
+      "channel": {
+        "state": "Sustained",
+        "ignoreAttackSpeed": true,
+        "sourceWeaponPeriodTicks": 8,
+        "pulseEffect": "VoidRayChargeBeamBase",
+        "description": "Acceleration sets the beam pulse interval. Prismatic Alignment uses its separate energy-based uptime estimate."
+      }
+    },
+    "sentry-purifier": {
+      "catalogId": "SentryPurifier",
+      "weapon": "EnergizerWeapon",
+      "weaponEffect": "SanitizationBeam",
+      "effect": "SanitizationBeamDamage",
+      "kind": "channel",
+      "attacks": 1,
+      "passiveBehaviors": [
+        "SOAHeroicShieldProcBuff"
+      ],
+      "damageKind": "Ranged",
+      "baseDamage": 9,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 60.649658203125,
+      "damageAt21": 66.720458984375,
+      "channel": {
+        "state": "Sustained",
+        "ignoreAttackSpeed": true,
+        "sourceWeaponPeriodTicks": 16,
+        "pulseEffect": "SanitizationBeam",
+        "description": "Sustained beam pulses use acceleration. Attack speed does not shorten the pulse interval. This models the primary beam; no additional ability damage is included."
+      }
+    },
+    "karax-champion": {
+      "catalogId": "KaraxChampion",
+      "weapon": "ServitorStrikeA",
+      "effect": "ServitorStrikeDamageA",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 72,
+      "targetEligibility": {
+        "ground": true,
+        "air": true
+      },
+      "basePeriodTicks": 24,
+      "baseInterval": 1.5,
+      "defensePen": 14.990234375,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 485.23486328125,
+      "damageAt21": 533.8056640625,
+      "magazine": {
+        "childCount": 2,
+        "childUnit": "KaraxServitorWeaponA",
+        "parentWeapon": "ServitorStrike",
+        "parentEffect": "ServitorStrikeDummy"
+      },
+      "pendingEffects": [
+        "card entry-rank overrides",
+        "exact profile refresh timing"
+      ]
+    },
+    "liberator": {
+      "catalogId": "Liberator",
+      "combatCatalogId": "LiberatorAG",
+      "weapon": "LiberatorAGWeapon",
+      "effect": "LiberatorAGDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 225,
+      "basePeriodTicks": 25.6015625,
+      "baseInterval": 1.60009765625,
+      "defensePen": 14.990234375,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1516.3720703125,
+      "damageAt21": 1668.1572265625,
+      "veterancy": {
+        "behavior": "UnknownBehavior",
+        "damageFractionPerLevel": "0.05",
+        "maxLevel": 11
+      },
+      "eligibility": {
+        "plane": "Ground",
+        "description": "Visible target in the active Defender zone and weapon range"
+      },
+      "combatMode": "Defender mode is always assumed",
+      "pendingEffects": []
+    },
+    "primal-sunken-colony": {
+      "catalogId": "PrimalSunkenColony",
+      "weapon": "Impaler",
+      "effect": "ImpalerDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 6,
+      "basePeriodTicks": 32,
+      "baseInterval": 2,
+      "defensePen": 75,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 40.43115234375,
+      "damageAt21": 44.47802734375,
+      "pendingEffects": []
+    },
+    "lurker": {
+      "runtimeWeaponCount": 1,
+      "catalogId": "Lurker",
+      "combatCatalogId": "LurkerBurrowed",
+      "weapon": "Lurker",
+      "effect": "LurkerU",
+      "damageKind": "Splash",
+      "attacks": 1,
+      "baseDamage": 1.800048828125,
+      "basePeriodTicks": 16,
+      "baseInterval": 1.0,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 12.1240234375,
+      "damageAt21": 13.33740234375,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "radius": "0.625",
+          "fraction": "1"
+        }
+      ],
+      "combatMode": "Burrowed while attacking; movement and setup time excluded",
+      "pendingEffects": []
+    },
+    "lurkermp": {
+      "runtimeWeaponCount": 2,
+      "disabledSecondaryWeapon": "NeedleSpines",
+      "catalogId": "LurkerMP",
+      "combatCatalogId": "LurkerMPBurrowed",
+      "weapon": "LurkerMP",
+      "effect": "LurkerMPDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 1.5,
+      "basePeriodTicks": 32,
+      "baseInterval": 2.0,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 10.102294921875,
+      "damageAt21": 11.11328125,
+      "areaShape": "sweep",
+      "splashRings": [
+        {
+          "radius": "0.5",
+          "fraction": "1"
+        }
+      ],
+      "combatMode": "Burrowed while attacking; movement and setup time excluded",
+      "pendingEffects": []
+    },
+    "overmind": {
+      "catalogId": "Overmind",
+      "weapon": "NydusBeastFireBreath2",
+      "effect": "NydusBeastFireballDamage2",
+      "weaponEffect": "NydusBeastFireballLaunchMissile",
+      "damageKind": "Ranged",
+      "attacks": 4,
+      "baseDamage": 145,
+      "basePeriodTicks": 42.71875,
+      "baseInterval": 2.669921875,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 977.214599609375,
+      "damageAt21": 1075.03125,
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "eligibility": {
+        "plane": "Ground"
+      },
+      "pendingEffects": [
+        "automatic FD aura is blocked by its inherited weapon validator; manual casts excluded"
+      ]
+    },
+    "the-last-dominator": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "HybridDominatorVoid",
+      "weapon": "HybridDominatorVoid",
+      "weaponEffect": "UnknownEffect13",
+      "effect": "HybridDominatorVoidDamage",
+      "kind": "set-repeated-burst",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 160,
+      "basePeriodTicks": 14.3984375,
+      "baseInterval": 0.89990234375,
+      "defensePen": 25,
+      "runtimeWeaponCount": 1,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "raceFlags": [
+        "tBio",
+        "pBio"
+      ],
+      "upgradeFactor": "1.05",
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade33",
+          "stat": "raceUpgradeTBio",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ],
+      "damageAt20": 1128.480712890625,
+      "damageAt21": 1184.959716796875,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: native-checked two Ranged hits, separate Terran Bio and Protoss Bio research, and 75% armor application. Physical critical averages and shared native stat sources apply. Graviton Prison damage and lift effects are averaged separately in the ability calculations."
+    },
+    "hybrid-behemoth": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "HybridBehemoth",
+      "weapon": "Talis",
+      "weaponEffect": "TalisLM",
+      "effect": "TalisDamage",
+      "kind": "set-repeated-burst",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 122.5,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "defensePen": 15,
+      "runtimeWeaponCount": 1,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "raceFlags": [
+        "tBio",
+        "pBio"
+      ],
+      "upgradeFactor": "1.05",
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade33",
+          "stat": "raceUpgradeTBio",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ],
+      "damageAt20": 863.989501953125,
+      "damageAt21": 907.23095703125,
+      "targetEligibility": {
+        "filters": "Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": false
+      },
+      "description": "Basic attack estimate: native-checked two Ranged hits on one ground enemy, separate Terran Bio and Protoss Bio research, and 85% armor application. Uses shared native source stacks, personal upgrades and physical critical averages. No primary area damage. Psionic Shockwave automatic acquisition remains unverified; its pending ability contributes no damage."
+    },
+    "commando-raynor": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Raynor",
+      "weapon": "RaynorWeapon",
+      "effect": "RaynorWeaponU",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 85,
+      "basePeriodTicks": 20.80078125,
+      "baseInterval": 1.300048828125,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 572.846435546875,
+      "damageAt21": 630.18701171875,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged hit, Terran Bio research, personal sources and 90% armor application. No primary area damage. Separate damage autocasts retain their existing estimates; movement, cast displacement and projectile/overkill timing are not simulated. Permanent Stimpack stacks through native behavior sources.",
+      "inherentBehaviorIds": [
+        "Stimpack2"
+      ]
+    },
+    "tychus": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "TychusCommando",
+      "weapon": "TychusCommandoChaingun",
+      "effect": "TychusCommandoAttackDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 125,
+      "basePeriodTicks": 12,
+      "baseInterval": 0.75,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 842.42578125,
+      "damageAt21": 926.75048828125,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged hit, Terran Bio research, personal sources and 90% armor application. No primary area damage. Separate damage autocasts retain their existing estimates; movement, cast displacement and projectile/overkill timing are not simulated."
+    },
+    "hybridlope": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "PrimalUltralisk",
+      "weapon": "AcidSporesAir",
+      "effect": "AcidSporesAirDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 130.0,
+      "basePeriodTicks": 16.0,
+      "baseInterval": 1.0,
+      "defensePen": 19.9951171875,
+      "runtimeWeaponCount": 1,
+      "weaponEffect": "AcidSporesAirLaunchMissile",
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 876.123779296875,
+      "damageAt21": 963.821533203125,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged missile impact with Neutral research, native personal sources and 80.0049% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "nydus": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "NydusCanalAttacker",
+      "weapon": "NydusCanalAttackerWeapon",
+      "effect": "NydusCanalAttackerDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 375.0,
+      "basePeriodTicks": 22.23828125,
+      "baseInterval": 1.389892578125,
+      "defensePen": 35.009765625,
+      "runtimeWeaponCount": 1,
+      "weaponEffect": "NydusCanalAttackerLaunchMissile",
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 2527.289794921875,
+      "damageAt21": 2780.265380859375,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged missile impact with Neutral research, native personal sources and 64.9902% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "gorgon-cruiser": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "GehennaCruiser",
+      "weapon": "GorgonCruiserGround1",
+      "effect": "GorgonCruiserGroundDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 145.0,
+      "basePeriodTicks": 20.0,
+      "baseInterval": 1.25,
+      "defensePen": 0.0,
+      "runtimeWeaponCount": 1,
+      "weaponEffect": "GorgonCruiserGroundLaunchMissile",
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 977.214599609375,
+      "damageAt21": 1075.03125,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged missile impact with Terran Mech research, native personal sources and 100% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "pirate-capital-ship": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "SJPirateCapitalShip",
+      "weapon": "DRBattlecruiserG",
+      "effect": "DRBattlecruiserGU",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 135.0,
+      "basePeriodTicks": 13.19921875,
+      "baseInterval": 0.824951171875,
+      "defensePen": 14.990234375,
+      "runtimeWeaponCount": 1,
+      "weaponEffect": "DRBattlecruiserGLM",
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 909.8203125,
+      "damageAt21": 1000.89111328125,
+      "targetEligibility": {
+        "filters": "Ground,Visible;Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": false
+      },
+      "description": "Basic attack estimate: one native-checked Ranged missile impact with Terran Mech research, native personal sources and 85.0098% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "broodlord": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "BroodLord",
+      "weapon": "SwarmQueenAcidSpines",
+      "effect": "SwarmQueenAcidSpinesDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 85.0,
+      "basePeriodTicks": 17.6015625,
+      "baseInterval": 1.10009765625,
+      "defensePen": 30.0048828125,
+      "runtimeWeaponCount": 2,
+      "weaponEffect": "SwarmQueenAcidSpinesLaunchMissile",
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 572.846435546875,
+      "damageAt21": 630.18701171875,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Neutral,Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged missile impact with Zerg research, native personal sources and 69.9951% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "artanis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "ArtanisVoid",
+      "weapon": "ArtanisMeleeVoidUlnar",
+      "effect": "ArtanisVoidUlnarDamage",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 70.0,
+      "basePeriodTicks": 16.0,
+      "baseInterval": 1.0,
+      "defensePen": 14.990234375,
+      "runtimeWeaponCount": 1,
+      "weaponEffect": "ArtanisVoidUlnar",
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 471.755126953125,
+      "damageAt21": 518.9765625,
+      "targetEligibility": {
+        "filters": "Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": false
+      },
+      "description": "Basic attack estimate: two native-checked Ranged hits per attack with Protoss Bio research, native personal sources and 85.0098% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "talandar": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "FenixChampion",
+      "weapon": "FenixWeapon",
+      "effect": "FenixSOAWeaponDamage",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 132.0,
+      "basePeriodTicks": 11.19921875,
+      "baseInterval": 0.699951171875,
+      "defensePen": 19.9951171875,
+      "runtimeWeaponCount": 2,
+      "weaponEffect": "FenixWeaponSet",
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 889.601318359375,
+      "damageAt21": 978.648193359375,
+      "targetEligibility": {
+        "filters": "Ground,Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": false
+      },
+      "description": "Basic attack estimate: two native-checked Ranged hits per attack with Protoss Bio research, native personal sources and 80.0049% armor application. No primary area damage. Separate ability estimates remain unchanged; initial attack state, cast displacement, projectile travel and overkill are not simulated."
+    },
+    "torrasque": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "HotSTorrasque",
+      "weapon": "KaiserBlades",
+      "effect": "HotSUltraliskKaiserBladesDamage",
+      "weaponEffect": "HotSUltraliskKaiserBlades",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 155,
+      "basePeriodTicks": 16,
+      "baseInterval": 1,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1044.610595703125,
+      "damageAt21": 1149.173583984375,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged hit with Zerg research and 75% armor application. No ordinary splash; Poison Nova is estimated separately."
+    },
+    "hybrid-nemesis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "HybridNemesis",
+      "weapon": "Oracle",
+      "effect": "OracleWeaponDamage",
+      "weaponEffect": "OracleWeaponCreatePersistent",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 150,
+      "basePeriodTicks": 14.7646484375,
+      "baseInterval": 0.92279052734375,
+      "defensePen": 20,
+      "raceFlags": [
+        "pBio",
+        "zerg"
+      ],
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ],
+      "damageAt20": 1057.951416015625,
+      "damageAt21": 1110.900634765625,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "channel": {
+        "state": "Oracle persistent",
+        "ignoreAttackSpeed": true
+      },
+      "attackInterruption": {
+        "id": "hybrid-nemesis:GravitonBeamVoidCampaign",
+        "name": "Graviton Beam",
+        "ordinaryLossPercent": 6.358381502890174
+      },
+      "description": "Oracle persistent channel estimate: two Ranged hits per measured average cycle. Uses Zerg and Protoss Bio research, physical critical averages and 80% of target armor. Acceleration changes the cycle; attack speed does not. Assumes enough energy to maintain the beam and an in-range target."
+    },
+    "selendis": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Selendis",
+      "weapon": "IonCannons",
+      "effect": "IonCannonsULeft",
+      "weaponEffect": "IonCannons",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 150,
+      "basePeriodTicks": 20.80078125,
+      "baseInterval": 1.300048828125,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1010.9140625,
+      "damageAt21": 1112.10400390625,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate: one native-checked Ranged Ion Cannon hit with Protoss Mech research and 90% armor application. Attack speed and acceleration affect the firing interval. No ordinary splash."
+    },
+    "spore-cannon": {
+      "catalogId": "SporeCannon",
+      "weapon": "AcidSpew",
+      "weaponEffect": "SporeCrawler",
+      "effect": "SporeCrawlerU",
+      "damageKind": "Ranged",
+      "nativeRank": true,
+      "attacks": 1,
+      "baseDamage": 114,
+      "basePeriodTicks": 36,
+      "baseInterval": 2.25,
+      "defensePen": 15,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 768.29248046875,
+      "damageAt21": 845.196533203125,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. One native-checked Ranged hit with Zerg research and 85% armor application. No splash."
+    },
+    "laserra": {
+      "catalogId": "Lasarra",
+      "weapon": "InterceptorAiurBeam",
+      "weaponEffect": "InterceptorAiurBeamPersistent",
+      "effect": "InterceptorAiurBeamDamageGround",
+      "damageKind": "Ranged",
+      "nativeRank": true,
+      "attacks": 2,
+      "baseDamage": 28,
+      "basePeriodTicks": 40,
+      "baseInterval": 2.5,
+      "defensePen": 0,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 188.6982421875,
+      "damageAt21": 207.58642578125,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. Two native-checked Ranged hits with Protoss Bio research and full armor application per hit. No splash on the tested creep targets."
+    },
+    "laser-drill": {
+      "catalogId": "DrakkenLaserDrill",
+      "weapon": "LaserDrillTripodLaserBeam",
+      "weaponEffect": "LaserDrillTripodCreatePersistent",
+      "effect": "LaserDrillTripodDamage",
+      "damageKind": "Ranged",
+      "nativeRank": true,
+      "attacks": 10,
+      "baseDamage": 21,
+      "basePeriodTicks": 16,
+      "baseInterval": 1.0,
+      "defensePen": 75,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 141.521728515625,
+      "damageAt21": 155.6875,
+      "targetEligibility": {
+        "filters": "Visible;Structure,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": true
+      },
+      "channel": {
+        "state": "Sustained Laser Drill",
+        "worldTimed": true,
+        "description": "Steady beam averages ten separate hits per game second. Native attack speed and acceleration controls changed startup or weapon cooldown, while sustained pulse spacing stayed the same. Assumes uninterrupted contact with an in-range target."
+      },
+      "description": "Sustained Laser Drill channel estimate. Ten Ranged hits per game second with Terran Mech research and 25% armor application per hit."
+    },
+    "hyperion": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "HyperionKorhal",
+      "weapon": "HyperionKorhalGround",
+      "weaponEffect": "HyperionKorhalGround",
+      "effect": "HyperionKorhalGroundDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 47.300048828125,
+      "basePeriodTicks": 12.80078125,
+      "baseInterval": 0.800048828125,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 318.769775390625,
+      "damageAt21": 350.677734375,
+      "targetEligibility": {
+        "filters": "-;Self,Player,Ally,Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. One Ranged cannon hit uses Terran Mech research and 90% armor application. Yamato is averaged separately."
+    },
+    "super-space-starship": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Scout",
+      "weapon": "ScoutAir",
+      "weaponEffect": "ScoutAir",
+      "effect": "ScoutAirU",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 160,
+      "basePeriodTicks": 17.6015625,
+      "baseInterval": 1.10009765625,
+      "defensePen": 20,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1078.306640625,
+      "damageAt21": 1186.242431640625,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. Two Ranged missiles use Protoss Mech research and 80% armor application per hit. Super Stimpack is averaged separately."
+    },
+    "destroyer": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "VoidRayTaldarim",
+      "weapon": "VoidRayChargeBeamBounce",
+      "weaponEffect": "VoidRayChargeBeamBounce",
+      "effect": "VoidRayChargeBeamBounceDamageCharge1",
+      "damageKind": "Splash",
+      "attacks": 1,
+      "baseDamage": 90,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.045",
+      "damageAt20": 575.569091796875,
+      "damageAt21": 601.4248046875,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "raceFlags": [
+        "tMech",
+        "pMech"
+      ],
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade32",
+          "stat": "raceUpgradeTMech",
+          "factor": "1.045"
+        },
+        {
+          "id": "UnknownUpgrade3",
+          "stat": "raceUpgradePMech",
+          "factor": "1.05"
+        }
+      ],
+      "splashRings": [
+        {
+          "radius": 5,
+          "fraction": 1,
+          "maxExtraTargets": 2
+        }
+      ],
+      "channel": {
+        "state": "Sustained Destroyer",
+        "ignoreAttackSpeed": true,
+        "description": "Acceleration changes the rate of Splash pulses. Attack speed does not change pulse spacing. Each pulse hits the main target and up to two additional enemies within radius 5. The default uses the capped average for that radius."
+      },
+      "description": "Sustained Destroyer channel estimate. Each Splash pulse applies 75% armor and uses separate Terran Mech and Protoss Mech research."
+    },
+    "nova": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Nova",
+      "weapon": "WraithG2",
+      "weaponEffect": "WraithGU22",
+      "effect": "WraithGU22",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 53.199951171875,
+      "basePeriodTicks": 20,
+      "baseInterval": 1.25,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 358.53271484375,
+      "damageAt21": 394.4208984375,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. One native-checked Ranged hit with Terran Bio research and 90% armor application. No splash."
+    },
+    "sarah-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "KerriganGhostLab",
+      "weapon": "WraithG",
+      "weaponEffect": "WraithGLaunchMissile",
+      "effect": "WraithGU2",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 165,
+      "basePeriodTicks": 16,
+      "baseInterval": 1.0,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.048",
+      "damageAt20": 1121.212890625,
+      "damageAt21": 1175.137451171875,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "raceFlags": [
+        "tBio",
+        "zerg"
+      ],
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade33",
+          "stat": "raceUpgradeTBio",
+          "factor": "1.048"
+        },
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.05"
+        }
+      ],
+      "description": "Basic attack estimate. The actual Ranged missile impact uses separate Terran Bio and Zerg research and 90% armor application. Psionic Lift has a separate estimate."
+    },
+    "k5-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "K5Kerrigan",
+      "weapon": "K5Ranged",
+      "weaponEffect": "ChainReaction1",
+      "effect": "ChainReaction1Damage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 105,
+      "basePeriodTicks": 26.3984375,
+      "baseInterval": 1.64990234375,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 707.63525390625,
+      "damageAt21": 778.4677734375,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "sustainedAttackSpeed": {
+        "multiplier": "1.75"
+      },
+      "description": "Basic attack estimate. One Ranged hit with Zerg research and 90% armor application. Assumes Fury is fully stacked during sustained fire. Chain Lightning has no active search area. Mind Bolt has a separate estimate."
+    },
+    "amon": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Talis",
+      "weapon": "GuardianMPWeapon",
+      "effect": "GuardianMPWeaponDamage",
+      "weaponEffect": "GuardianMPWeaponLM",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 270,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade35",
+      "upgradeStat": "raceUpgradePBio",
+      "raceFlag": "pBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1819.6455078125,
+      "damageAt21": 2001.78759765625,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. Two Ranged hits use Protoss Bio research and 75% armor application per hit. No splash."
+    },
+    "tal-mothership": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "SOAMothershipv4",
+      "weapon": "SOAMothershipv4Weapon",
+      "effect": "SOAMothershipv4BeamDamage",
+      "weaponEffect": "SOAMothershipv4BeamSet",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 95,
+      "basePeriodTicks": 16,
+      "baseInterval": 1.0,
+      "defensePen": 15,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 640.240234375,
+      "damageAt21": 704.32666015625,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. Two Ranged beams use Protoss Mech research and 85% armor application per hit. Line Attack is averaged separately."
+    },
+    "spear-of-adun": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "CarrierAiur",
+      "weapon": "CelestialBeamWeapon",
+      "effect": "CelestialBeamWeaponDamage",
+      "weaponEffect": "CelestialBeamWeaponCreatePersistent",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 240,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 40,
+      "upgradeTrack": "UnknownUpgrade3",
+      "upgradeStat": "raceUpgradePMech",
+      "raceFlag": "pMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1617.4638671875,
+      "damageAt21": 1779.3681640625,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": true
+      },
+      "runtimeWeaponCount": 3,
+      "description": "Basic attack estimate. Two Ranged hits use Protoss Mech research and 60% armor application per hit. Only the primary beam dealt damage in the weapon tests. Purifier Beam is averaged separately."
+    },
+    "terra-tron": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "Loki",
+      "weapon": "TyphoonMissilePod",
+      "weaponEffect": "CycloneAttackWeaponLaunchMissileSwitch",
+      "effect": "CycloneAttackWeaponDamage",
+      "damageKind": "Ranged",
+      "attacks": 1.5,
+      "baseDamage": 270,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 30,
+      "upgradeTrack": "UnknownUpgrade32",
+      "upgradeStat": "raceUpgradeTMech",
+      "raceFlag": "tMech",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1819.6455078125,
+      "damageAt21": 2001.78759765625,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. The missile pod alternates one and two Ranged hits, averaging 1.5 hits per attack. Tentacle is estimated separately."
+    },
+    "spec-ops-nova": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "NovaHero",
+      "weapon": "NovaWeaponBlazefireBlade",
+      "weaponEffect": "NovaWeaponBlazefireBladeDamageCloakedSwitch",
+      "effect": "NovaWeaponBlazefireBladeDamageCloaked",
+      "damageKind": "Ranged",
+      "attacks": 2,
+      "baseDamage": 165,
+      "basePeriodTicks": 10.078125,
+      "baseInterval": 0.6298828125,
+      "defensePen": 30,
+      "upgradeTrack": "UnknownUpgrade33",
+      "upgradeStat": "raceUpgradeTBio",
+      "raceFlag": "tBio",
+      "upgradeFactor": "1.1",
+      "damageAt20": 1112.00439453125,
+      "damageAt21": 1223.313232421875,
+      "targetEligibility": {
+        "filters": "Ground,Visible;Player,Ally,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": false
+      },
+      "description": "Basic attack estimate. The map equips the Blazefire Blade, which deals two Ranged hits to ground targets. Psi Blade is estimated separately.",
+      "runtimeWeaponCount": 2
+    },
+    "void-thrasher": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "VoidThrasherWalker",
+      "weapon": "NeutronFlare",
+      "weaponEffect": "NeutronFlare",
+      "effect": "NeutronFlare",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 165,
+      "basePeriodTicks": 6.3984375,
+      "baseInterval": 0.39990234375,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.05",
+      "damageAt20": 1163.748291015625,
+      "damageAt21": 1221.992431640625,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. Neutron Flare deals one Ranged hit per attack. Scourge Missile is estimated separately.",
+      "runtimeWeaponCount": 2,
+      "upgradeTracks": [
+        {
+          "id": "UnknownUpgrade34",
+          "stat": "raceUpgradeZerg",
+          "factor": "1.05"
+        },
+        {
+          "id": "UnknownUpgrade35",
+          "stat": "raceUpgradePBio",
+          "factor": "1.05"
+        }
+      ],
+      "raceFlags": [
+        "zerg",
+        "pBio"
+      ]
+    },
+    "flower": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "ZerusAlienTreeWalker",
+      "weapon": "ScourgeSwarm",
+      "weaponEffect": "LeviathanAirAttackCreatePersistent",
+      "effect": "LeviathanAirAttackDamage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 41,
+      "basePeriodTicks": 20,
+      "baseInterval": 1.25,
+      "defensePen": 10,
+      "upgradeTrack": "UnknownUpgrade342",
+      "upgradeStat": "raceUpgradeNeutral",
+      "raceFlag": "neutral",
+      "upgradeFactor": "1.1",
+      "damageAt20": 276.310546875,
+      "damageAt21": 303.968505859375,
+      "targetEligibility": {
+        "filters": "Visible;Missile,Stasis,Dead,Hidden,Invulnerable",
+        "ground": true,
+        "air": true
+      },
+      "description": "Basic attack estimate. One Ranged missile hit with Neutral research and 90% armor application. Flower buffs are calculated separately."
+    },
+    "xelnaga-kerrigan": {
+      "nativeRank": true,
+      "personalUpgrades": {
+        "armorBehaviorId": "DamageDouble243",
+        "limitBreakBehaviorIds": [
+          null,
+          "UnknownBehavior1622222222322",
+          "UnknownBehavior16222222223222",
+          "UnknownBehavior162222222232222",
+          "UnknownBehavior1622222222322222",
+          "UnknownBehavior16222222223222222",
+          "UnknownBehavior162222222232222222"
+        ],
+        "overmindStackBehaviorId": "DamageDouble24263"
+      },
+      "veterancy": {
+        "behaviorId": "UnknownBehavior",
+        "maxLevel": 11,
+        "damageFractionPerLevel": "0.05"
+      },
+      "catalogId": "KerriganEpilogue03",
+      "weapon": "KerriganEpilogue03",
+      "weaponEffect": "KerriganEpilogue03",
+      "effect": "KerriganEpilogue03Damage",
+      "damageKind": "Ranged",
+      "attacks": 1,
+      "baseDamage": 100,
+      "basePeriodTicks": 8,
+      "baseInterval": 0.5,
+      "defensePen": 25,
+      "upgradeTrack": "UnknownUpgrade34",
+      "upgradeStat": "raceUpgradeZerg",
+      "raceFlag": "zerg",
+      "upgradeFactor": "1.1",
+      "damageAt20": 673.93994140625,
+      "damageAt21": 741.399658203125,
+      "targetEligibility": {
+        "filters": "Visible;Player,Ally,Missile,Stasis,Dead,Hidden",
+        "ground": true,
+        "air": true
+      },
+      "areaShape": "bounce",
+      "splashRings": [
+        {
+          "radius": 6,
+          "fraction": "1",
+          "maxExtraTargets": 4
+        }
+      ],
+      "description": "Basic attack estimate. One direct hit and up to four equal-damage bounces. Each bounce searches six units from its last target. Automatic coverage averages the chance that each hop finds another enemy. Quantum Ray is calculated separately."
+    }
+  }
+}

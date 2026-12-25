@@ -1,0 +1,88 @@
+[
+  {
+    "id": "tal-mothership:SOAMothershipLineAttack",
+    "unitId": "tal-mothership",
+    "name": "Line Attack",
+    "baseDamage": 288,
+    "damageKind": "Spell",
+    "pulses": 1,
+    "armorReduction": "1",
+    "baseEnergyRegen": 10,
+    "energyCost": 40,
+    "minimumLocalInterval": 1,
+    "upgradeTrack": "UnknownUpgrade3",
+    "upgradeStat": "raceUpgradePMech",
+    "upgradeFactor": "1.1",
+    "areaShape": "sweep",
+    "directTargetPlane": "ground-and-air",
+    "areaTargetPlane": "Both",
+    "allowPrimaryHitOverride": true,
+    "extendByUnitRadius": true,
+    "clockedSweep": {
+      "samples": [
+        {
+          "clock": 0.1650390625,
+          "centers": [
+            0.0,
+            10
+          ]
+        },
+        {
+          "clock": 0.330078125,
+          "centers": [
+            0.0,
+            5.8515625,
+            10
+          ]
+        },
+        {
+          "clock": 0.5,
+          "centers": [
+            0.0,
+            5.8515625,
+            10
+          ]
+        },
+        {
+          "clock": 0.699951171875,
+          "centers": [
+            0.0,
+            2.92578125,
+            8.77734375,
+            10
+          ]
+        },
+        {
+          "clock": 1,
+          "centers": [
+            0.0,
+            2.92578125,
+            5.8515625,
+            8.77734375,
+            10
+          ]
+        },
+        {
+          "clock": 2,
+          "centers": [
+            0.0,
+            2.92578125,
+            5.8515625,
+            8.77734375
+          ]
+        }
+      ],
+      "acquisitionRange": 5,
+      "casterRadius": 0.5,
+      "searchCap": 3
+    },
+    "splashRings": [
+      {
+        "radius": 1,
+        "fraction": "1",
+        "maxExtraTargets": 15
+      }
+    ],
+    "assumption": "A line of radius-one searches extended by enemy body size deals one Spell hit per eligible ground or airborne enemy. Graviton Prison applies to its share of the expected contacts. The spread average interpolates between six native clock samples and uses the nearest measured coverage outside that range. Shared search slots, target selection and ordinary attack interference are approximated or excluded."
+  }
+]
